@@ -9,8 +9,8 @@
     <textvar name="COMPANY">Green Lion Racing</textvar>
     <textvar name="DESIGNER">Marius Breuer</textvar>
     <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">7084515</textvar>
-    <textvar name="GIT_HASH_SCH">9dd0766</textvar>
+    <textvar name="GIT_HASH_PCB">b50f2ae</textvar>
+    <textvar name="GIT_HASH_SCH">b50f2ae</textvar>
     <textvar name="GIT_URL">https://github.com/Ma-Breuer/Green-Lion-Racing-BSPD</textvar>
     <textvar name="PROJECT_NAME">Green-Lion-Racing-BSPD</textvar>
     <textvar name="RELEASE_BODY_1.0.0"/>
@@ -18,8 +18,8 @@
     <textvar name="RELEASE_BODY_1.0.2"/>
     <textvar name="RELEASE_BODY_1.1.0"/>
     <textvar name="RELEASE_BODY_UNRELEASED">Version Unreleased not found.</textvar>
-    <textvar name="RELEASE_DATE">06-Jan-2026</textvar>
-    <textvar name="RELEASE_DATE_NUM">2026-01-06</textvar>
+    <textvar name="RELEASE_DATE">13-Jan-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-01-13</textvar>
     <textvar name="RELEASE_TITLE_1.0.0"/>
     <textvar name="RELEASE_TITLE_1.0.1"/>
     <textvar name="RELEASE_TITLE_1.0.2"/>
@@ -61,9 +61,9 @@
     <textvar name="SHEET_NAME_39">......................................</textvar>
     <textvar name="SHEET_NAME_4">Project Architecture</textvar>
     <textvar name="SHEET_NAME_40">......................................</textvar>
-    <textvar name="SHEET_NAME_5">Power - Sequencing</textvar>
+    <textvar name="SHEET_NAME_5">Sensorsignal Fail</textvar>
     <textvar name="SHEET_NAME_6">Revision History</textvar>
-    <textvar name="SHEET_NAME_7">......................................</textvar>
+    <textvar name="SHEET_NAME_7">Power - Sequencing</textvar>
     <textvar name="SHEET_NAME_8">......................................</textvar>
     <textvar name="SHEET_NAME_9">......................................</textvar>
     <textvar name="VARIANT">DRAFT</textvar>
@@ -105,10 +105,10 @@
     </sheet>
     <sheet number="3" name="/FS_Germany_Rules_BSPD/" tstamps="/c3248a14-5038-459a-b8df-95ac68c8eb9f/">
       <title_block>
-        <title/>
-        <company/>
-        <rev/>
-        <date/>
+        <title>FS Germany Ruleset BSPD</title>
+        <company>Green Lion Racing</company>
+        <rev>+ (Unreleased)</rev>
+        <date>Date2</date>
         <source>FS_Germany_Rules_BSPD.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -139,13 +139,13 @@
         <comment number="9" value=""/>
       </title_block>
     </sheet>
-    <sheet number="5" name="/Power - Sequencing/" tstamps="/5fb05893-0da3-4f58-a52b-cb6d6f4cb80b/">
+    <sheet number="5" name="/Block Diagram/Sensorsignal Fail/" tstamps="/82da9dbf-ba38-4d08-ba35-a220fa2963b1/a04eddc0-7ca5-463c-919d-db5c81446b0c/">
       <title_block>
-        <title>Power - Sequencing</title>
+        <title>Check for Short/Openb Circuit on Sensordata</title>
         <company>Green Lion Racing</company>
         <rev>+ (Unreleased)</rev>
         <date>Date2</date>
-        <source>Power - Sequencing.kicad_sch</source>
+        <source>Sensorsignal Fail.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -175,9 +175,324 @@
         <comment number="9" value=""/>
       </title_block>
     </sheet>
+    <sheet number="7" name="/Power - Sequencing/" tstamps="/5fb05893-0da3-4f58-a52b-cb6d6f4cb80b/">
+      <title_block>
+        <title>Power - Sequencing</title>
+        <company>Green Lion Racing</company>
+        <rev>+ (Unreleased)</rev>
+        <date>Date2</date>
+        <source>Power - Sequencing.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
   </design>
-  <components/>
-  <libparts/>
-  <libraries/>
-  <nets/>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Project Architecture"/>
+      <property name="Sheetfile" value="Project Architecture.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/"/>
+      <tstamps>48a322f8-480c-4481-8a26-48fb2d9c1274</tstamps>
+    </comp>
+    <comp ref="K1">
+      <value>J1071CS5VDC.36</value>
+      <footprint>J1071CS5VDC.36_CRS</footprint>
+      <datasheet>J1071CS5VDC.36</datasheet>
+      <fields>
+        <field name="Footprint">J1071CS5VDC.36_CRS</field>
+        <field name="Datasheet">J1071CS5VDC.36</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MBr_Library" part="J1071CS5VDC.36" description=""/>
+      <property name="Sheetname" value="Project Architecture"/>
+      <property name="Sheetfile" value="Project Architecture.kicad_sch"/>
+      <property name="ki_keywords" value="J1071CS5VDC.36"/>
+      <property name="ki_fp_filters" value="J1071CS5VDC.36_CRS"/>
+      <sheetpath names="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/"/>
+      <tstamps>6ff93140-9b43-45e4-89c1-3fed545f4256</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="MBr_Library" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Project Architecture"/>
+      <property name="Sheetfile" value="Project Architecture.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/"/>
+      <tstamps>ce4ed500-486c-43d5-a615-70aa6e2beebf</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="MBr_Library" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Project Architecture"/>
+      <property name="Sheetfile" value="Project Architecture.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/"/>
+      <tstamps>92804089-4ad2-4506-9213-dc20e3ff2900</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="MBr_Library" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Project Architecture"/>
+      <property name="Sheetfile" value="Project Architecture.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/"/>
+      <tstamps>bbb92698-365a-4b25-b8d6-7b31cf1b5882</tstamps>
+    </comp>
+    <comp ref="RV1">
+      <value>R_Potentiometer</value>
+      <datasheet>~</datasheet>
+      <description>Potentiometer</description>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Potentiometer</field>
+      </fields>
+      <libsource lib="Device" part="R_Potentiometer" description="Potentiometer"/>
+      <property name="Sheetname" value="Project Architecture"/>
+      <property name="Sheetfile" value="Project Architecture.kicad_sch"/>
+      <property name="ki_keywords" value="resistor variable"/>
+      <property name="ki_fp_filters" value="Potentiometer*"/>
+      <sheetpath names="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/"/>
+      <tstamps>03347723-111f-4563-a44c-dce8ba69bc08</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>LM393</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/lm393.pdf</datasheet>
+      <description>Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8</description>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/lm393.pdf</field>
+        <field name="Description">Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8</field>
+      </fields>
+      <libsource lib="Comparator" part="LM393" description="Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8"/>
+      <property name="Sheetname" value="Project Architecture"/>
+      <property name="Sheetfile" value="Project Architecture.kicad_sch"/>
+      <property name="ki_keywords" value="cmp open collector"/>
+      <property name="ki_fp_filters" value="SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* SOP*5.28x5.23mm*P1.27mm* VSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm*"/>
+      <sheetpath names="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/"/>
+      <tstamps>bd5cec38-1de9-4b28-9e83-cc9a13429e93 a1350544-3f3c-4259-8a0d-f89999cae619 95b69cc0-02be-4519-8a9b-74f8c45c7668</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Comparator" part="LM393">
+      <description>Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8</description>
+      <docs>http://www.ti.com/lit/ds/symlink/lm393.pdf</docs>
+      <footprints>
+        <fp>SOIC*3.9x4.9mm*P1.27mm*</fp>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>SOP*5.28x5.23mm*P1.27mm*</fp>
+        <fp>VSSOP*3x3mm*P0.65mm*</fp>
+        <fp>TSSOP*4.4x3mm*P0.65mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM393</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/lm393.pdf</field>
+        <field name="Description">Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="open_collector"/>
+        <pin num="2" name="-" type="input"/>
+        <pin num="3" name="+" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="+" type="input"/>
+        <pin num="6" name="-" type="input"/>
+        <pin num="7" name="" type="open_collector"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R_Potentiometer">
+      <description>Potentiometer</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Potentiometer*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">R_Potentiometer</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Potentiometer</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MBr_Library" part="J1071CS5VDC.36">
+      <docs>J1071CS5VDC.36</docs>
+      <footprints>
+        <fp>J1071CS5VDC.36_CRS</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">K</field>
+        <field name="Value">J1071CS5VDC.36</field>
+        <field name="Footprint">J1071CS5VDC.36_CRS</field>
+        <field name="Datasheet">J1071CS5VDC.36</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="unspecified"/>
+        <pin num="2" name="2" type="unspecified"/>
+        <pin num="3" name="3" type="unspecified"/>
+        <pin num="4" name="4" type="unspecified"/>
+        <pin num="5" name="5" type="unspecified"/>
+      </pins>
+    </libpart>
+    <libpart lib="MBr_Library" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Comparator">
+      <uri>/usr/share/kicad/symbols//Comparator.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>/usr/share/kicad/symbols//Device.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="2" name="+5V" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="V+" pintype="power_in"/>
+    </net>
+    <net code="4" name="/Project Architecture/THRESHOLD_POWER" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="-" pintype="input"/>
+    </net>
+    <net code="5" name="CURRENT_SENSOR" class="Default">
+      <node ref="U1" pin="3" pinfunction="+" pintype="input"/>
+    </net>
+    <net code="6" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="V-" pintype="power_in"/>
+    </net>
+    <net code="7" name="unconnected-(K1-Pad1)" class="Default">
+      <node ref="K1" pin="1" pinfunction="1" pintype="unspecified"/>
+    </net>
+    <net code="8" name="unconnected-(K1-Pad2)" class="Default">
+      <node ref="K1" pin="2" pinfunction="2" pintype="unspecified"/>
+    </net>
+    <net code="9" name="unconnected-(K1-Pad3)" class="Default">
+      <node ref="K1" pin="3" pinfunction="3" pintype="unspecified"/>
+    </net>
+    <net code="10" name="unconnected-(K1-Pad4)" class="Default">
+      <node ref="K1" pin="4" pinfunction="4" pintype="unspecified"/>
+    </net>
+    <net code="11" name="unconnected-(K1-Pad5)" class="Default">
+      <node ref="K1" pin="5" pinfunction="5" pintype="unspecified"/>
+    </net>
+    <net code="12" name="unconnected-(R1-Pad1)" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="unconnected-(R1-Pad2)" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="14" name="unconnected-(R4-Pad1)" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="unconnected-(R4-Pad2)" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="16" name="unconnected-(RV1-Pad1)" class="Default">
+      <node ref="RV1" pin="1" pinfunction="1" pintype="passive+no_connect"/>
+    </net>
+    <net code="17" name="unconnected-(U1-Pad1)" class="Default">
+      <node ref="U1" pin="1" pintype="open_collector"/>
+    </net>
+    <net code="18" name="unconnected-(U1-Pad7)" class="Default">
+      <node ref="U1" pin="7" pintype="open_collector"/>
+    </net>
+    <net code="19" name="unconnected-(U1B-+-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="+" pintype="input"/>
+    </net>
+    <net code="20" name="unconnected-(U1B---Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="-" pintype="input"/>
+    </net>
+  </nets>
 </export>

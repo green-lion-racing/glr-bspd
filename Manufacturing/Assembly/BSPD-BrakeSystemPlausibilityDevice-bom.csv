@@ -1,1 +1,6 @@
 Row,Quantity Per PCB,References,Value,Datasheet,Footprint,Description,Manufacturer,Manufacturer Part Number,Supplier Part Number
+1,1,C1,100n,~,C_0603_1608Metric,Unpolarized capacitor,,,
+2,1,K1,J1071CS5VDC.36,J1071CS5VDC.36,J1071CS5VDC.36_CRS,,,,
+3,3,R1 R2 R4,10k,~,R_0603_1608Metric,Resistor,,,
+4,1,RV1,R_Potentiometer,~,,Potentiometer,,,
+5,1,U1,LM393,http://www.ti.com/lit/ds/symlink/lm393.pdf,SOIC-8_3.9x4.9mm_P1.27mm,"Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8",,,
