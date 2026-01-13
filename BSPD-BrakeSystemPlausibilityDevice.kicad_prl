@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 23,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -96,20 +96,20 @@
       13
     ],
     "col_widths": [
-      222,
-      207,
-      136,
-      99,
-      136,
-      140,
-      136,
-      105,
-      136,
-      136,
-      136,
-      136,
-      136,
-      136
+      333,
+      311,
+      204,
+      149,
+      204,
+      210,
+      204,
+      158,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204
     ],
     "custom_group_rules": [],
     "expanded_rows": [],

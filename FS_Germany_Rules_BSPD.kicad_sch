@@ -3,11 +3,17 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "c8a4ea30-66ed-496b-96b6-e053acc4d083")
-	(paper "A4")
+	(paper "A3")
+	(title_block
+		(title "FS Germany Ruleset BSPD")
+		(date "2026-01-11")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+	)
 	(lib_symbols)
 	(text "Formula Student Germany Ruleset"
 		(exclude_from_sim no)
-		(at 50.546 188.976 0)
+		(at 55.118 34.544 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -18,8 +24,31 @@
 		)
 		(uuid "9a84e331-98cc-4b5b-9a70-13b2d722a7ed")
 	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 142.24 12.7 0)
+		(size 167.64 12.7)
+		(margins 5.9999 5.9999 5.9999 5.9999)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 8 8)
+				(thickness 1.2)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "8c0b5189-5a2d-4588-b63e-3cd4414d6f1c")
+	)
 	(image
-		(at 132.08 53.34)
+		(at 142.24 77.47)
 		(scale 0.83278)
 		(uuid "00923e4e-1532-4c22-ac58-7b669d5f57d3")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAnAAAAIWCAYAAADXvrDkAAAAAXNSR0IArs4c6QAAAARnQU1BAACx"
@@ -2772,7 +2801,7 @@
 		)
 	)
 	(image
-		(at 223.52 60.96)
+		(at 233.68 85.09)
 		(scale 0.796439)
 		(uuid "010343e2-8bb9-42e4-983b-2d2a28f982e4")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAmIAAAKVCAYAAABswYdHAAAAAXNSR0IArs4c6QAAAARnQU1BAACx"
@@ -5485,7 +5514,7 @@
 		)
 	)
 	(image
-		(at 48.26 54.61)
+		(at 58.42 78.74)
 		(scale 0.612028)
 		(uuid "086aefbc-1a66-41e0-a48b-a0091e570b5b")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAmIAAALmCAYAAADhd/goAAAAAXNSR0IArs4c6QAAAARnQU1BAACx"
@@ -9069,7 +9098,7 @@
 		)
 	)
 	(image
-		(at 48.26 106.68)
+		(at 58.42 130.81)
 		(scale 0.619793)
 		(uuid "127399a5-57bc-4604-835c-d848792c4e97")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAmEAAADVCAYAAAAfMScBAAAAAXNSR0IArs4c6QAAAARnQU1BAACx"
@@ -10049,7 +10078,7 @@
 		)
 	)
 	(image
-		(at 132.08 105.41)
+		(at 142.24 129.54)
 		(scale 0.834235)
 		(uuid "31c7126f-ef8d-4320-8b1e-2e4874a4fa5f")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAmcAAACQCAYAAABNusyZAAAAAXNSR0IArs4c6QAAAARnQU1BAACx"
@@ -10731,7 +10760,7 @@
 		)
 	)
 	(image
-		(at 223.52 121.92)
+		(at 233.68 146.05)
 		(scale 0.797603)
 		(uuid "9cc329a9-7986-4d56-9fba-a0a3ca03a1f7")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAmcAAAC9CAYAAAD2iNpxAAAAAXNSR0IArs4c6QAAAARnQU1BAACx"

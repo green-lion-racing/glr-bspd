@@ -5,7 +5,7 @@
 	(uuid "f9e05184-c88b-4a88-ae9c-ab2bdb32be7c")
 	(paper "A3")
 	(title_block
-		(date "2025-01-12")
+		(date "2026-01-11")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -1768,7 +1768,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "6")
+					(page "15")
 				)
 			)
 		)
@@ -1813,7 +1813,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "7")
+					(page "14")
 				)
 			)
 		)
@@ -1960,4 +1960,59 @@
 		)
 	)
 	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "KDT_Template_PCB_A3.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WCTIfUiAEbldCHgWD3QESom6dsY64NghKh3HGpA9mCxMw/zaM5ghpEREwJoAGUAbQCvH+sM
+				7tClS9/a7tGy/EWLN/hazHtnzihv0OdqOR3fj7biZns+NNR5SQftzjU9vqGhXtM/dcd9+l0AAAKC
+				EWn/KK+DtbFu5zfhyHKdt9WP/2M4zDkxKqnjfEf9pQIgIBhFpk3HgldUCC+KGZy+0enSpescZrAT
+				Zo4b6kUNFrZitrjpPR9fvJ/lD1oPlVJemmvXaqAiaK1R+jd+0FGeu0dSqFKfHIpWlxwOR06sANg4
+				e6ZX6mMeWdPyffrN2VVilbqsqJMG8aW+7Y/epXdwHQN/7vhUbtu2QnxeN5lQFnI6PWj6Tb/qPo6x
+				6TCXC2RiovV8gx/KuoJh2zIQiFkvba48CuQCyXSWmcD5jrf0FoxulE6KZVSuLF2Fq8xM82zW7No8
+				uVZqsEJ7NUdlveR0xAGRsDrX9z/oYvnGAQGBYbrUKL2wTVLqFNMuKamGk2SeaRSBkcDMkHyQT0Xw
+				wyGTGJ0jaNvK6vFxla/rHpfsqlm47/fhbWjZhmHhKIprm9nmW3QRikXjcRUUtiMxLzbs8ziIhctk
+				Gc02tpmOtlkh5+wmnNdJIA06LZ3ngFwCgQuo8aFDJTKSlCQZxpEIIdAwLJ16QjAQF+EQhEEQBAEa
+				BKEIkFFECYgAIkKMQAQyFZiUD7FkwG+XZZ30NV7tHvGauQAlRZYUc1LlBbHyWVnYYtdbMuZIU0A6
+				LIrQ3Sc/H0HI4YzvW6DM1ks8uZvRm4fJEae1vWjOnQ11IeQWu41PjpaW1lgFUlQazFDnANfvKWmb
+				mk8si6gUGipKS4rAf8gl95IjHVObCa0yB7yIo8VKQe43GQKoI6wq1B2ojBq9rfmr02k/Obo3Ikbj
+				DMjY8wXkSP3WI+yHxi1hjyf93lDQISV/+ATItnqE71AKysMPKlfexLi2NBv+PplfZ+bTxxCYW3Pn
+				sx4dVHk79UBQpfGrMNBz6hpwQ/U1dYAI2aTUHVuxyUAJXaNmrHVPZ1oQdeY5j7pBnEP1JqQgSqaM
+				p1pnb9YT6RryEIZCEGwhftf9YWeU1PhbNFrLCXYJFGzDNhrIsPJNXZrStiyU/Djy4FA53Y5Sb5I5
+				fCd9L9//GlNfRlE2iEr4TjEYUtWsjTVacYnsfzlyiOD6xoPi3MSscdlcRsQJ7+SZD0lKe74sC4gc
+				3AuOxFtNiROt63TqaXXxv4xdRyuouSZpjmQbmhtydTYpkYM1JYguxRLihPzRTh79zGP9u5Rz/Fp2
+				mEwDsEXr3gBvoD7xZBUBBNzeNeIAxMOMaM00pa0C/UWZbkbimbwKoTYk6CyFM/RBee8xCIxSGDmS
+				lztv7yV8YOgcg9jzdFe/oWG8M8BF+eZt+b5PfDKz6R/IQk96NcHTl1afoGskECCrYqQ8dQK/CZQQ
+				ShNt/i+R3fzSXC6uk4IB8gqDPZHdr8ktsqAZTxZoe9Evp9x/daEybaBGOVwF|
+			)
+			(checksum "71E684AB8303FD5A18B3D5E197034553")
+		)
+		(file
+			(name "KDT_Template_PCB_GIT_A3.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAEI0UkANZmeSEAtxsWHOQOmnOCldlZDsbVIVxnj36efFbIB9os/f+hnghuAGsAcQAh69M3
+				2GqLdRb36NOnb113WVVuyYq3aDWZ986aUN6eztWTOr4dXclwc+xoyKg13bM3l2TxHQ2ZRd2ebrlL
+				dhcAgIAgJNq2nNahCqu7seEYqlznXbXFtmM4UEqvn+8431LbUQEQEJQgUrip4gUVAolqc31b67FU
+				vrElySxS35769Ok6j1ncjFnjhsx6Q4UrmStOsp+Xlrxg5VasnJ9zWpprVmqAImitTdpubEU3ce4u
+				RZ/snXKmz3xqNJpJrwJg48yhnr2XOVTRynfJbs3O5pW9z8xU0iK+77vaNSsmpZ2E+7qI13hKK93n
+				8CwdA3duaX9u25ZCgF8nkUwWk/ofNG1JNtWBHCPsLhaLRy+yfr5F+8macl27MrbXUt/Es3iYrjIt
+				+jjf8o5s5frtn/6F/UxVOgpHoZjmGM0wa+PkLHtDNdaruZ+ZNakjDogBgWEr68P3dSAQm2JBCR8W
+				7hGCnoP61P6ta5v//pdmzfkZLoI5pj3iEomZEQE9EEXwwwGb19PSsytlWlrqAXIUsOseFszKsHFf
+				0I63oWEho8JNFNZGsRBcdJBJJfNxFBOuITIvtgv8OK/CYTDssY0rZqMDgROo0aVDJTKSpCDJMAaR
+				CCHQMAyhekIwEBXhEIRCEAThOQRBBIgwowREKAkxApFgKCiZHq5UDmW8NV0NZH0sxTFXEc6DZqXV
+				xZZjnyB7u1DWSSPE094jXjMX9KTogWI/qjyElXcq+xQTPksSH3F+oRuKovruL79IQQhC+vf0JbN1
+				JZ6guvQG79aK822Qs0Zn1yyEiWLpx/jy0icYf4GGlV6xonMw6leQtKBmncwiuQUNL6XlQuB3dOF2
+				wiUB5/LKEvAiu1E+BdwvGwFosqyKqYugCET0NuZvLZ1ek6O54WA0ztCdPb8id/YbQ94Pg1vgvZ10
+				viHrQEpA4TPMtaVWGGilsA8//F+57nF0aa4xs8nkcm4/DYXAXLqdzxfdTSkC9fBQsrZXLKAa1zV8
+				R7WFOnCEbLCSj21sQ0DleA2Xsck9xXRx+nI8cuogmPP7NU3BFpwMnmsdHEe9pnPpEZbO9Vtmbpe9
+				wA6XqFS+X2NQTpCXQPoxrLwBAx7YzZjUNckuy96+j8P+fYKz2CiFkMuBMHabvJcZS1cFhcYhFJJM
+				Ck4hVDRhxxqxb7FWc4qk6rhxgINOucw+XH0k5hojTrRHS6JmLc9VQiwRNAZ7Ejc1XJzOelOnwV8X
+				15dhJ2i+mvdkryPDBsqGd50kSuSgTLGqC7GEOJYPtyvuTD9M8S60H6y2CkyABdiy1Wvx6vITtIHC
+				YODBo+ccDkUwk7ZSOwmsQn9xli4hzH+nClYbeiULLYZkUEZ4QMEawaEc1cu9VyReMWB0SUEEeVrJ
+				D8rW3iXjcnfzsvzeBz6bZrr8sdA7XzH69JLVJ+maA8m9Kl/KUSfbszEAodzR5f/GtBtfmshFLylr
+				Ia/GQByZ50rdIhuapWSBtBf9gsptSBdq2AZqlMNV|
+			)
+			(checksum "B3B320E399D98FB192E8BD1F84DCF2CF")
+		)
+	)
 )

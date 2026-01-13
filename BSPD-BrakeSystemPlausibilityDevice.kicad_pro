@@ -992,7 +992,7 @@
       "version": 1
     },
     "net_format_name": "KiCad",
-    "page_layout_descr_file": "Templates/KDT_Template_GIT.kicad_wks",
+    "page_layout_descr_file": "kicad-embed://KDT_Template_PCB_GIT_A3.kicad_wks",
     "plot_directory": "Schematic/",
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
@@ -1022,12 +1022,16 @@
       "Project Architecture"
     ],
     [
-      "5fb05893-0da3-4f58-a52b-cb6d6f4cb80b",
-      "Power - Sequencing"
+      "a04eddc0-7ca5-463c-919d-db5c81446b0c",
+      "Sensorsignal Fail"
     ],
     [
       "6e125bd6-2f99-4e5d-b3ea-4899f4540739",
       "Revision History"
+    ],
+    [
+      "5fb05893-0da3-4f58-a52b-cb6d6f4cb80b",
+      "Power - Sequencing"
     ]
   ],
   "text_variables": {
@@ -1058,8 +1062,8 @@
     "SHEET_NAME_11": "......................................",
     "SHEET_NAME_12": "......................................",
     "SHEET_NAME_13": "......................................",
-    "SHEET_NAME_14": "......................................",
-    "SHEET_NAME_15": "......................................",
+    "SHEET_NAME_14": "Revision History",
+    "SHEET_NAME_15": "Power - Sequencing",
     "SHEET_NAME_16": "......................................",
     "SHEET_NAME_17": "......................................",
     "SHEET_NAME_18": "......................................",
@@ -1088,11 +1092,11 @@
     "SHEET_NAME_39": "......................................",
     "SHEET_NAME_4": "Project Architecture",
     "SHEET_NAME_40": "......................................",
-    "SHEET_NAME_5": "Section B -Title B",
-    "SHEET_NAME_6": "Power - Sequencing",
-    "SHEET_NAME_7": "Revision History",
+    "SHEET_NAME_5": "......................................",
+    "SHEET_NAME_6": "......................................",
+    "SHEET_NAME_7": "......................................",
     "SHEET_NAME_8": "......................................",
     "SHEET_NAME_9": "......................................",
-    "VARIANT": ""
+    "VARIANT": "Draft"
   }
 }

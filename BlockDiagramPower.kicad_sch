@@ -1,0 +1,587 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "cf229262-a312-40ac-b646-198f9ba2adfd")
+	(paper "A3")
+	(title_block
+		(title "Block Diagram Power")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 85.344 74.93)
+		(end 86.36 75.692)
+		(stroke
+			(width 0.001)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 0 1)
+		)
+		(uuid 00c19e8c-b243-43a3-872c-62680098470c)
+	)
+	(rectangle
+		(start 101.727 47.879)
+		(end 102.362 48.641)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 255 0 171 1)
+		)
+		(fill
+			(type color)
+			(color 255 0 171 1)
+		)
+		(uuid 033719f5-2d6e-4f37-937f-a2a4947cf908)
+	)
+	(rectangle
+		(start 101.727 66.929)
+		(end 102.362 67.691)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 212 0 32 1)
+		)
+		(fill
+			(type color)
+			(color 212 0 32 1)
+		)
+		(uuid 0b8229c0-5a0d-4ff5-8d58-1b43a2bbebd2)
+	)
+	(rectangle
+		(start 71.12 59.69)
+		(end 101.6 74.93)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 200 0 0.5019607843)
+		)
+		(fill
+			(type color)
+			(color 255 200 0 0.5019607843)
+		)
+		(uuid 26433133-68f1-427d-9c60-3e5b613932e2)
+	)
+	(rectangle
+		(start 70.358 66.929)
+		(end 70.993 67.691)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 200 50 50 1)
+		)
+		(fill
+			(type color)
+			(color 200 50 50 1)
+		)
+		(uuid 32219a32-aad7-442a-8575-d64676977f56)
+	)
+	(circle
+		(center 54.61 67.31)
+		(radius 1.016)
+		(stroke
+			(width 0)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(fill
+			(type color)
+			(color 198 71 194 1)
+		)
+		(uuid 34d86c6f-d579-489b-b544-a0e06d684230)
+	)
+	(rectangle
+		(start 71.12 34.29)
+		(end 101.6 55.88)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 200 0 0.5019607843)
+		)
+		(fill
+			(type color)
+			(color 255 200 0 0.5019607843)
+		)
+		(uuid 76a905b3-f6fc-4556-ab78-892b1d135d16)
+	)
+	(rectangle
+		(start 63.5 33.02)
+		(end 109.22 81.28)
+		(stroke
+			(width 1.27)
+			(type default)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 92b2b718-6f53-42cd-81fb-3e8970ba0275)
+	)
+	(circle
+		(center 54.61 48.26)
+		(radius 1.016)
+		(stroke
+			(width 0)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(fill
+			(type color)
+			(color 198 71 194 1)
+		)
+		(uuid be6769d1-f91b-4b2e-a07c-ab2ad6447c85)
+	)
+	(rectangle
+		(start 70.358 47.879)
+		(end 70.993 48.641)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 200 50 50 1)
+		)
+		(fill
+			(type color)
+			(color 200 50 50 1)
+		)
+		(uuid d9282670-b8c0-4bf5-9009-290772342e34)
+	)
+	(text "+??V"
+		(exclude_from_sim no)
+		(at 119.38 55.88 0)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.286 2.286)
+				(thickness 0.4572)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "39076ac6-eae2-42e4-bdff-2578a44b4d60")
+	)
+	(text "+24V0"
+		(exclude_from_sim no)
+		(at 49.53 36.83 0)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.286 2.286)
+				(thickness 0.4572)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4389459f-9809-4a33-89af-f3eeb77d23a4")
+	)
+	(text "+5V0"
+		(exclude_from_sim no)
+		(at 120.65 36.83 0)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.286 2.286)
+				(thickness 0.4572)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "43a1b43d-0a01-4c71-8437-a985e7bdc40b")
+	)
+	(text "From LVMS"
+		(exclude_from_sim no)
+		(at 26.162 35.306 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "6290db30-b357-4788-8786-c515def124b1")
+	)
+	(text "Buck Converter\n+24V -> +5V\nDiodes Inc AP64060"
+		(exclude_from_sim no)
+		(at 86.614 45.72 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+			)
+			(href "https://www.digikey.de/en/products/detail/diodes-incorporated/AP64060QWU-7/16186480")
+		)
+		(uuid "97edc027-bb98-48e4-b5e2-843f1e216854")
+	)
+	(text_box "Page #"
+		(exclude_from_sim no)
+		(at 62.23 26.67 0)
+		(size 13.97 5.08)
+		(margins 1.7144 1.7144 1.7144 1.7144)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.286 2.286)
+				(thickness 0.4572)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "482dd500-ec76-46e8-98da-8c5f6af6e697")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 135.89 20.32 0)
+		(size 165.1 12.7)
+		(margins 5.9999 5.9999 5.9999 5.9999)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 8 8)
+				(thickness 1.2)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "820cc0b1-6ff9-45a9-a2df-a735d1a71792")
+	)
+	(text_box "Block\nDescription"
+		(exclude_from_sim no)
+		(at 73.66 62.23 0)
+		(size 25.4 10.16)
+		(margins 1.7144 1.7144 1.7144 1.7144)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "8ec39e30-1616-4805-ae29-632bc7c9822b")
+	)
+	(polyline
+		(pts
+			(xy 102.108 67.31) (xy 116.84 67.31)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 212 0 32 1)
+		)
+		(uuid "084bd1a4-81b7-4234-9db9-747dea5b5b4f")
+	)
+	(polyline
+		(pts
+			(xy 54.61 48.26) (xy 54.61 57.15)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(uuid "19188a48-63fc-44f0-87a4-b45191cd8cc5")
+	)
+	(polyline
+		(pts
+			(xy 70.612 67.31) (xy 54.61 67.31)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(uuid "2990074f-4ac6-4f65-8250-d4cb52f8f08c")
+	)
+	(polyline
+		(pts
+			(xy 70.612 48.26) (xy 54.61 48.26)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(uuid "3154f07a-af10-414d-825c-8631966f6de5")
+	)
+	(polyline
+		(pts
+			(xy 116.84 38.1) (xy 116.84 48.26)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 255 0 171 1)
+		)
+		(uuid "4201b90c-a7dd-497d-b837-6416da66330c")
+	)
+	(polyline
+		(pts
+			(xy 85.852 97.79) (xy 90.932 97.79)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "43e447c8-f23f-4e3b-ae0c-69aefc4efaa6")
+	)
+	(polyline
+		(pts
+			(xy 116.84 57.15) (xy 116.84 67.31)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 212 0 32 1)
+		)
+		(uuid "5085910b-d89b-4e48-8d64-ec3ea40e9c2b")
+	)
+	(polyline
+		(pts
+			(xy 80.772 97.79) (xy 85.852 97.79)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "6d23dbb9-02b9-4ed3-9134-50a0048bb0a7")
+	)
+	(polyline
+		(pts
+			(xy 120.65 57.15) (xy 116.84 57.15)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 212 0 32 1)
+		)
+		(uuid "7da376d8-d24e-44ad-a565-048a20afe336")
+	)
+	(polyline
+		(pts
+			(xy 54.61 38.1) (xy 54.61 48.26)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(uuid "7f6d216f-44aa-44d6-8824-8f2ce9ba1914")
+	)
+	(polyline
+		(pts
+			(xy 25.4 38.1) (xy 45.72 38.1)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "7f9bb05f-2a58-4319-8138-2b2b58225554")
+	)
+	(polyline
+		(pts
+			(xy 41.91 34.29) (xy 45.72 38.1)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "94465fb8-588e-44bc-9996-c0c06e3fd2a1")
+	)
+	(polyline
+		(pts
+			(xy 85.852 81.28) (xy 82.042 81.28)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "98d9bf10-0c2c-44ce-a491-4fb1302f98df")
+	)
+	(polyline
+		(pts
+			(xy 85.852 75.438) (xy 85.852 97.79)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "ab15d35c-273b-4e89-b35d-e5df26992173")
+	)
+	(polyline
+		(pts
+			(xy 50.8 38.1) (xy 54.61 38.1)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(uuid "b8f5edd9-1c69-4e12-90d9-57af16636ea7")
+	)
+	(polyline
+		(pts
+			(xy 116.84 57.15) (xy 113.03 57.15)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 212 0 32 1)
+		)
+		(uuid "bf76b058-745c-4ca1-8f18-53b6282843b0")
+	)
+	(polyline
+		(pts
+			(xy 85.852 100.33) (xy 83.312 100.33)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "ca0668cf-6611-46bf-830a-0d98c9701201")
+	)
+	(polyline
+		(pts
+			(xy 88.392 100.33) (xy 85.852 100.33)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "d40c02e2-cc55-423c-a865-fdf255e67b07")
+	)
+	(polyline
+		(pts
+			(xy 116.84 38.1) (xy 113.03 38.1)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 255 0 171 1)
+		)
+		(uuid "e5d2772f-e1d4-4adf-b9ca-ba233b4518a7")
+	)
+	(polyline
+		(pts
+			(xy 41.91 41.91) (xy 45.72 38.1)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "ea681556-9460-4946-9f7d-987516ee023c")
+	)
+	(polyline
+		(pts
+			(xy 54.61 38.1) (xy 58.42 38.1)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(uuid "f0792db7-1c47-457e-868e-c2a93e662155")
+	)
+	(polyline
+		(pts
+			(xy 54.61 57.15) (xy 54.61 67.31)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 198 71 194 1)
+		)
+		(uuid "f45f2063-fbf0-4528-8e34-3b5f03b95bc0")
+	)
+	(polyline
+		(pts
+			(xy 120.65 38.1) (xy 116.84 38.1)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 255 0 171 1)
+		)
+		(uuid "f4969620-e8e8-494d-849f-1c888c8c8705")
+	)
+	(polyline
+		(pts
+			(xy 102.108 48.26) (xy 116.84 48.26)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 255 0 171 1)
+		)
+		(uuid "f914351f-9f8a-4900-93a9-ca144cb60ca2")
+	)
+	(polyline
+		(pts
+			(xy 89.662 81.28) (xy 85.852 81.28)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "fb6810ec-864d-4461-8462-cd94ed43f38f")
+	)
+	(polyline
+		(pts
+			(xy 85.852 102.87) (xy 84.582 102.87)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "fb8fa154-f84d-4b94-8f0c-3b05c10fd9a1")
+	)
+	(polyline
+		(pts
+			(xy 87.122 102.87) (xy 85.852 102.87)
+		)
+		(stroke
+			(width 1.016)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "fce1c2d0-ef3f-4fbb-b6b2-5e47c50acef4")
+	)
+)
