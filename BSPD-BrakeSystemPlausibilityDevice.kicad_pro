@@ -1053,6 +1053,8 @@
     "RELEASE_TITLE_1.1.0": "",
     "RELEASE_TITLE_UNRELEASED": "Version Unreleased not found.",
     "REVISION": "+ (Unreleased)",
+    "RELEASE_TITLE_UNRELEASED": "Version Unreleased not found.",
+    "REVISION": "+ (Unreleased)",
     "SHEET_NAME_1": "Cover Page",
     "SHEET_NAME_10": "......................................",
     "SHEET_NAME_11": "......................................",
@@ -1093,6 +1095,7 @@
     "SHEET_NAME_7": "Power - Sequencing",
     "SHEET_NAME_8": "......................................",
     "SHEET_NAME_9": "......................................",
+    "VARIANT": "DRAFT"
     "VARIANT": "DRAFT"
   }
 }
