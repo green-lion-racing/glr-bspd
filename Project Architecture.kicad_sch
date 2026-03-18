@@ -10567,7 +10567,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Hirose:Hirose_DF13-03P-1.25DSA_1x03_P1.25mm_Vertical"
+		(property "Footprint" "Connector_Hirose:Hirose_DF13-04P-1.25DSA_1x04_P1.25mm_Vertical"
 			(at 55.88 189.23 0)
 			(effects
 				(font
@@ -10586,6 +10586,33 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 55.88 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" ""
+			(at 55.88 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Rating" ""
+			(at 55.88 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Name" ""
 			(at 55.88 189.23 0)
 			(effects
 				(font
@@ -13232,7 +13259,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 360.68 218.44 90)
 			(effects
 				(font
@@ -13260,6 +13287,33 @@
 			)
 		)
 		(property "Sim.Pin" "1=K 2=A"
+			(at 360.68 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" ""
+			(at 360.68 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Rating" ""
+			(at 360.68 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Name" ""
 			(at 360.68 218.44 0)
 			(effects
 				(font
@@ -13309,7 +13363,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT95P280X100-6N"
+		(property "Footprint" "SamacSys_Parts:SOT95P280X100-6N"
 			(at 213.36 149.53 0)
 			(effects
 				(font
@@ -19019,7 +19073,7 @@
 				)
 			)
 		)
-		(property "Footprint" "J1071CS5VDC36"
+		(property "Footprint" "SamacSys_Parts:J1071CS5VDC36"
 			(at 116.84 149.53 0)
 			(effects
 				(font
