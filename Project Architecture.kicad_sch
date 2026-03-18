@@ -8845,7 +8845,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 142.24) (xy 322.58 143.51)
+			(xy 322.58 137.16) (xy 322.58 143.51)
 		)
 		(stroke
 			(width 0)
@@ -16548,7 +16548,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 322.58 142.24 0)
+		(at 322.58 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16556,7 +16556,7 @@
 		(dnp no)
 		(uuid "b86f87fb-1055-4840-852d-63ec16547aac")
 		(property "Reference" "#PWR023"
-			(at 322.58 146.05 0)
+			(at 322.58 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16565,7 +16565,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 322.58 138.938 0)
+			(at 322.58 133.858 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16573,7 +16573,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 322.58 142.24 0)
+			(at 322.58 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16582,7 +16582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 322.58 142.24 0)
+			(at 322.58 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16591,7 +16591,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 322.58 142.24 0)
+			(at 322.58 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
