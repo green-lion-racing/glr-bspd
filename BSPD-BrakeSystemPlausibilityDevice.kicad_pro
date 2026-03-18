@@ -1040,8 +1040,8 @@
         },
         {
           "group_by": false,
-          "label": "L (\u00b5H)",
-          "name": "L (\u00b5H)",
+          "label": "L (µH)",
+          "name": "L (µH)",
           "show": false
         },
         {
@@ -1106,8 +1106,8 @@
         },
         {
           "group_by": false,
-          "label": "RDC max. (m\u03a9)",
-          "name": "RDC max. (m\u03a9)",
+          "label": "RDC max. (mΩ)",
+          "name": "RDC max. (mΩ)",
           "show": false
         },
         {
@@ -1235,10 +1235,6 @@
       "Block Diagram"
     ],
     [
-      "a04eddc0-7ca5-463c-919d-db5c81446b0c",
-      "Sensor Sim Data"
-    ],
-    [
       "c3248a14-5038-459a-b8df-95ac68c8eb9f",
       "FS_Germany_Rules_BSPD"
     ],
@@ -1256,28 +1252,28 @@
     ]
   ],
   "text_variables": {
-    "ASSEMBLY_NOTES": "",
-    "BOARD_NAME": "BSPD",
-    "COMPANY": "Green Lion Racing",
-    "DESIGNER": "Marius Breuer",
-    "FABRICATION_NOTES": "",
-    "GIT_HASH_PCB": "83d7603",
-    "GIT_HASH_SCH": "83d7603",
+    "ASSEMBLY_NOTES": "ASSEMBLY NOTES",
+    "BOARD_NAME": "Board Name",
+    "COMPANY": "Company",
+    "DESIGNER": "Author",
+    "FABRICATION_NOTES": "FABRICATION NOTES",
+    "GIT_HASH_PCB": "",
+    "GIT_HASH_SCH": "",
     "GIT_URL": "https://github.com/Ma-Breuer/Green-Lion-Racing-BSPD",
-    "PROJECT_NAME": "Green-Lion-Racing-BSPD",
+    "PROJECT_NAME": "Project Name",
     "RELEASE_BODY_1.0.0": "",
     "RELEASE_BODY_1.0.1": "",
     "RELEASE_BODY_1.0.2": "",
     "RELEASE_BODY_1.1.0": "",
-    "RELEASE_BODY_UNRELEASED": "Version Unreleased not found.",
-    "RELEASE_DATE": "18-Mar-2026",
-    "RELEASE_DATE_NUM": "2026-03-18",
+    "RELEASE_BODY_UNRELEASED": "",
+    "RELEASE_DATE": "DD-MMM-YYYY",
+    "RELEASE_DATE_NUM": "YYYY-MM-DD",
     "RELEASE_TITLE_1.0.0": "",
     "RELEASE_TITLE_1.0.1": "",
     "RELEASE_TITLE_1.0.2": "",
     "RELEASE_TITLE_1.1.0": "",
-    "RELEASE_TITLE_UNRELEASED": "Version Unreleased not found.",
-    "REVISION": "+ (Unreleased)",
+    "RELEASE_TITLE_UNRELEASED": "",
+    "REVISION": "",
     "SHEET_NAME_1": "Cover Page",
     "SHEET_NAME_10": "......................................",
     "SHEET_NAME_11": "......................................",
@@ -1300,7 +1296,7 @@
     "SHEET_NAME_27": "......................................",
     "SHEET_NAME_28": "......................................",
     "SHEET_NAME_29": "......................................",
-    "SHEET_NAME_3": "Sensor Sim Data",
+    "SHEET_NAME_3": "Formula Student Rules",
     "SHEET_NAME_30": "......................................",
     "SHEET_NAME_31": "......................................",
     "SHEET_NAME_32": "......................................",
@@ -1311,13 +1307,13 @@
     "SHEET_NAME_37": "......................................",
     "SHEET_NAME_38": "......................................",
     "SHEET_NAME_39": "......................................",
-    "SHEET_NAME_4": "FS_Germany_Rules_BSPD",
+    "SHEET_NAME_4": "Formula Student Rules",
     "SHEET_NAME_40": "......................................",
     "SHEET_NAME_5": "Project Architecture",
     "SHEET_NAME_6": "Sensors",
     "SHEET_NAME_7": "Revision History",
     "SHEET_NAME_8": "......................................",
     "SHEET_NAME_9": "......................................",
-    "VARIANT": "DRAFT"
+    "VARIANT": "Draft"
   }
 }

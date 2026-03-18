@@ -1912,6 +1912,20 @@
 		(uuid f1ac6c0f-7bfd-4081-b9f2-d1607ca7b318)
 	)
 	(rectangle
+		(start 127 219.71)
+		(end 157.48 237.49)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 255 0 0 0.5019607843)
+		)
+		(fill
+			(type color)
+			(color 255 0 0 0.5019607843)
+		)
+		(uuid f36bd9b1-1263-4f10-87ae-ac8ea855807f)
+	)
+	(rectangle
 		(start 73.406 67.691)
 		(end 74.041 68.453)
 		(stroke
@@ -4538,52 +4552,6 @@
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/82da9dbf-ba38-4d08-ba35-a220fa2963b1"
 					(reference "#G2")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 127 218.44)
-		(size 30.48 19.05)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 255 0 0 0.5019607843)
-		)
-		(fill
-			(color 255 0 0 0.5020)
-		)
-		(uuid "a04eddc0-7ca5-463c-919d-db5c81446b0c")
-		(property "Sheetname" "Sensor Sim Data"
-			(at 127 217.3634 0)
-			(effects
-				(font
-					(face "Arial")
-					(size 2 2)
-					(thickness 0.254)
-					(bold yes)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Pressure Sensor.kicad_sch"
-			(at 127 238.0746 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "BSPD-BrakeSystemPlausibilityDevice"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/82da9dbf-ba38-4d08-ba35-a220fa2963b1"
-					(page "3")
 				)
 			)
 		)
