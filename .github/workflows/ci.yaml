@@ -21,7 +21,7 @@ env:
   kibot_variant: PRELIMINARY
 
   # Set the KiCad version to 9
-  kicad_version: 9
+  kicad_version: 8
 
   kibot_log: kibot_run.log
  
