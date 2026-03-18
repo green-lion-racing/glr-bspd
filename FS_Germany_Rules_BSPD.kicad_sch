@@ -13024,7 +13024,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "514b9891-b3dc-4d74-84e0-59f250a72175")
-		(property "Reference" "#G5"
+		(property "Reference" "#G3"
 			(at 384.81 235.3941 0)
 			(effects
 				(font
@@ -13072,7 +13072,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c3248a14-5038-459a-b8df-95ac68c8eb9f"
-					(reference "#G5")
+					(reference "#G3")
 					(unit 1)
 				)
 			)

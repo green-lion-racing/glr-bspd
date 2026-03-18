@@ -1,0 +1,75 @@
+02-08 17:35:05 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 409:Plugin executed on: 'win32'
+02-08 17:35:05 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 410:Plugin executed with python version: '3.11.5 (main, Sep 17 2025, 01:04:48) [MSC v.1944 64 bit (AMD64)]'
+02-08 17:35:05 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 411:KiCad build version: 9.0.6
+02-08 17:35:05 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 412:Plugin version: 4.0.3
+02-08 17:35:05 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 413:Frame repr: <wx._core.Frame object at 0x000001F0B738B400>
+02-08 17:55:31 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:34 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:35 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:38 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:39 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:39 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:55:39 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:55:39 svg2mod 304:  Inlining 1 segments...
+02-08 17:55:39 svg2mod 339:  Writing Text with 27 points
+02-08 17:55:39 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:39 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:39 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:55:39 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:55:39 svg2mod 304:  Inlining 2 segments...
+02-08 17:55:39 svg2mod 339:  Writing Text with 42 points
+02-08 17:55:40 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:40 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:40 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:55:40 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:55:40 svg2mod 304:  Inlining 1 segments...
+02-08 17:55:40 svg2mod 339:  Writing Text with 27 points
+02-08 17:55:40 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:40 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:41 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:55:41 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:55:41 svg2mod 304:  Inlining 2 segments...
+02-08 17:55:41 svg2mod 339:  Writing Text with 55 points
+02-08 17:55:41 svg2mod 339:  Writing Text with 12 points
+02-08 17:55:41 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:41 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:55:41 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:55:41 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:55:41 svg2mod 304:  Inlining 5 segments...
+02-08 17:55:41 svg2mod 339:  Writing Text with 113 points
+02-08 17:55:41 svg2mod 339:  Writing Text with 21 points
+02-08 17:55:41 svg2mod 339:  Writing Text with 12 points
+02-08 17:55:51 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:55:51 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:55:51 svg2mod 304:  Inlining 5 segments...
+02-08 17:55:51 svg2mod 339:  Writing Text with 113 points
+02-08 17:55:51 svg2mod 339:  Writing Text with 21 points
+02-08 17:55:51 svg2mod 339:  Writing Text with 12 points
+02-08 17:55:51 com_github_gregdavill_KiBuzzard.plugin 135:Using wx.KeyEvent for paste
+02-08 17:55:51 com_github_gregdavill_KiBuzzard.plugin 139: Injecting event: <wx._core.KeyEvent object at 0x000001F0B791F5B0> into window: <wx._core.Window object at 0x000001F0B791FD90>
+02-08 17:56:00 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:56:01 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:56:01 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:56:01 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:56:01 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:56:01 svg2mod 304:  Inlining 1 segments...
+02-08 17:56:01 svg2mod 339:  Writing Text with 43 points
+02-08 17:56:01 svg2mod 339:  Writing Text with 12 points
+02-08 17:56:02 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:56:02 svg2mod 1301:Font "mplus-1mn-medium" does not natively support style "Regular" using "Path" instead
+02-08 17:56:02 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:56:02 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:56:02 svg2mod 304:  Inlining 4 segments...
+02-08 17:56:02 svg2mod 339:  Writing Text with 97 points
+02-08 17:56:02 svg2mod 339:  Writing Text with 5 points
+02-08 17:56:02 svg2mod 339:  Writing Text with 12 points
+02-08 17:56:02 svg2mod 339:  Writing Text with 12 points
+02-08 17:56:03 svg2mod-unfiltered 262:Found SVG layer: F.SilkS
+02-08 17:56:03 svg2mod 263:  Detailed names: [F.SilkS]
+02-08 17:56:03 svg2mod 304:  Inlining 4 segments...
+02-08 17:56:03 svg2mod 339:  Writing Text with 97 points
+02-08 17:56:03 svg2mod 339:  Writing Text with 5 points
+02-08 17:56:03 svg2mod 339:  Writing Text with 12 points
+02-08 17:56:03 svg2mod 339:  Writing Text with 12 points
+02-08 17:56:03 com_github_gregdavill_KiBuzzard.plugin 135:Using wx.KeyEvent for paste
+02-08 17:56:03 com_github_gregdavill_KiBuzzard.plugin 139: Injecting event: <wx._core.KeyEvent object at 0x000001F096E85900> into window: <wx._core.Window object at 0x000001F0909F4430>

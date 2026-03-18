@@ -1,0 +1,1817 @@
+ÿØÿÛ«schematic
+  «component (11600,3200) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R26"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (11600,2100) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R27"»
+      «text (50,-50) 1 7 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12200,4600) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R30"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "25K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12200,4000) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R31"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "25K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14900,3400) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R33"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (15400,2700) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C4"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (11600,2600) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R34"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (10500,2700) 0 0
+    «symbol Vpulse
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «line (-70,-30) (-50,-30) 0 0 0x1000000 -1 -1»
+      «line (-50,-30) (-40,30) 0 0 0x1000000 -1 -1»
+      «line (-40,30) (0,30) 0 0 0x1000000 -1 -1»
+      «line (0,30) (10,-30) 0 0 0x1000000 -1 -1»
+      «line (10,-30) (70,-30) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "V1"»
+      «text (-3000,-100) 1 7 0 0x1000000 -1 -1 "PULSE 0 24 1m 200m 200m 700m 1.5 1"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (29800,-5700) 0 0
+    «symbol V
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "V2"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "5"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (11600,-600) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R1"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (11600,-1700) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R2"»
+      «text (50,-50) 1 7 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12200,800) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R3"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "25K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12200,200) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R4"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "25K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14900,-400) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R5"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (15400,-1100) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C1"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (11600,-1200) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R6"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (10500,-1100) 0 0
+    «symbol Vpulse
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «line (-70,-30) (-50,-30) 0 0 0x1000000 -1 -1»
+      «line (-50,-30) (-40,30) 0 0 0x1000000 -1 -1»
+      «line (-40,30) (0,30) 0 0 0x1000000 -1 -1»
+      «line (0,30) (10,-30) 0 0 0x1000000 -1 -1»
+      «line (10,-30) (70,-30) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "V3"»
+      «text (-3000,-100) 1 7 0 0x1000000 -1 -1 "PULSE 0 24 1.4 200m 200m 700m 1.5 1 "»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (11600,-4000) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R8"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (11600,-5100) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R9"»
+      «text (50,-50) 1 7 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12200,-2600) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R10"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "25K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12200,-3200) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R11"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "25K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14900,-3800) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R12"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (15400,-4500) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C3"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (11600,-4600) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R13"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "2.5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (10500,-4500) 0 0
+    «symbol Vpulse
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «line (-70,-30) (-50,-30) 0 0 0x1000000 -1 -1»
+      «line (-50,-30) (-40,30) 0 0 0x1000000 -1 -1»
+      «line (-40,30) (0,30) 0 0 0x1000000 -1 -1»
+      «line (0,30) (10,-30) 0 0 0x1000000 -1 -1»
+      «line (10,-30) (70,-30) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "V5"»
+      «text (-3000,-100) 1 7 0 0x1000000 -1 -1 "PULSE 0 24 1m 200m 200m 2 3 2"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (22700,-2900) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R7"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "43K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (24100,-3200) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C2"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (23200,-2900) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R25"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (10600,-14500) 0 0
+    «symbol V
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "V6"»
+      «text (-3350,0) 1 7 0 0x1000000 -1 -1 "PULSE 0 24 15.1 10m 10m 50m 685m 2"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (11700,-14000) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R29"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (11700,-14600) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R32"»
+      «text (50,-50) 1 7 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12600,-14300) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R35"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (13300,-14800) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R36"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "23.9K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-12600) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R37"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "47K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-13200) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R38"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "2K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14600,-13800) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R39"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14800,-14500) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C7"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (10600,-18500) 0 0
+    «symbol V
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "V7"»
+      «text (-3000,0) 1 7 0 0x1000000 -1 -1 "PULSE 0 24 15 10m 10m 150m 285m 2"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (11700,-18000) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R40"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (11700,-18600) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R41"»
+      «text (50,-50) 1 7 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12600,-18300) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R42"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (13300,-18800) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R43"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "23.9K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-16600) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R44"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "47K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-17200) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R45"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "2K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14600,-17800) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R46"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14800,-18500) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C8"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (10600,-11100) 0 0
+    «symbol V
+      «type: V»
+      «description: Independent Voltage Source»
+      «shorted pins: false»
+      «line (0,-130) (0,-200) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,130) 0 0 0x1000000 -1 -1»
+      «rect (-25,77) (25,73) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-2,50) (2,100) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-25,-73) (25,-77) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «ellipse (-130,130) (130,-130) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "V8"»
+      «text (-2950,0) 1 7 0 0x1000000 -1 -1 "PULSE 0 24 15 10m 10m 50m 565m 2"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (11700,-10600) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R47"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (11700,-11200) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R48"»
+      «text (50,-50) 1 7 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12600,-10900) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R49"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "100"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (13300,-11400) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R50"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "23.9K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-9200) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R51"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "47K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-9800) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R53"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "2K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14600,-10400) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R54"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (14800,-11100) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C9"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (39800,-10200) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,100) 1 7 0 0x1000000 -1 -1 "R19"»
+      «text (100,-50) 1 7 0 0x1000000 -1 -1 "69"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-8700) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R59"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "1K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-12200) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R60"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "1K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (12300,-16200) 4 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (100,-100) 1 75 0 0x1000000 -1 -1 "R61"»
+      «text (100,100) 1 75 0 0x1000000 -1 -1 "1K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (16400,-700) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for SN74HC14»
+      «library file: |.SUBCKT SN74HC14 Y A VCC AGND\nXU1 Y A VCC VCC AGND LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14\n.ENDS\n.SUBCKT LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14 OUT A B VCC GND\n.PARAM VCC_ABS_MAX = 7\n.PARAM VCC_MAX = 6\n.PARAM RA = 240000000\n.PARAM RB = 240000000\n.PARAM CA = 1e-11\n.PARAM CB = 1e-11\n.PARAM ROEZ = 5000\n.PARAM COEZ = 3e-12\nRA A GND {RA}\nRB B GND {RB}\nCA A GND {CA}\nCB B GND {CB}\nXUA NA A VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUB NB B VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUG NA NB NOUTG VCC GND LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14\nXOUTPD NOUTG NOUTTPD VCC GND TPD_HC_1i_NAND_PP_ST_SN74HC14\nXUOUT NOUTTPD NOUT_INT VCC GND LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14\nXICC VCC GND NVIOUT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14\nSICC VCC GND VCC GND SW1\nH1 NVIOUT GND VIOUT 1\nVIOUT NOUT_INT OUTsw 0\nSIOFF OUTsw OUT VCC GND SW2\nDA2 GND A D1\nDB2 GND B D1\nDO2 GND OUT D1\nRDA1 NA1 GND 1e6\nSDA1 NA1 A VCC GND SW2\nRDB1 NB1 GND 1e6\nSDB1 NB1 B VCC GND SW2\nRDO1 NO1 GND 1e6\nSDO1 NO1 OUT VCC GND SW2\n.MODEL SW1 VSWITCH VON = {VCC_ABS_MAX} VOFF = {VCC_MAX} RON = 10 ROFF = 60e6\n.MODEL SW2 VSWITCH VON = {0.55} VOFF = {0.45} RON = 10m ROFF = 100e6\n.MODEL D1 D\n.ENDS\n.SUBCKT LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14 OUT IN VCC VEE\n.PARAM STANDARD_INPUT_SELECT = 0\n.PARAM SCHMITT_TRIGGER_INPUT_SELECT = 1\nESTD_THR VSTD_THR VEE TABLE {V(VCC,VEE)} = (1,0.5) (1.8,0.9) (2.5,1.25) (3.3,1.65) (5,2.5) (6,3)\nETRP_P VTRP_P VEE TABLE {V(VCC,VEE)} = (2,1.2) (4.5,2.5) (6,3.3)\nETRP_N VTRP_N VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,1.6) (6,2)\nEHYST VHYST VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,0.9) (6,1.3)\nETRUE NTRUE VEE VALUE = {V(VCC,VEE)}\nEFALSE NFALSE VEE VALUE = {0}\nEBETA BETA VEE VALUE = {V(VHYST,VEE)/(V(NTRUE,VEE) - V(NFALSE,VEE) + V(VHYST,VEE))}\nEFB NFB VEE VALUE = {(1 - V(BETA,VEE))*V(IN,VEE) + V(BETA,VEE)*V(CURR_OUT,VEE)}\nEREF NREF VEE VALUE = {0.5*(1 - V(BETA,VEE))*(V(VTRP_P,VEE) + V(VTRP_N,VEE)) + 0.5*V(BETA,VEE)*(V(NTRUE,VEE) + V(NFALSE,VEE))}\nEDIFF NDIFF VEE VALUE = {V(NFB,NREF)}\nESWITCH VSWITCH VEE VALUE = {0.5*(-SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nESWITCH1 VSWITCH1 VEE VALUE = {0.5*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGCOMP VEE CURR_OUT VALUE = {SCHMITT_TRIGGER_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGSTD VEE CURR_OUT VALUE = {STANDARD_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(IN,VSTD_THR)) + ABS(SGN(V(IN,VSTD_THR))))}\nROUT CURR_OUT VEE 1\nEMID MID VEE VALUE = {0.5*(V(VCC,VEE) + V(VEE))}\nEARG NARG VEE VALUE = {V(CURR_OUT,VEE) - V(MID,VEE)}\nEOUT OUT VEE VALUE = {0.5*(SGN(V(NARG,VEE)) + ABS(SGN(V(NARG,VEE) ) ) )}\n.PARAM MAXICC = 0.0009\n.PARAM VT = .7\n.PARAM VCC_MIN = 2\nEV_VT1 VTN VEE VALUE = { VT }\nEV_VT2 VTP VEE VALUE = { V(VCC,VEE) - VT }\nETEST TEST VEE VALUE = {.9*V(VCC,VEE)}\nEVTHDIFF VTH_DIFF VEE VALUE = {V(IN,VSTD_THR)}\nEVTHPDIFF VTHP_DIFF VEE VALUE = {V(IN,VTRP_P)}\nEVTHNDIFF VTHN_DIFF VEE VALUE = {V(IN,VTRP_N)}\nEVTNDIFF VTN_DIFF VEE VALUE = { V(IN,VTN) }\nEVTPDIFF VTP_DIFF VEE VALUE = { V(IN,VTP) }\nGICCVA VCC VEE VALUE = { (-ABS(( (1+SGN(V(VTN_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVB VCC VEE VALUE = { (ABS(( (1+SGN(V(VTHP_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVC VCC VEE VALUE = { ( ABS( (1+SGN(V(VTHN_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\nGICCVD VCC VEE VALUE = { (-ABS( (1+SGN(V(VTP_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\n.ENDS\n.SUBCKT LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14 A B OUT VCC VEE\n.PARAM AND = 0\n.PARAM NAND = 1\n.PARAM OR = 0\n.PARAM NOR = 0\n.PARAM XOR = 0\n.PARAM XNOR = 0\nGAND VEE N1 VALUE = {AND*V(A,VEE)*V(B,VEE)}\nGNAND VEE N1 VALUE = {NAND*(1 - V(A,VEE)*V(B,VEE))}\nGOR VEE N1 VALUE = {OR*(MIN(V(A,VEE) + V(B,VEE),1))}\nGNOR VEE N1 VALUE = {NOR*(1 - MIN(V(A,VEE) + V(B,VEE),1))}\nGXOR VEE N1 VALUE = {XOR*((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE)))}\nGXNOR VEE N1 VALUE = {XNOR*(1 - ((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE))))}\nRN1 N1 VEE 1\nEOUT OUT VEE N1 VEE 1\n.ENDS\n.SUBCKT TPD_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\n.PARAM TPDELAY1 = 1N\n.PARAM RS = 10K\n.PARAM CS = {-TPDELAY1/(RS*LOG(0.5))}\nETPDNORM NTPDNORM VEE TABLE {V(VCC,VEE)} = (2,90) (4.5,18.5) (6,16)\nG1 IN N1 VALUE = {V(IN,N1)/(V(NTPDNORM,VEE)*RS)}\nRZ IN N1 10G\nC1 N1 VEE {CS}\nE1 N2 VEE VALUE = {0.5*(1 + SGN(V(N1,VEE) - 0.5))}\nEOUT OUT VEE N2 VEE 1\n.ENDS\n.SUBCKT LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\nEROH NROH VEE TABLE {V(VCC,VEE)} = (2,3000) (4.5,30) (6,23.0769230769231)\nEROL NROL VEE TABLE {V(VCC,VEE)} = (2,60) (4.5,25.5) (6,17.3076923076923)\nE1 N1 VEE VALUE = {V(VCC,VEE)*V(IN,VEE)}\nGOUT N1 OUT VALUE = {V(N1,OUT)*(V(IN,VEE)/V(NROH,VEE) + (1 - V(IN,VEE))/V(NROL,VEE))}\n.ENDS\n.SUBCKT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14 VCC VEE VIOUT\n.PARAM ICC = 2.5e-07\n.PARAM VCC_MAX = 6\n.PARAM VCC_MIN = 2\nGICC VCC VEE VALUE = {ICC*0.5*(1 + SGN(V(VCC,VEE) - VCC_MIN))}\nEGNDF GNDF 0 VALUE = {0.5*(V(VCC) + V(VEE))}\nGOUTP VCC GNDF VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\nGOUTN GNDF VEE VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\n.ENDS»
+      «shorted pins: false»
+      «line (-50,-50) (50,-50) 0 0 0x1000000 -1 -1»
+      «line (0,-50) (50,50) 0 0 0x1000000 -1 -1»
+      «line (50,50) (150,50) 0 0 0x1000000 -1 -1»
+      «line (100,50) (50,-50) 0 0 0x1000000 -1 -1»
+      «ellipse (400,50) (500,-50) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «triangle (-200,300) (400,0) (-200,-300) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (300,450) 1 6 0 0x1000000 -1 -1 "X12"»
+      «text (650,400) 1 0 0 0x1000000 -1 -1 "SN74HC14"»
+      «pin (500,0) (0,0) 1 15 0 0x0 -1 "Y"»
+      «pin (-200,0) (20,0) 1 15 0 0x0 -1 "A"»
+      «pin (0,200) (0,0) 1 15 0 0x0 -1 "VCC"»
+      «pin (0,-200) (-20,0) 1 15 0 0x0 -1 "AGND"»
+    »
+  »
+  «component (16400,3100) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for SN74HC14»
+      «library file: |.SUBCKT SN74HC14 Y A VCC AGND\nXU1 Y A VCC VCC AGND LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14\n.ENDS\n.SUBCKT LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14 OUT A B VCC GND\n.PARAM VCC_ABS_MAX = 7\n.PARAM VCC_MAX = 6\n.PARAM RA = 240000000\n.PARAM RB = 240000000\n.PARAM CA = 1e-11\n.PARAM CB = 1e-11\n.PARAM ROEZ = 5000\n.PARAM COEZ = 3e-12\nRA A GND {RA}\nRB B GND {RB}\nCA A GND {CA}\nCB B GND {CB}\nXUA NA A VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUB NB B VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUG NA NB NOUTG VCC GND LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14\nXOUTPD NOUTG NOUTTPD VCC GND TPD_HC_1i_NAND_PP_ST_SN74HC14\nXUOUT NOUTTPD NOUT_INT VCC GND LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14\nXICC VCC GND NVIOUT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14\nSICC VCC GND VCC GND SW1\nH1 NVIOUT GND VIOUT 1\nVIOUT NOUT_INT OUTsw 0\nSIOFF OUTsw OUT VCC GND SW2\nDA2 GND A D1\nDB2 GND B D1\nDO2 GND OUT D1\nRDA1 NA1 GND 1e6\nSDA1 NA1 A VCC GND SW2\nRDB1 NB1 GND 1e6\nSDB1 NB1 B VCC GND SW2\nRDO1 NO1 GND 1e6\nSDO1 NO1 OUT VCC GND SW2\n.MODEL SW1 VSWITCH VON = {VCC_ABS_MAX} VOFF = {VCC_MAX} RON = 10 ROFF = 60e6\n.MODEL SW2 VSWITCH VON = {0.55} VOFF = {0.45} RON = 10m ROFF = 100e6\n.MODEL D1 D\n.ENDS\n.SUBCKT LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14 OUT IN VCC VEE\n.PARAM STANDARD_INPUT_SELECT = 0\n.PARAM SCHMITT_TRIGGER_INPUT_SELECT = 1\nESTD_THR VSTD_THR VEE TABLE {V(VCC,VEE)} = (1,0.5) (1.8,0.9) (2.5,1.25) (3.3,1.65) (5,2.5) (6,3)\nETRP_P VTRP_P VEE TABLE {V(VCC,VEE)} = (2,1.2) (4.5,2.5) (6,3.3)\nETRP_N VTRP_N VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,1.6) (6,2)\nEHYST VHYST VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,0.9) (6,1.3)\nETRUE NTRUE VEE VALUE = {V(VCC,VEE)}\nEFALSE NFALSE VEE VALUE = {0}\nEBETA BETA VEE VALUE = {V(VHYST,VEE)/(V(NTRUE,VEE) - V(NFALSE,VEE) + V(VHYST,VEE))}\nEFB NFB VEE VALUE = {(1 - V(BETA,VEE))*V(IN,VEE) + V(BETA,VEE)*V(CURR_OUT,VEE)}\nEREF NREF VEE VALUE = {0.5*(1 - V(BETA,VEE))*(V(VTRP_P,VEE) + V(VTRP_N,VEE)) + 0.5*V(BETA,VEE)*(V(NTRUE,VEE) + V(NFALSE,VEE))}\nEDIFF NDIFF VEE VALUE = {V(NFB,NREF)}\nESWITCH VSWITCH VEE VALUE = {0.5*(-SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nESWITCH1 VSWITCH1 VEE VALUE = {0.5*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGCOMP VEE CURR_OUT VALUE = {SCHMITT_TRIGGER_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGSTD VEE CURR_OUT VALUE = {STANDARD_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(IN,VSTD_THR)) + ABS(SGN(V(IN,VSTD_THR))))}\nROUT CURR_OUT VEE 1\nEMID MID VEE VALUE = {0.5*(V(VCC,VEE) + V(VEE))}\nEARG NARG VEE VALUE = {V(CURR_OUT,VEE) - V(MID,VEE)}\nEOUT OUT VEE VALUE = {0.5*(SGN(V(NARG,VEE)) + ABS(SGN(V(NARG,VEE) ) ) )}\n.PARAM MAXICC = 0.0009\n.PARAM VT = .7\n.PARAM VCC_MIN = 2\nEV_VT1 VTN VEE VALUE = { VT }\nEV_VT2 VTP VEE VALUE = { V(VCC,VEE) - VT }\nETEST TEST VEE VALUE = {.9*V(VCC,VEE)}\nEVTHDIFF VTH_DIFF VEE VALUE = {V(IN,VSTD_THR)}\nEVTHPDIFF VTHP_DIFF VEE VALUE = {V(IN,VTRP_P)}\nEVTHNDIFF VTHN_DIFF VEE VALUE = {V(IN,VTRP_N)}\nEVTNDIFF VTN_DIFF VEE VALUE = { V(IN,VTN) }\nEVTPDIFF VTP_DIFF VEE VALUE = { V(IN,VTP) }\nGICCVA VCC VEE VALUE = { (-ABS(( (1+SGN(V(VTN_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVB VCC VEE VALUE = { (ABS(( (1+SGN(V(VTHP_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVC VCC VEE VALUE = { ( ABS( (1+SGN(V(VTHN_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\nGICCVD VCC VEE VALUE = { (-ABS( (1+SGN(V(VTP_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\n.ENDS\n.SUBCKT LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14 A B OUT VCC VEE\n.PARAM AND = 0\n.PARAM NAND = 1\n.PARAM OR = 0\n.PARAM NOR = 0\n.PARAM XOR = 0\n.PARAM XNOR = 0\nGAND VEE N1 VALUE = {AND*V(A,VEE)*V(B,VEE)}\nGNAND VEE N1 VALUE = {NAND*(1 - V(A,VEE)*V(B,VEE))}\nGOR VEE N1 VALUE = {OR*(MIN(V(A,VEE) + V(B,VEE),1))}\nGNOR VEE N1 VALUE = {NOR*(1 - MIN(V(A,VEE) + V(B,VEE),1))}\nGXOR VEE N1 VALUE = {XOR*((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE)))}\nGXNOR VEE N1 VALUE = {XNOR*(1 - ((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE))))}\nRN1 N1 VEE 1\nEOUT OUT VEE N1 VEE 1\n.ENDS\n.SUBCKT TPD_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\n.PARAM TPDELAY1 = 1N\n.PARAM RS = 10K\n.PARAM CS = {-TPDELAY1/(RS*LOG(0.5))}\nETPDNORM NTPDNORM VEE TABLE {V(VCC,VEE)} = (2,90) (4.5,18.5) (6,16)\nG1 IN N1 VALUE = {V(IN,N1)/(V(NTPDNORM,VEE)*RS)}\nRZ IN N1 10G\nC1 N1 VEE {CS}\nE1 N2 VEE VALUE = {0.5*(1 + SGN(V(N1,VEE) - 0.5))}\nEOUT OUT VEE N2 VEE 1\n.ENDS\n.SUBCKT LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\nEROH NROH VEE TABLE {V(VCC,VEE)} = (2,3000) (4.5,30) (6,23.0769230769231)\nEROL NROL VEE TABLE {V(VCC,VEE)} = (2,60) (4.5,25.5) (6,17.3076923076923)\nE1 N1 VEE VALUE = {V(VCC,VEE)*V(IN,VEE)}\nGOUT N1 OUT VALUE = {V(N1,OUT)*(V(IN,VEE)/V(NROH,VEE) + (1 - V(IN,VEE))/V(NROL,VEE))}\n.ENDS\n.SUBCKT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14 VCC VEE VIOUT\n.PARAM ICC = 2.5e-07\n.PARAM VCC_MAX = 6\n.PARAM VCC_MIN = 2\nGICC VCC VEE VALUE = {ICC*0.5*(1 + SGN(V(VCC,VEE) - VCC_MIN))}\nEGNDF GNDF 0 VALUE = {0.5*(V(VCC) + V(VEE))}\nGOUTP VCC GNDF VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\nGOUTN GNDF VEE VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\n.ENDS»
+      «shorted pins: false»
+      «line (-50,-50) (50,-50) 0 0 0x1000000 -1 -1»
+      «line (0,-50) (50,50) 0 0 0x1000000 -1 -1»
+      «line (50,50) (150,50) 0 0 0x1000000 -1 -1»
+      «line (100,50) (50,-50) 0 0 0x1000000 -1 -1»
+      «ellipse (400,50) (500,-50) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «triangle (-200,300) (400,0) (-200,-300) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (300,450) 1 6 0 0x1000000 -1 -1 "X2"»
+      «text (650,400) 1 0 0 0x1000000 -1 -1 "SN74HC14"»
+      «pin (500,0) (0,0) 1 15 0 0x0 -1 "Y"»
+      «pin (-200,0) (20,0) 1 15 0 0x0 -1 "A"»
+      «pin (0,200) (0,0) 1 15 0 0x0 -1 "VCC"»
+      «pin (0,-200) (-20,0) 1 15 0 0x0 -1 "AGND"»
+    »
+  »
+  «component (16400,-4100) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for SN74HC14»
+      «library file: |.SUBCKT SN74HC14 Y A VCC AGND\nXU1 Y A VCC VCC AGND LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14\n.ENDS\n.SUBCKT LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14 OUT A B VCC GND\n.PARAM VCC_ABS_MAX = 7\n.PARAM VCC_MAX = 6\n.PARAM RA = 240000000\n.PARAM RB = 240000000\n.PARAM CA = 1e-11\n.PARAM CB = 1e-11\n.PARAM ROEZ = 5000\n.PARAM COEZ = 3e-12\nRA A GND {RA}\nRB B GND {RB}\nCA A GND {CA}\nCB B GND {CB}\nXUA NA A VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUB NB B VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUG NA NB NOUTG VCC GND LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14\nXOUTPD NOUTG NOUTTPD VCC GND TPD_HC_1i_NAND_PP_ST_SN74HC14\nXUOUT NOUTTPD NOUT_INT VCC GND LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14\nXICC VCC GND NVIOUT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14\nSICC VCC GND VCC GND SW1\nH1 NVIOUT GND VIOUT 1\nVIOUT NOUT_INT OUTsw 0\nSIOFF OUTsw OUT VCC GND SW2\nDA2 GND A D1\nDB2 GND B D1\nDO2 GND OUT D1\nRDA1 NA1 GND 1e6\nSDA1 NA1 A VCC GND SW2\nRDB1 NB1 GND 1e6\nSDB1 NB1 B VCC GND SW2\nRDO1 NO1 GND 1e6\nSDO1 NO1 OUT VCC GND SW2\n.MODEL SW1 VSWITCH VON = {VCC_ABS_MAX} VOFF = {VCC_MAX} RON = 10 ROFF = 60e6\n.MODEL SW2 VSWITCH VON = {0.55} VOFF = {0.45} RON = 10m ROFF = 100e6\n.MODEL D1 D\n.ENDS\n.SUBCKT LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14 OUT IN VCC VEE\n.PARAM STANDARD_INPUT_SELECT = 0\n.PARAM SCHMITT_TRIGGER_INPUT_SELECT = 1\nESTD_THR VSTD_THR VEE TABLE {V(VCC,VEE)} = (1,0.5) (1.8,0.9) (2.5,1.25) (3.3,1.65) (5,2.5) (6,3)\nETRP_P VTRP_P VEE TABLE {V(VCC,VEE)} = (2,1.2) (4.5,2.5) (6,3.3)\nETRP_N VTRP_N VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,1.6) (6,2)\nEHYST VHYST VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,0.9) (6,1.3)\nETRUE NTRUE VEE VALUE = {V(VCC,VEE)}\nEFALSE NFALSE VEE VALUE = {0}\nEBETA BETA VEE VALUE = {V(VHYST,VEE)/(V(NTRUE,VEE) - V(NFALSE,VEE) + V(VHYST,VEE))}\nEFB NFB VEE VALUE = {(1 - V(BETA,VEE))*V(IN,VEE) + V(BETA,VEE)*V(CURR_OUT,VEE)}\nEREF NREF VEE VALUE = {0.5*(1 - V(BETA,VEE))*(V(VTRP_P,VEE) + V(VTRP_N,VEE)) + 0.5*V(BETA,VEE)*(V(NTRUE,VEE) + V(NFALSE,VEE))}\nEDIFF NDIFF VEE VALUE = {V(NFB,NREF)}\nESWITCH VSWITCH VEE VALUE = {0.5*(-SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nESWITCH1 VSWITCH1 VEE VALUE = {0.5*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGCOMP VEE CURR_OUT VALUE = {SCHMITT_TRIGGER_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGSTD VEE CURR_OUT VALUE = {STANDARD_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(IN,VSTD_THR)) + ABS(SGN(V(IN,VSTD_THR))))}\nROUT CURR_OUT VEE 1\nEMID MID VEE VALUE = {0.5*(V(VCC,VEE) + V(VEE))}\nEARG NARG VEE VALUE = {V(CURR_OUT,VEE) - V(MID,VEE)}\nEOUT OUT VEE VALUE = {0.5*(SGN(V(NARG,VEE)) + ABS(SGN(V(NARG,VEE) ) ) )}\n.PARAM MAXICC = 0.0009\n.PARAM VT = .7\n.PARAM VCC_MIN = 2\nEV_VT1 VTN VEE VALUE = { VT }\nEV_VT2 VTP VEE VALUE = { V(VCC,VEE) - VT }\nETEST TEST VEE VALUE = {.9*V(VCC,VEE)}\nEVTHDIFF VTH_DIFF VEE VALUE = {V(IN,VSTD_THR)}\nEVTHPDIFF VTHP_DIFF VEE VALUE = {V(IN,VTRP_P)}\nEVTHNDIFF VTHN_DIFF VEE VALUE = {V(IN,VTRP_N)}\nEVTNDIFF VTN_DIFF VEE VALUE = { V(IN,VTN) }\nEVTPDIFF VTP_DIFF VEE VALUE = { V(IN,VTP) }\nGICCVA VCC VEE VALUE = { (-ABS(( (1+SGN(V(VTN_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVB VCC VEE VALUE = { (ABS(( (1+SGN(V(VTHP_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVC VCC VEE VALUE = { ( ABS( (1+SGN(V(VTHN_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\nGICCVD VCC VEE VALUE = { (-ABS( (1+SGN(V(VTP_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\n.ENDS\n.SUBCKT LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14 A B OUT VCC VEE\n.PARAM AND = 0\n.PARAM NAND = 1\n.PARAM OR = 0\n.PARAM NOR = 0\n.PARAM XOR = 0\n.PARAM XNOR = 0\nGAND VEE N1 VALUE = {AND*V(A,VEE)*V(B,VEE)}\nGNAND VEE N1 VALUE = {NAND*(1 - V(A,VEE)*V(B,VEE))}\nGOR VEE N1 VALUE = {OR*(MIN(V(A,VEE) + V(B,VEE),1))}\nGNOR VEE N1 VALUE = {NOR*(1 - MIN(V(A,VEE) + V(B,VEE),1))}\nGXOR VEE N1 VALUE = {XOR*((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE)))}\nGXNOR VEE N1 VALUE = {XNOR*(1 - ((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE))))}\nRN1 N1 VEE 1\nEOUT OUT VEE N1 VEE 1\n.ENDS\n.SUBCKT TPD_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\n.PARAM TPDELAY1 = 1N\n.PARAM RS = 10K\n.PARAM CS = {-TPDELAY1/(RS*LOG(0.5))}\nETPDNORM NTPDNORM VEE TABLE {V(VCC,VEE)} = (2,90) (4.5,18.5) (6,16)\nG1 IN N1 VALUE = {V(IN,N1)/(V(NTPDNORM,VEE)*RS)}\nRZ IN N1 10G\nC1 N1 VEE {CS}\nE1 N2 VEE VALUE = {0.5*(1 + SGN(V(N1,VEE) - 0.5))}\nEOUT OUT VEE N2 VEE 1\n.ENDS\n.SUBCKT LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\nEROH NROH VEE TABLE {V(VCC,VEE)} = (2,3000) (4.5,30) (6,23.0769230769231)\nEROL NROL VEE TABLE {V(VCC,VEE)} = (2,60) (4.5,25.5) (6,17.3076923076923)\nE1 N1 VEE VALUE = {V(VCC,VEE)*V(IN,VEE)}\nGOUT N1 OUT VALUE = {V(N1,OUT)*(V(IN,VEE)/V(NROH,VEE) + (1 - V(IN,VEE))/V(NROL,VEE))}\n.ENDS\n.SUBCKT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14 VCC VEE VIOUT\n.PARAM ICC = 2.5e-07\n.PARAM VCC_MAX = 6\n.PARAM VCC_MIN = 2\nGICC VCC VEE VALUE = {ICC*0.5*(1 + SGN(V(VCC,VEE) - VCC_MIN))}\nEGNDF GNDF 0 VALUE = {0.5*(V(VCC) + V(VEE))}\nGOUTP VCC GNDF VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\nGOUTN GNDF VEE VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\n.ENDS»
+      «shorted pins: false»
+      «line (-50,-50) (50,-50) 0 0 0x1000000 -1 -1»
+      «line (0,-50) (50,50) 0 0 0x1000000 -1 -1»
+      «line (50,50) (150,50) 0 0 0x1000000 -1 -1»
+      «line (100,50) (50,-50) 0 0 0x1000000 -1 -1»
+      «ellipse (400,50) (500,-50) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «triangle (-200,300) (400,0) (-200,-300) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (300,450) 1 6 0 0x1000000 -1 -1 "X4"»
+      «text (650,400) 1 0 0 0x1000000 -1 -1 "SN74HC14"»
+      «pin (500,0) (0,0) 1 15 0 0x0 -1 "Y"»
+      «pin (-200,0) (20,0) 1 15 0 0x0 -1 "A"»
+      «pin (0,200) (0,0) 1 15 0 0x0 -1 "VCC"»
+      «pin (0,-200) (-20,0) 1 15 0 0x0 -1 "AGND"»
+    »
+  »
+  «component (15400,-10700) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for SN74HC14»
+      «library file: |.SUBCKT SN74HC14 Y A VCC AGND\nXU1 Y A VCC VCC AGND LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14\n.ENDS\n.SUBCKT LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14 OUT A B VCC GND\n.PARAM VCC_ABS_MAX = 7\n.PARAM VCC_MAX = 6\n.PARAM RA = 240000000\n.PARAM RB = 240000000\n.PARAM CA = 1e-11\n.PARAM CB = 1e-11\n.PARAM ROEZ = 5000\n.PARAM COEZ = 3e-12\nRA A GND {RA}\nRB B GND {RB}\nCA A GND {CA}\nCB B GND {CB}\nXUA NA A VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUB NB B VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUG NA NB NOUTG VCC GND LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14\nXOUTPD NOUTG NOUTTPD VCC GND TPD_HC_1i_NAND_PP_ST_SN74HC14\nXUOUT NOUTTPD NOUT_INT VCC GND LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14\nXICC VCC GND NVIOUT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14\nSICC VCC GND VCC GND SW1\nH1 NVIOUT GND VIOUT 1\nVIOUT NOUT_INT OUTsw 0\nSIOFF OUTsw OUT VCC GND SW2\nDA2 GND A D1\nDB2 GND B D1\nDO2 GND OUT D1\nRDA1 NA1 GND 1e6\nSDA1 NA1 A VCC GND SW2\nRDB1 NB1 GND 1e6\nSDB1 NB1 B VCC GND SW2\nRDO1 NO1 GND 1e6\nSDO1 NO1 OUT VCC GND SW2\n.MODEL SW1 VSWITCH VON = {VCC_ABS_MAX} VOFF = {VCC_MAX} RON = 10 ROFF = 60e6\n.MODEL SW2 VSWITCH VON = {0.55} VOFF = {0.45} RON = 10m ROFF = 100e6\n.MODEL D1 D\n.ENDS\n.SUBCKT LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14 OUT IN VCC VEE\n.PARAM STANDARD_INPUT_SELECT = 0\n.PARAM SCHMITT_TRIGGER_INPUT_SELECT = 1\nESTD_THR VSTD_THR VEE TABLE {V(VCC,VEE)} = (1,0.5) (1.8,0.9) (2.5,1.25) (3.3,1.65) (5,2.5) (6,3)\nETRP_P VTRP_P VEE TABLE {V(VCC,VEE)} = (2,1.2) (4.5,2.5) (6,3.3)\nETRP_N VTRP_N VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,1.6) (6,2)\nEHYST VHYST VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,0.9) (6,1.3)\nETRUE NTRUE VEE VALUE = {V(VCC,VEE)}\nEFALSE NFALSE VEE VALUE = {0}\nEBETA BETA VEE VALUE = {V(VHYST,VEE)/(V(NTRUE,VEE) - V(NFALSE,VEE) + V(VHYST,VEE))}\nEFB NFB VEE VALUE = {(1 - V(BETA,VEE))*V(IN,VEE) + V(BETA,VEE)*V(CURR_OUT,VEE)}\nEREF NREF VEE VALUE = {0.5*(1 - V(BETA,VEE))*(V(VTRP_P,VEE) + V(VTRP_N,VEE)) + 0.5*V(BETA,VEE)*(V(NTRUE,VEE) + V(NFALSE,VEE))}\nEDIFF NDIFF VEE VALUE = {V(NFB,NREF)}\nESWITCH VSWITCH VEE VALUE = {0.5*(-SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nESWITCH1 VSWITCH1 VEE VALUE = {0.5*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGCOMP VEE CURR_OUT VALUE = {SCHMITT_TRIGGER_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGSTD VEE CURR_OUT VALUE = {STANDARD_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(IN,VSTD_THR)) + ABS(SGN(V(IN,VSTD_THR))))}\nROUT CURR_OUT VEE 1\nEMID MID VEE VALUE = {0.5*(V(VCC,VEE) + V(VEE))}\nEARG NARG VEE VALUE = {V(CURR_OUT,VEE) - V(MID,VEE)}\nEOUT OUT VEE VALUE = {0.5*(SGN(V(NARG,VEE)) + ABS(SGN(V(NARG,VEE) ) ) )}\n.PARAM MAXICC = 0.0009\n.PARAM VT = .7\n.PARAM VCC_MIN = 2\nEV_VT1 VTN VEE VALUE = { VT }\nEV_VT2 VTP VEE VALUE = { V(VCC,VEE) - VT }\nETEST TEST VEE VALUE = {.9*V(VCC,VEE)}\nEVTHDIFF VTH_DIFF VEE VALUE = {V(IN,VSTD_THR)}\nEVTHPDIFF VTHP_DIFF VEE VALUE = {V(IN,VTRP_P)}\nEVTHNDIFF VTHN_DIFF VEE VALUE = {V(IN,VTRP_N)}\nEVTNDIFF VTN_DIFF VEE VALUE = { V(IN,VTN) }\nEVTPDIFF VTP_DIFF VEE VALUE = { V(IN,VTP) }\nGICCVA VCC VEE VALUE = { (-ABS(( (1+SGN(V(VTN_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVB VCC VEE VALUE = { (ABS(( (1+SGN(V(VTHP_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVC VCC VEE VALUE = { ( ABS( (1+SGN(V(VTHN_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\nGICCVD VCC VEE VALUE = { (-ABS( (1+SGN(V(VTP_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\n.ENDS\n.SUBCKT LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14 A B OUT VCC VEE\n.PARAM AND = 0\n.PARAM NAND = 1\n.PARAM OR = 0\n.PARAM NOR = 0\n.PARAM XOR = 0\n.PARAM XNOR = 0\nGAND VEE N1 VALUE = {AND*V(A,VEE)*V(B,VEE)}\nGNAND VEE N1 VALUE = {NAND*(1 - V(A,VEE)*V(B,VEE))}\nGOR VEE N1 VALUE = {OR*(MIN(V(A,VEE) + V(B,VEE),1))}\nGNOR VEE N1 VALUE = {NOR*(1 - MIN(V(A,VEE) + V(B,VEE),1))}\nGXOR VEE N1 VALUE = {XOR*((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE)))}\nGXNOR VEE N1 VALUE = {XNOR*(1 - ((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE))))}\nRN1 N1 VEE 1\nEOUT OUT VEE N1 VEE 1\n.ENDS\n.SUBCKT TPD_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\n.PARAM TPDELAY1 = 1N\n.PARAM RS = 10K\n.PARAM CS = {-TPDELAY1/(RS*LOG(0.5))}\nETPDNORM NTPDNORM VEE TABLE {V(VCC,VEE)} = (2,90) (4.5,18.5) (6,16)\nG1 IN N1 VALUE = {V(IN,N1)/(V(NTPDNORM,VEE)*RS)}\nRZ IN N1 10G\nC1 N1 VEE {CS}\nE1 N2 VEE VALUE = {0.5*(1 + SGN(V(N1,VEE) - 0.5))}\nEOUT OUT VEE N2 VEE 1\n.ENDS\n.SUBCKT LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\nEROH NROH VEE TABLE {V(VCC,VEE)} = (2,3000) (4.5,30) (6,23.0769230769231)\nEROL NROL VEE TABLE {V(VCC,VEE)} = (2,60) (4.5,25.5) (6,17.3076923076923)\nE1 N1 VEE VALUE = {V(VCC,VEE)*V(IN,VEE)}\nGOUT N1 OUT VALUE = {V(N1,OUT)*(V(IN,VEE)/V(NROH,VEE) + (1 - V(IN,VEE))/V(NROL,VEE))}\n.ENDS\n.SUBCKT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14 VCC VEE VIOUT\n.PARAM ICC = 2.5e-07\n.PARAM VCC_MAX = 6\n.PARAM VCC_MIN = 2\nGICC VCC VEE VALUE = {ICC*0.5*(1 + SGN(V(VCC,VEE) - VCC_MIN))}\nEGNDF GNDF 0 VALUE = {0.5*(V(VCC) + V(VEE))}\nGOUTP VCC GNDF VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\nGOUTN GNDF VEE VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\n.ENDS»
+      «shorted pins: false»
+      «line (-50,-50) (50,-50) 0 0 0x1000000 -1 -1»
+      «line (0,-50) (50,50) 0 0 0x1000000 -1 -1»
+      «line (50,50) (150,50) 0 0 0x1000000 -1 -1»
+      «line (100,50) (50,-50) 0 0 0x1000000 -1 -1»
+      «ellipse (400,50) (500,-50) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «triangle (-200,300) (400,0) (-200,-300) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (300,450) 1 6 0 0x1000000 -1 -1 "X9"»
+      «text (650,400) 1 0 0 0x1000000 -1 -1 "SN74HC14"»
+      «pin (500,0) (0,0) 1 15 0 0x0 -1 "Y"»
+      «pin (-200,0) (20,0) 1 15 0 0x0 -1 "A"»
+      «pin (0,200) (0,0) 1 15 0 0x0 -1 "VCC"»
+      «pin (0,-200) (-20,0) 1 15 0 0x0 -1 "AGND"»
+    »
+  »
+  «component (15400,-14100) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for SN74HC14»
+      «library file: |.SUBCKT SN74HC14 Y A VCC AGND\nXU1 Y A VCC VCC AGND LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14\n.ENDS\n.SUBCKT LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14 OUT A B VCC GND\n.PARAM VCC_ABS_MAX = 7\n.PARAM VCC_MAX = 6\n.PARAM RA = 240000000\n.PARAM RB = 240000000\n.PARAM CA = 1e-11\n.PARAM CB = 1e-11\n.PARAM ROEZ = 5000\n.PARAM COEZ = 3e-12\nRA A GND {RA}\nRB B GND {RB}\nCA A GND {CA}\nCB B GND {CB}\nXUA NA A VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUB NB B VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUG NA NB NOUTG VCC GND LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14\nXOUTPD NOUTG NOUTTPD VCC GND TPD_HC_1i_NAND_PP_ST_SN74HC14\nXUOUT NOUTTPD NOUT_INT VCC GND LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14\nXICC VCC GND NVIOUT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14\nSICC VCC GND VCC GND SW1\nH1 NVIOUT GND VIOUT 1\nVIOUT NOUT_INT OUTsw 0\nSIOFF OUTsw OUT VCC GND SW2\nDA2 GND A D1\nDB2 GND B D1\nDO2 GND OUT D1\nRDA1 NA1 GND 1e6\nSDA1 NA1 A VCC GND SW2\nRDB1 NB1 GND 1e6\nSDB1 NB1 B VCC GND SW2\nRDO1 NO1 GND 1e6\nSDO1 NO1 OUT VCC GND SW2\n.MODEL SW1 VSWITCH VON = {VCC_ABS_MAX} VOFF = {VCC_MAX} RON = 10 ROFF = 60e6\n.MODEL SW2 VSWITCH VON = {0.55} VOFF = {0.45} RON = 10m ROFF = 100e6\n.MODEL D1 D\n.ENDS\n.SUBCKT LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14 OUT IN VCC VEE\n.PARAM STANDARD_INPUT_SELECT = 0\n.PARAM SCHMITT_TRIGGER_INPUT_SELECT = 1\nESTD_THR VSTD_THR VEE TABLE {V(VCC,VEE)} = (1,0.5) (1.8,0.9) (2.5,1.25) (3.3,1.65) (5,2.5) (6,3)\nETRP_P VTRP_P VEE TABLE {V(VCC,VEE)} = (2,1.2) (4.5,2.5) (6,3.3)\nETRP_N VTRP_N VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,1.6) (6,2)\nEHYST VHYST VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,0.9) (6,1.3)\nETRUE NTRUE VEE VALUE = {V(VCC,VEE)}\nEFALSE NFALSE VEE VALUE = {0}\nEBETA BETA VEE VALUE = {V(VHYST,VEE)/(V(NTRUE,VEE) - V(NFALSE,VEE) + V(VHYST,VEE))}\nEFB NFB VEE VALUE = {(1 - V(BETA,VEE))*V(IN,VEE) + V(BETA,VEE)*V(CURR_OUT,VEE)}\nEREF NREF VEE VALUE = {0.5*(1 - V(BETA,VEE))*(V(VTRP_P,VEE) + V(VTRP_N,VEE)) + 0.5*V(BETA,VEE)*(V(NTRUE,VEE) + V(NFALSE,VEE))}\nEDIFF NDIFF VEE VALUE = {V(NFB,NREF)}\nESWITCH VSWITCH VEE VALUE = {0.5*(-SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nESWITCH1 VSWITCH1 VEE VALUE = {0.5*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGCOMP VEE CURR_OUT VALUE = {SCHMITT_TRIGGER_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGSTD VEE CURR_OUT VALUE = {STANDARD_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(IN,VSTD_THR)) + ABS(SGN(V(IN,VSTD_THR))))}\nROUT CURR_OUT VEE 1\nEMID MID VEE VALUE = {0.5*(V(VCC,VEE) + V(VEE))}\nEARG NARG VEE VALUE = {V(CURR_OUT,VEE) - V(MID,VEE)}\nEOUT OUT VEE VALUE = {0.5*(SGN(V(NARG,VEE)) + ABS(SGN(V(NARG,VEE) ) ) )}\n.PARAM MAXICC = 0.0009\n.PARAM VT = .7\n.PARAM VCC_MIN = 2\nEV_VT1 VTN VEE VALUE = { VT }\nEV_VT2 VTP VEE VALUE = { V(VCC,VEE) - VT }\nETEST TEST VEE VALUE = {.9*V(VCC,VEE)}\nEVTHDIFF VTH_DIFF VEE VALUE = {V(IN,VSTD_THR)}\nEVTHPDIFF VTHP_DIFF VEE VALUE = {V(IN,VTRP_P)}\nEVTHNDIFF VTHN_DIFF VEE VALUE = {V(IN,VTRP_N)}\nEVTNDIFF VTN_DIFF VEE VALUE = { V(IN,VTN) }\nEVTPDIFF VTP_DIFF VEE VALUE = { V(IN,VTP) }\nGICCVA VCC VEE VALUE = { (-ABS(( (1+SGN(V(VTN_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVB VCC VEE VALUE = { (ABS(( (1+SGN(V(VTHP_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVC VCC VEE VALUE = { ( ABS( (1+SGN(V(VTHN_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\nGICCVD VCC VEE VALUE = { (-ABS( (1+SGN(V(VTP_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\n.ENDS\n.SUBCKT LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14 A B OUT VCC VEE\n.PARAM AND = 0\n.PARAM NAND = 1\n.PARAM OR = 0\n.PARAM NOR = 0\n.PARAM XOR = 0\n.PARAM XNOR = 0\nGAND VEE N1 VALUE = {AND*V(A,VEE)*V(B,VEE)}\nGNAND VEE N1 VALUE = {NAND*(1 - V(A,VEE)*V(B,VEE))}\nGOR VEE N1 VALUE = {OR*(MIN(V(A,VEE) + V(B,VEE),1))}\nGNOR VEE N1 VALUE = {NOR*(1 - MIN(V(A,VEE) + V(B,VEE),1))}\nGXOR VEE N1 VALUE = {XOR*((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE)))}\nGXNOR VEE N1 VALUE = {XNOR*(1 - ((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE))))}\nRN1 N1 VEE 1\nEOUT OUT VEE N1 VEE 1\n.ENDS\n.SUBCKT TPD_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\n.PARAM TPDELAY1 = 1N\n.PARAM RS = 10K\n.PARAM CS = {-TPDELAY1/(RS*LOG(0.5))}\nETPDNORM NTPDNORM VEE TABLE {V(VCC,VEE)} = (2,90) (4.5,18.5) (6,16)\nG1 IN N1 VALUE = {V(IN,N1)/(V(NTPDNORM,VEE)*RS)}\nRZ IN N1 10G\nC1 N1 VEE {CS}\nE1 N2 VEE VALUE = {0.5*(1 + SGN(V(N1,VEE) - 0.5))}\nEOUT OUT VEE N2 VEE 1\n.ENDS\n.SUBCKT LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\nEROH NROH VEE TABLE {V(VCC,VEE)} = (2,3000) (4.5,30) (6,23.0769230769231)\nEROL NROL VEE TABLE {V(VCC,VEE)} = (2,60) (4.5,25.5) (6,17.3076923076923)\nE1 N1 VEE VALUE = {V(VCC,VEE)*V(IN,VEE)}\nGOUT N1 OUT VALUE = {V(N1,OUT)*(V(IN,VEE)/V(NROH,VEE) + (1 - V(IN,VEE))/V(NROL,VEE))}\n.ENDS\n.SUBCKT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14 VCC VEE VIOUT\n.PARAM ICC = 2.5e-07\n.PARAM VCC_MAX = 6\n.PARAM VCC_MIN = 2\nGICC VCC VEE VALUE = {ICC*0.5*(1 + SGN(V(VCC,VEE) - VCC_MIN))}\nEGNDF GNDF 0 VALUE = {0.5*(V(VCC) + V(VEE))}\nGOUTP VCC GNDF VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\nGOUTN GNDF VEE VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\n.ENDS»
+      «shorted pins: false»
+      «line (-50,-50) (50,-50) 0 0 0x1000000 -1 -1»
+      «line (0,-50) (50,50) 0 0 0x1000000 -1 -1»
+      «line (50,50) (150,50) 0 0 0x1000000 -1 -1»
+      «line (100,50) (50,-50) 0 0 0x1000000 -1 -1»
+      «ellipse (400,50) (500,-50) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «triangle (-200,300) (400,0) (-200,-300) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (300,450) 1 6 0 0x1000000 -1 -1 "X13"»
+      «text (650,400) 1 0 0 0x1000000 -1 -1 "SN74HC14"»
+      «pin (500,0) (0,0) 1 15 0 0x0 -1 "Y"»
+      «pin (-200,0) (20,0) 1 15 0 0x0 -1 "A"»
+      «pin (0,200) (0,0) 1 15 0 0x0 -1 "VCC"»
+      «pin (0,-200) (-20,0) 1 15 0 0x0 -1 "AGND"»
+    »
+  »
+  «component (15400,-18100) 0 0
+    «symbol
+      «type: X»
+      «description: Machine generated symbol for SN74HC14»
+      «library file: |.SUBCKT SN74HC14 Y A VCC AGND\nXU1 Y A VCC VCC AGND LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14\n.ENDS\n.SUBCKT LOGIC_GATE_2PIN_OD_HC_1i_NAND_PP_ST_SN74HC14 OUT A B VCC GND\n.PARAM VCC_ABS_MAX = 7\n.PARAM VCC_MAX = 6\n.PARAM RA = 240000000\n.PARAM RB = 240000000\n.PARAM CA = 1e-11\n.PARAM CB = 1e-11\n.PARAM ROEZ = 5000\n.PARAM COEZ = 3e-12\nRA A GND {RA}\nRB B GND {RB}\nCA A GND {CA}\nCB B GND {CB}\nXUA NA A VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUB NB B VCC GND LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14\nXUG NA NB NOUTG VCC GND LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14\nXOUTPD NOUTG NOUTTPD VCC GND TPD_HC_1i_NAND_PP_ST_SN74HC14\nXUOUT NOUTTPD NOUT_INT VCC GND LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14\nXICC VCC GND NVIOUT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14\nSICC VCC GND VCC GND SW1\nH1 NVIOUT GND VIOUT 1\nVIOUT NOUT_INT OUTsw 0\nSIOFF OUTsw OUT VCC GND SW2\nDA2 GND A D1\nDB2 GND B D1\nDO2 GND OUT D1\nRDA1 NA1 GND 1e6\nSDA1 NA1 A VCC GND SW2\nRDB1 NB1 GND 1e6\nSDB1 NB1 B VCC GND SW2\nRDO1 NO1 GND 1e6\nSDO1 NO1 OUT VCC GND SW2\n.MODEL SW1 VSWITCH VON = {VCC_ABS_MAX} VOFF = {VCC_MAX} RON = 10 ROFF = 60e6\n.MODEL SW2 VSWITCH VON = {0.55} VOFF = {0.45} RON = 10m ROFF = 100e6\n.MODEL D1 D\n.ENDS\n.SUBCKT LOGIC_INPUT_HC_1i_NAND_PP_ST_SN74HC14 OUT IN VCC VEE\n.PARAM STANDARD_INPUT_SELECT = 0\n.PARAM SCHMITT_TRIGGER_INPUT_SELECT = 1\nESTD_THR VSTD_THR VEE TABLE {V(VCC,VEE)} = (1,0.5) (1.8,0.9) (2.5,1.25) (3.3,1.65) (5,2.5) (6,3)\nETRP_P VTRP_P VEE TABLE {V(VCC,VEE)} = (2,1.2) (4.5,2.5) (6,3.3)\nETRP_N VTRP_N VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,1.6) (6,2)\nEHYST VHYST VEE TABLE {V(VCC,VEE)} = (2,0.6) (4.5,0.9) (6,1.3)\nETRUE NTRUE VEE VALUE = {V(VCC,VEE)}\nEFALSE NFALSE VEE VALUE = {0}\nEBETA BETA VEE VALUE = {V(VHYST,VEE)/(V(NTRUE,VEE) - V(NFALSE,VEE) + V(VHYST,VEE))}\nEFB NFB VEE VALUE = {(1 - V(BETA,VEE))*V(IN,VEE) + V(BETA,VEE)*V(CURR_OUT,VEE)}\nEREF NREF VEE VALUE = {0.5*(1 - V(BETA,VEE))*(V(VTRP_P,VEE) + V(VTRP_N,VEE)) + 0.5*V(BETA,VEE)*(V(NTRUE,VEE) + V(NFALSE,VEE))}\nEDIFF NDIFF VEE VALUE = {V(NFB,NREF)}\nESWITCH VSWITCH VEE VALUE = {0.5*(-SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nESWITCH1 VSWITCH1 VEE VALUE = {0.5*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGCOMP VEE CURR_OUT VALUE = {SCHMITT_TRIGGER_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(NDIFF,VEE)) + ABS(SGN(V(NDIFF,VEE))))}\nGSTD VEE CURR_OUT VALUE = {STANDARD_INPUT_SELECT*0.5*V(VCC,VEE)*(SGN(V(IN,VSTD_THR)) + ABS(SGN(V(IN,VSTD_THR))))}\nROUT CURR_OUT VEE 1\nEMID MID VEE VALUE = {0.5*(V(VCC,VEE) + V(VEE))}\nEARG NARG VEE VALUE = {V(CURR_OUT,VEE) - V(MID,VEE)}\nEOUT OUT VEE VALUE = {0.5*(SGN(V(NARG,VEE)) + ABS(SGN(V(NARG,VEE) ) ) )}\n.PARAM MAXICC = 0.0009\n.PARAM VT = .7\n.PARAM VCC_MIN = 2\nEV_VT1 VTN VEE VALUE = { VT }\nEV_VT2 VTP VEE VALUE = { V(VCC,VEE) - VT }\nETEST TEST VEE VALUE = {.9*V(VCC,VEE)}\nEVTHDIFF VTH_DIFF VEE VALUE = {V(IN,VSTD_THR)}\nEVTHPDIFF VTHP_DIFF VEE VALUE = {V(IN,VTRP_P)}\nEVTHNDIFF VTHN_DIFF VEE VALUE = {V(IN,VTRP_N)}\nEVTNDIFF VTN_DIFF VEE VALUE = { V(IN,VTN) }\nEVTPDIFF VTP_DIFF VEE VALUE = { V(IN,VTP) }\nGICCVA VCC VEE VALUE = { (-ABS(( (1+SGN(V(VTN_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVB VCC VEE VALUE = { (ABS(( (1+SGN(V(VTHP_DIFF,VEE)) ) )/2 -1) * 2*MAXICC*((V(IN,VEE)-VT)/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH,VEE)}\nGICCVC VCC VEE VALUE = { ( ABS( (1+SGN(V(VTHN_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\nGICCVD VCC VEE VALUE = { (-ABS( (1+SGN(V(VTP_DIFF,VEE)) ) )/2 * 2*MAXICC*((V(IN,VEE)-(V(VCC,VEE)-VT))/V(VCC,VEE))^2)*(1 + SGN(V(VCC,VEE) - VCC_MIN))*V(VSWITCH1,VEE)}\n.ENDS\n.SUBCKT LOGIC_FUNCTION_2_HC_1i_NAND_PP_ST_SN74HC14 A B OUT VCC VEE\n.PARAM AND = 0\n.PARAM NAND = 1\n.PARAM OR = 0\n.PARAM NOR = 0\n.PARAM XOR = 0\n.PARAM XNOR = 0\nGAND VEE N1 VALUE = {AND*V(A,VEE)*V(B,VEE)}\nGNAND VEE N1 VALUE = {NAND*(1 - V(A,VEE)*V(B,VEE))}\nGOR VEE N1 VALUE = {OR*(MIN(V(A,VEE) + V(B,VEE),1))}\nGNOR VEE N1 VALUE = {NOR*(1 - MIN(V(A,VEE) + V(B,VEE),1))}\nGXOR VEE N1 VALUE = {XOR*((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE)))}\nGXNOR VEE N1 VALUE = {XNOR*(1 - ((1 - V(A,VEE))*V(B,VEE) + V(A,VEE)*(1 - V(B,VEE))))}\nRN1 N1 VEE 1\nEOUT OUT VEE N1 VEE 1\n.ENDS\n.SUBCKT TPD_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\n.PARAM TPDELAY1 = 1N\n.PARAM RS = 10K\n.PARAM CS = {-TPDELAY1/(RS*LOG(0.5))}\nETPDNORM NTPDNORM VEE TABLE {V(VCC,VEE)} = (2,90) (4.5,18.5) (6,16)\nG1 IN N1 VALUE = {V(IN,N1)/(V(NTPDNORM,VEE)*RS)}\nRZ IN N1 10G\nC1 N1 VEE {CS}\nE1 N2 VEE VALUE = {0.5*(1 + SGN(V(N1,VEE) - 0.5))}\nEOUT OUT VEE N2 VEE 1\n.ENDS\n.SUBCKT LOGIC_PP_OUTPUT_HC_1i_NAND_PP_ST_SN74HC14 IN OUT VCC VEE\nEROH NROH VEE TABLE {V(VCC,VEE)} = (2,3000) (4.5,30) (6,23.0769230769231)\nEROL NROL VEE TABLE {V(VCC,VEE)} = (2,60) (4.5,25.5) (6,17.3076923076923)\nE1 N1 VEE VALUE = {V(VCC,VEE)*V(IN,VEE)}\nGOUT N1 OUT VALUE = {V(N1,OUT)*(V(IN,VEE)/V(NROH,VEE) + (1 - V(IN,VEE))/V(NROL,VEE))}\n.ENDS\n.SUBCKT LOGIC_ICC_HC_1i_NAND_PP_ST_SN74HC14 VCC VEE VIOUT\n.PARAM ICC = 2.5e-07\n.PARAM VCC_MAX = 6\n.PARAM VCC_MIN = 2\nGICC VCC VEE VALUE = {ICC*0.5*(1 + SGN(V(VCC,VEE) - VCC_MIN))}\nEGNDF GNDF 0 VALUE = {0.5*(V(VCC) + V(VEE))}\nGOUTP VCC GNDF VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\nGOUTN GNDF VEE VALUE = {V(VIOUT,VEE)*0.5*(SGN(V(VIOUT,VEE)) + ABS(SGN(V(VIOUT,VEE))))}\n.ENDS»
+      «shorted pins: false»
+      «line (-50,-50) (50,-50) 0 0 0x1000000 -1 -1»
+      «line (0,-50) (50,50) 0 0 0x1000000 -1 -1»
+      «line (50,50) (150,50) 0 0 0x1000000 -1 -1»
+      «line (100,50) (50,-50) 0 0 0x1000000 -1 -1»
+      «ellipse (400,50) (500,-50) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «triangle (-200,300) (400,0) (-200,-300) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (300,450) 1 6 0 0x1000000 -1 -1 "X14"»
+      «text (650,400) 1 0 0 0x1000000 -1 -1 "SN74HC14"»
+      «pin (500,0) (0,0) 1 15 0 0x0 -1 "Y"»
+      «pin (-200,0) (20,0) 1 15 0 0x0 -1 "A"»
+      «pin (0,200) (0,0) 1 15 0 0x0 -1 "VCC"»
+      «pin (0,-200) (-20,0) 1 15 0 0x0 -1 "AGND"»
+    »
+  »
+  «component (18800,-16400) 0 0
+    «symbol AND3
+      «type: ¥»
+      «description: 3-Input AND w/ complementary outputs»
+      «shorted pins: false»
+      «line (400,-100) (365,-100) 0 0 0x1000000 -1 -1»
+      «line (-200,-300) (-200,300) 0 0 0x1000000 -1 -1»
+      «line (-200,300) (0,300) 0 0 0x1000000 -1 -1»
+      «line (-200,-300) (0,-300) 0 0 0x1000000 -1 -1»
+      «line (400,100) (283,100) 0 0 0x1000000 -1 -1»
+      «ellipse (285,-60) (365,-140) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «arc3p (0,-300) (0,300) (0,0) 0 0 0x1000000 -1 -1»
+      «text (200,300) 1 7 0 0x1000000 -1 -1 "¥1"»
+      «text (0,0) 1 0 2 0x1000000 -1 -1 "AND"»
+      «pin (-100,300) (0,0) 1 0 0 0x1000000 -1 "Vdd"»
+      «pin (-100,-300) (0,0) 1 0 0 0x1000000 -1 "Vss"»
+      «pin (400,100) (0,0) 1 0 0 0x1000000 -1 "Q"»
+      «pin (400,-100) (0,0) 1 0 0 0x1000000 -1 "¬Q"»
+      «pin (-200,200) (0,0) 1 0 0 0x1000000 -1 "b0"»
+      «pin (-200,0) (0,0) 1 0 0 0x1000000 -1 "b1"»
+      «pin (-200,-200) (0,0) 1 0 0 0x1000000 -1 "b2"»
+    »
+  »
+  «component (27300,-9200) 0 0
+    «symbol AND2Q
+      «type: ¥»
+      «description: 2-Input AND gate»
+      «shorted pins: false»
+      «line (400,0) (300,0) 0 0 0x1000000 -1 -1»
+      «line (-200,-300) (-200,300) 0 0 0x1000000 -1 -1»
+      «line (-200,300) (0,300) 0 0 0x1000000 -1 -1»
+      «line (-200,-300) (0,-300) 0 0 0x1000000 -1 -1»
+      «arc3p (0,-300) (0,300) (0,0) 0 0 0x1000000 -1 -1»
+      «text (200,300) 1 7 0 0x1000000 -1 -1 "¥2"»
+      «text (0,0) 1 0 2 0x1000000 -1 -1 "AND"»
+      «pin (-100,300) (0,0) 1 0 0 0x1000000 -1 "Vdd"»
+      «pin (-100,-300) (0,0) 1 0 0 0x1000000 -1 "Vss"»
+      «pin (400,0) (0,0) 1 0 0 0x1000000 -1 "Q"»
+      «pin (200,0) (0,0) 1 0 0 0x1000000 -1 "¬Q" "¥"»
+      «pin (-200,200) (0,0) 1 0 0 0x1000000 -1 "b0"»
+      «pin (-200,-200) (0,0) 1 0 0 0x1000000 -1 "b1"»
+    »
+  »
+  «component (20500,1300) 0 0
+    «symbol AND2Q
+      «type: ¥»
+      «description: 2-Input AND gate»
+      «shorted pins: false»
+      «line (400,0) (300,0) 0 0 0x1000000 -1 -1»
+      «line (-200,-300) (-200,300) 0 0 0x1000000 -1 -1»
+      «line (-200,300) (0,300) 0 0 0x1000000 -1 -1»
+      «line (-200,-300) (0,-300) 0 0 0x1000000 -1 -1»
+      «arc3p (0,-300) (0,300) (0,0) 0 0 0x1000000 -1 -1»
+      «text (200,300) 1 7 0 0x1000000 -1 -1 "¥3"»
+      «text (0,0) 1 0 2 0x1000000 -1 -1 "AND"»
+      «pin (-100,300) (0,0) 1 0 0 0x1000000 -1 "Vdd"»
+      «pin (-100,-300) (0,0) 1 0 0 0x1000000 -1 "Vss"»
+      «pin (400,0) (0,0) 1 0 0 0x1000000 -1 "Q"»
+      «pin (200,0) (0,0) 1 0 0 0x1000000 -1 "¬Q" "¥"»
+      «pin (-200,200) (0,0) 1 0 0 0x1000000 -1 "b0"»
+      «pin (-200,-200) (0,0) 1 0 0 0x1000000 -1 "b1"»
+    »
+  »
+  «component (21900,-2900) 0 0
+    «symbol OR2Q
+      «type: ¥»
+      «description: 2-Input OR gate»
+      «shorted pins: false»
+      «line (400,0) (300,0) 0 0 0x1000000 -1 -1»
+      «line (-200,-200) (-160,-200) 0 0 0x1000000 -1 -1»
+      «line (-200,200) (-160,200) 0 0 0x1000000 -1 -1»
+      «arc3p (-200,-300) (300,0) (-100,200) 0 0 0x1000000 -1 -1»
+      «arc3p (300,0) (-200,300) (-100,-200) 0 0 0x1000000 -1 -1»
+      «arc3p (-200,-300) (-200,300) (-800,0) 0 0 0x1000000 -1 -1»
+      «text (200,300) 1 7 0 0x1000000 -1 -1 "¥4"»
+      «text (0,0) 1 0 2 0x1000000 -1 -1 "OR"»
+      «pin (-100,300) (0,0) 1 0 0 0x1000000 -1 "Vdd"»
+      «pin (-100,-300) (0,0) 1 0 0 0x1000000 -1 "Vss"»
+      «pin (400,0) (0,0) 1 0 0 0x1000000 -1 "Q"»
+      «pin (200,0) (0,0) 1 0 0 0x1000000 -1 "¬Q" "¥"»
+      «pin (-200,200) (0,0) 1 0 0 0x1000000 -1 "b0"»
+      «pin (-200,-200) (0,0) 1 0 0 0x1000000 -1 "b1"»
+    »
+  »
+  «component (21000,-16300) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R52"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (22400,-16600) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C10"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (21500,-16300) 2 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,0) 1 110 0 0x1000000 -1 -1 "R55"»
+      «text (-50,0) 1 109 0 0x1000000 -1 -1 "5K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (39700,-10800) 0 0
+    «symbol NMOS
+      «type: MN»
+      «description: N-Channel MOSFET Transistor»
+      «library file: NMOS.txt»
+      «shorted pins: false»
+      «line (100,200) (100,150) 0 0 0x1000000 -1 -1»
+      «line (100,-150) (100,-200) 0 0 0x1000000 -1 -1»
+      «line (-100,150) (-100,-150) 0 0 0x1000000 -1 -1»
+      «line (-100,0) (-200,0) 0 0 0x1000000 -1 -1»
+      «line (100,-150) (-50,-150) 0 0 0x1000000 -1 -1»
+      «line (100,150) (-50,150) 0 0 0x1000000 -1 -1»
+      «line (-50,150) (-50,-150) 0 0 0x1000000 -1 -1»
+      «triangle (70,-150) (-25,-125) (-25,-175) 0 0 0x1000000 0x3000000 -1 -1»
+      «text (200,200) 1 7 0 0x1000000 -1 -1 "M3"»
+      «text (200,-200) 1 7 0 0x1000000 -1 -1 "NMOS"»
+      «pin (100,200) (0,0) 1 0 0 0x0 -1 "D"»
+      «pin (-200,0) (0,0) 1 0 0 0x0 -1 "G"»
+      «pin (100,-200) (0,0) 1 0 0 0x0 -1 "S"»
+    »
+  »
+  «component (13200,-18100) 0 0
+    «symbol LMX39
+      «type: X»
+      «description: Machine generated symbol for LMX39»
+      «library file: |.SUBCKT LMx39 2 1 44 55 30\nEVCCP 4 0 44 0 1.0\nEVCCN 5 0 55 0 1.0\nVREADIO 3 30 DC 0\nG_ICCSAT 44 55 VALUE={2.1E-4+3E-6*V(44,55)}\nG_IOUT_SINKED 55 0 VALUE={IF (V(1)<V(2), 0, I(VreadIo))}\n.MODEL MDTH D IS=1E-11 KF=1.050321E-32 CJO=10F\nCIP 2 5 1.000000E-12\nCIN 1 5 1.000000E-12\nEIP 102 0 2 0 1\nVIO 10 102 438.3U\nEIN 16 0 1 0 1\nRIP 10 11 6.500000E+01\nRIN 15 16 6.500000E+01\nRIS 11 15 1.939046E+02\nDIP 11 12 MDTH 400E-12\nDIN 15 14 MDTH 400E-12\nVOFP 12 13 DC 0.000000E+00\nVOFN 13 14 DC 0\nIPOL 13 0 100E-06\nCPS 11 15 5.5E-09\nDINN 17 13 MDTH 400E-12\nVIN 17 5 0.000000e+00\nDINR 15 18 MDTH 400E-12\nVIP 4 18 1.500000E+00\nFCP 4 5 VOFP 0.175\nFCN 5 4 VOFN 0.175\nFIBP 2 0 VOFN 4.000000E-04\nFIBN 0 1 VOFP 4.000000E-04\nRG1 5 19 2.85E+05\nRG2 4 19 2.85E+05\nDOP 19 25 MDTH 400E-12\nVOP 4 25 1.097\nDON 24 19 MDTH 400E-12\nVON 24 5 1.097\nFIP 0 19 VOFP -104\nFIN 0 19 VOFN -104\nEOUT 26 5 19 5 1\n.MODEL NMOD NPN(IS=0.1E-09 BF=4000)\nRBOUT 27 26 800K\nQOUT 103 27 28 28 NMOD\nREOUT 28 5 20\nRSOUT 3 0 1E+12\nVNUL 3 103 0\nDSTOP 32 103 MDTH 400E-12\nHSTOP 32 33 VNUL 135\nVSTOP 33 5 0.5\n.ENDS»
+      «shorted pins: false»
+      «line (-150,200) (-50,200) 0 0 0x1000000 -1 -1»
+      «line (-150,-200) (-50,-200) 0 0 0x1000000 -1 -1»
+      «line (-100,-250) (-100,-150) 0 0 0x1000000 -1 -1»
+      «triangle (-200,-400) (400,0) (-200,400) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (450,400) 1 15 0 0x1000000 -1 -1 "X1"»
+      «text (450,250) 1 15 0 0x1000000 -1 -1 "LMX39"»
+      «pin (-200,-200) (20,0) 1 15 0 0x0 -1 "2"»
+      «pin (-200,200) (20,0) 1 15 0 0x0 -1 "1"»
+      «pin (0,300) (0,0) 1 15 0 0x0 -1 "44"»
+      «pin (0,-300) (-20,10) 1 15 0 0x0 -1 "55"»
+      «pin (400,0) (-20,0) 1 15 0 0x0 -1 "30"»
+    »
+  »
+  «component (13200,-14100) 0 0
+    «symbol LMX39
+      «type: X»
+      «description: Machine generated symbol for LMX39»
+      «library file: |.SUBCKT LMx39 2 1 44 55 30\nEVCCP 4 0 44 0 1.0\nEVCCN 5 0 55 0 1.0\nVREADIO 3 30 DC 0\nG_ICCSAT 44 55 VALUE={2.1E-4+3E-6*V(44,55)}\nG_IOUT_SINKED 55 0 VALUE={IF (V(1)<V(2), 0, I(VreadIo))}\n.MODEL MDTH D IS=1E-11 KF=1.050321E-32 CJO=10F\nCIP 2 5 1.000000E-12\nCIN 1 5 1.000000E-12\nEIP 102 0 2 0 1\nVIO 10 102 438.3U\nEIN 16 0 1 0 1\nRIP 10 11 6.500000E+01\nRIN 15 16 6.500000E+01\nRIS 11 15 1.939046E+02\nDIP 11 12 MDTH 400E-12\nDIN 15 14 MDTH 400E-12\nVOFP 12 13 DC 0.000000E+00\nVOFN 13 14 DC 0\nIPOL 13 0 100E-06\nCPS 11 15 5.5E-09\nDINN 17 13 MDTH 400E-12\nVIN 17 5 0.000000e+00\nDINR 15 18 MDTH 400E-12\nVIP 4 18 1.500000E+00\nFCP 4 5 VOFP 0.175\nFCN 5 4 VOFN 0.175\nFIBP 2 0 VOFN 4.000000E-04\nFIBN 0 1 VOFP 4.000000E-04\nRG1 5 19 2.85E+05\nRG2 4 19 2.85E+05\nDOP 19 25 MDTH 400E-12\nVOP 4 25 1.097\nDON 24 19 MDTH 400E-12\nVON 24 5 1.097\nFIP 0 19 VOFP -104\nFIN 0 19 VOFN -104\nEOUT 26 5 19 5 1\n.MODEL NMOD NPN(IS=0.1E-09 BF=4000)\nRBOUT 27 26 800K\nQOUT 103 27 28 28 NMOD\nREOUT 28 5 20\nRSOUT 3 0 1E+12\nVNUL 3 103 0\nDSTOP 32 103 MDTH 400E-12\nHSTOP 32 33 VNUL 135\nVSTOP 33 5 0.5\n.ENDS»
+      «shorted pins: false»
+      «line (-150,200) (-50,200) 0 0 0x1000000 -1 -1»
+      «line (-150,-200) (-50,-200) 0 0 0x1000000 -1 -1»
+      «line (-100,-250) (-100,-150) 0 0 0x1000000 -1 -1»
+      «triangle (-200,-400) (400,0) (-200,400) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (450,400) 1 15 0 0x1000000 -1 -1 "X3"»
+      «text (450,250) 1 15 0 0x1000000 -1 -1 "LMX39"»
+      «pin (-200,-200) (20,0) 1 15 0 0x0 -1 "2"»
+      «pin (-200,200) (20,0) 1 15 0 0x0 -1 "1"»
+      «pin (0,300) (0,0) 1 15 0 0x0 -1 "44"»
+      «pin (0,-300) (-20,10) 1 15 0 0x0 -1 "55"»
+      «pin (400,0) (-20,0) 1 15 0 0x0 -1 "30"»
+    »
+  »
+  «component (13200,-10700) 0 0
+    «symbol LMX39
+      «type: X»
+      «description: Machine generated symbol for LMX39»
+      «library file: |.SUBCKT LMx39 2 1 44 55 30\nEVCCP 4 0 44 0 1.0\nEVCCN 5 0 55 0 1.0\nVREADIO 3 30 DC 0\nG_ICCSAT 44 55 VALUE={2.1E-4+3E-6*V(44,55)}\nG_IOUT_SINKED 55 0 VALUE={IF (V(1)<V(2), 0, I(VreadIo))}\n.MODEL MDTH D IS=1E-11 KF=1.050321E-32 CJO=10F\nCIP 2 5 1.000000E-12\nCIN 1 5 1.000000E-12\nEIP 102 0 2 0 1\nVIO 10 102 438.3U\nEIN 16 0 1 0 1\nRIP 10 11 6.500000E+01\nRIN 15 16 6.500000E+01\nRIS 11 15 1.939046E+02\nDIP 11 12 MDTH 400E-12\nDIN 15 14 MDTH 400E-12\nVOFP 12 13 DC 0.000000E+00\nVOFN 13 14 DC 0\nIPOL 13 0 100E-06\nCPS 11 15 5.5E-09\nDINN 17 13 MDTH 400E-12\nVIN 17 5 0.000000e+00\nDINR 15 18 MDTH 400E-12\nVIP 4 18 1.500000E+00\nFCP 4 5 VOFP 0.175\nFCN 5 4 VOFN 0.175\nFIBP 2 0 VOFN 4.000000E-04\nFIBN 0 1 VOFP 4.000000E-04\nRG1 5 19 2.85E+05\nRG2 4 19 2.85E+05\nDOP 19 25 MDTH 400E-12\nVOP 4 25 1.097\nDON 24 19 MDTH 400E-12\nVON 24 5 1.097\nFIP 0 19 VOFP -104\nFIN 0 19 VOFN -104\nEOUT 26 5 19 5 1\n.MODEL NMOD NPN(IS=0.1E-09 BF=4000)\nRBOUT 27 26 800K\nQOUT 103 27 28 28 NMOD\nREOUT 28 5 20\nRSOUT 3 0 1E+12\nVNUL 3 103 0\nDSTOP 32 103 MDTH 400E-12\nHSTOP 32 33 VNUL 135\nVSTOP 33 5 0.5\n.ENDS»
+      «shorted pins: false»
+      «line (-150,200) (-50,200) 0 0 0x1000000 -1 -1»
+      «line (-150,-200) (-50,-200) 0 0 0x1000000 -1 -1»
+      «line (-100,-250) (-100,-150) 0 0 0x1000000 -1 -1»
+      «triangle (-200,-400) (400,0) (-200,400) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (450,400) 1 15 0 0x1000000 -1 -1 "X5"»
+      «text (450,250) 1 15 0 0x1000000 -1 -1 "LMX39"»
+      «pin (-200,-200) (20,0) 1 15 0 0x0 -1 "2"»
+      «pin (-200,200) (20,0) 1 15 0 0x0 -1 "1"»
+      «pin (0,300) (0,0) 1 15 0 0x0 -1 "44"»
+      «pin (0,-300) (-20,10) 1 15 0 0x0 -1 "55"»
+      «pin (400,0) (-20,0) 1 15 0 0x0 -1 "30"»
+    »
+  »
+  «component (13100,-4100) 0 0
+    «symbol LMX39
+      «type: X»
+      «description: Machine generated symbol for LMX39»
+      «library file: |.SUBCKT LMx39 2 1 44 55 30\nEVCCP 4 0 44 0 1.0\nEVCCN 5 0 55 0 1.0\nVREADIO 3 30 DC 0\nG_ICCSAT 44 55 VALUE={2.1E-4+3E-6*V(44,55)}\nG_IOUT_SINKED 55 0 VALUE={IF (V(1)<V(2), 0, I(VreadIo))}\n.MODEL MDTH D IS=1E-11 KF=1.050321E-32 CJO=10F\nCIP 2 5 1.000000E-12\nCIN 1 5 1.000000E-12\nEIP 102 0 2 0 1\nVIO 10 102 438.3U\nEIN 16 0 1 0 1\nRIP 10 11 6.500000E+01\nRIN 15 16 6.500000E+01\nRIS 11 15 1.939046E+02\nDIP 11 12 MDTH 400E-12\nDIN 15 14 MDTH 400E-12\nVOFP 12 13 DC 0.000000E+00\nVOFN 13 14 DC 0\nIPOL 13 0 100E-06\nCPS 11 15 5.5E-09\nDINN 17 13 MDTH 400E-12\nVIN 17 5 0.000000e+00\nDINR 15 18 MDTH 400E-12\nVIP 4 18 1.500000E+00\nFCP 4 5 VOFP 0.175\nFCN 5 4 VOFN 0.175\nFIBP 2 0 VOFN 4.000000E-04\nFIBN 0 1 VOFP 4.000000E-04\nRG1 5 19 2.85E+05\nRG2 4 19 2.85E+05\nDOP 19 25 MDTH 400E-12\nVOP 4 25 1.097\nDON 24 19 MDTH 400E-12\nVON 24 5 1.097\nFIP 0 19 VOFP -104\nFIN 0 19 VOFN -104\nEOUT 26 5 19 5 1\n.MODEL NMOD NPN(IS=0.1E-09 BF=4000)\nRBOUT 27 26 800K\nQOUT 103 27 28 28 NMOD\nREOUT 28 5 20\nRSOUT 3 0 1E+12\nVNUL 3 103 0\nDSTOP 32 103 MDTH 400E-12\nHSTOP 32 33 VNUL 135\nVSTOP 33 5 0.5\n.ENDS»
+      «shorted pins: false»
+      «line (-150,200) (-50,200) 0 0 0x1000000 -1 -1»
+      «line (-150,-200) (-50,-200) 0 0 0x1000000 -1 -1»
+      «line (-100,-250) (-100,-150) 0 0 0x1000000 -1 -1»
+      «triangle (-200,-400) (400,0) (-200,400) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (450,400) 1 15 0 0x1000000 -1 -1 "X6"»
+      «text (450,250) 1 15 0 0x1000000 -1 -1 "LMX39"»
+      «pin (-200,-200) (20,0) 1 15 0 0x0 -1 "2"»
+      «pin (-200,200) (20,0) 1 15 0 0x0 -1 "1"»
+      «pin (0,300) (0,0) 1 15 0 0x0 -1 "44"»
+      «pin (0,-300) (-20,10) 1 15 0 0x0 -1 "55"»
+      «pin (400,0) (-20,0) 1 15 0 0x0 -1 "30"»
+    »
+  »
+  «component (13100,-700) 0 0
+    «symbol LMX39
+      «type: X»
+      «description: Machine generated symbol for LMX39»
+      «library file: |.SUBCKT LMx39 2 1 44 55 30\nEVCCP 4 0 44 0 1.0\nEVCCN 5 0 55 0 1.0\nVREADIO 3 30 DC 0\nG_ICCSAT 44 55 VALUE={2.1E-4+3E-6*V(44,55)}\nG_IOUT_SINKED 55 0 VALUE={IF (V(1)<V(2), 0, I(VreadIo))}\n.MODEL MDTH D IS=1E-11 KF=1.050321E-32 CJO=10F\nCIP 2 5 1.000000E-12\nCIN 1 5 1.000000E-12\nEIP 102 0 2 0 1\nVIO 10 102 438.3U\nEIN 16 0 1 0 1\nRIP 10 11 6.500000E+01\nRIN 15 16 6.500000E+01\nRIS 11 15 1.939046E+02\nDIP 11 12 MDTH 400E-12\nDIN 15 14 MDTH 400E-12\nVOFP 12 13 DC 0.000000E+00\nVOFN 13 14 DC 0\nIPOL 13 0 100E-06\nCPS 11 15 5.5E-09\nDINN 17 13 MDTH 400E-12\nVIN 17 5 0.000000e+00\nDINR 15 18 MDTH 400E-12\nVIP 4 18 1.500000E+00\nFCP 4 5 VOFP 0.175\nFCN 5 4 VOFN 0.175\nFIBP 2 0 VOFN 4.000000E-04\nFIBN 0 1 VOFP 4.000000E-04\nRG1 5 19 2.85E+05\nRG2 4 19 2.85E+05\nDOP 19 25 MDTH 400E-12\nVOP 4 25 1.097\nDON 24 19 MDTH 400E-12\nVON 24 5 1.097\nFIP 0 19 VOFP -104\nFIN 0 19 VOFN -104\nEOUT 26 5 19 5 1\n.MODEL NMOD NPN(IS=0.1E-09 BF=4000)\nRBOUT 27 26 800K\nQOUT 103 27 28 28 NMOD\nREOUT 28 5 20\nRSOUT 3 0 1E+12\nVNUL 3 103 0\nDSTOP 32 103 MDTH 400E-12\nHSTOP 32 33 VNUL 135\nVSTOP 33 5 0.5\n.ENDS»
+      «shorted pins: false»
+      «line (-150,200) (-50,200) 0 0 0x1000000 -1 -1»
+      «line (-150,-200) (-50,-200) 0 0 0x1000000 -1 -1»
+      «line (-100,-250) (-100,-150) 0 0 0x1000000 -1 -1»
+      «triangle (-200,-400) (400,0) (-200,400) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (450,400) 1 15 0 0x1000000 -1 -1 "X7"»
+      «text (450,250) 1 15 0 0x1000000 -1 -1 "LMX39"»
+      «pin (-200,-200) (20,0) 1 15 0 0x0 -1 "2"»
+      «pin (-200,200) (20,0) 1 15 0 0x0 -1 "1"»
+      «pin (0,300) (0,0) 1 15 0 0x0 -1 "44"»
+      «pin (0,-300) (-20,10) 1 15 0 0x0 -1 "55"»
+      «pin (400,0) (-20,0) 1 15 0 0x0 -1 "30"»
+    »
+  »
+  «component (13100,3100) 0 0
+    «symbol LMX39
+      «type: X»
+      «description: Machine generated symbol for LMX39»
+      «library file: |.SUBCKT LMx39 2 1 44 55 30\nEVCCP 4 0 44 0 1.0\nEVCCN 5 0 55 0 1.0\nVREADIO 3 30 DC 0\nG_ICCSAT 44 55 VALUE={2.1E-4+3E-6*V(44,55)}\nG_IOUT_SINKED 55 0 VALUE={IF (V(1)<V(2), 0, I(VreadIo))}\n.MODEL MDTH D IS=1E-11 KF=1.050321E-32 CJO=10F\nCIP 2 5 1.000000E-12\nCIN 1 5 1.000000E-12\nEIP 102 0 2 0 1\nVIO 10 102 438.3U\nEIN 16 0 1 0 1\nRIP 10 11 6.500000E+01\nRIN 15 16 6.500000E+01\nRIS 11 15 1.939046E+02\nDIP 11 12 MDTH 400E-12\nDIN 15 14 MDTH 400E-12\nVOFP 12 13 DC 0.000000E+00\nVOFN 13 14 DC 0\nIPOL 13 0 100E-06\nCPS 11 15 5.5E-09\nDINN 17 13 MDTH 400E-12\nVIN 17 5 0.000000e+00\nDINR 15 18 MDTH 400E-12\nVIP 4 18 1.500000E+00\nFCP 4 5 VOFP 0.175\nFCN 5 4 VOFN 0.175\nFIBP 2 0 VOFN 4.000000E-04\nFIBN 0 1 VOFP 4.000000E-04\nRG1 5 19 2.85E+05\nRG2 4 19 2.85E+05\nDOP 19 25 MDTH 400E-12\nVOP 4 25 1.097\nDON 24 19 MDTH 400E-12\nVON 24 5 1.097\nFIP 0 19 VOFP -104\nFIN 0 19 VOFN -104\nEOUT 26 5 19 5 1\n.MODEL NMOD NPN(IS=0.1E-09 BF=4000)\nRBOUT 27 26 800K\nQOUT 103 27 28 28 NMOD\nREOUT 28 5 20\nRSOUT 3 0 1E+12\nVNUL 3 103 0\nDSTOP 32 103 MDTH 400E-12\nHSTOP 32 33 VNUL 135\nVSTOP 33 5 0.5\n.ENDS»
+      «shorted pins: false»
+      «line (-150,200) (-50,200) 0 0 0x1000000 -1 -1»
+      «line (-150,-200) (-50,-200) 0 0 0x1000000 -1 -1»
+      «line (-100,-250) (-100,-150) 0 0 0x1000000 -1 -1»
+      «triangle (-200,-400) (400,0) (-200,400) 0 0 0x1000000 0x1000000 -1 -1»
+      «text (450,400) 1 15 0 0x1000000 -1 -1 "X8"»
+      «text (450,250) 1 15 0 0x1000000 -1 -1 "LMX39"»
+      «pin (-200,-200) (20,0) 1 15 0 0x0 -1 "2"»
+      «pin (-200,200) (20,0) 1 15 0 0x0 -1 "1"»
+      «pin (0,300) (0,0) 1 15 0 0x0 -1 "44"»
+      «pin (0,-300) (-20,10) 1 15 0 0x0 -1 "55"»
+      «pin (400,0) (-20,0) 1 15 0 0x0 -1 "30"»
+    »
+  »
+  «component (33000,-10100) 0 0
+    «symbol NE555
+      «type: X»
+      «description: Behavioral NE555»
+      «library file: |.subckt NE555 COM TRIG OUT RESET CONT THRES DISCH VCC\nS1 DISCH COM N01 COM Ron=10 Roff=1G Vt=2 Vh=-1\nR1 VCC CONT 5K\nR2 CONT N02 5K\nR3 N02 COM 5K\n¥1 VCC COM N03 ¥ THRES CONT ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ HMITT\n¥2 VCC COM N06 ¥ N02 TRIG ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ HMITT\n¥3 VCC COM ¥ N04 RESET ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ OR\n¥4 VCC COM N05 ¥ N04 N03 ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ OR\n¥5 VCC COM ¥ N01 N06 N05 ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ ¥ SR-FLOP Trise=1µ Ttol=10n IC=0 UVLO=2.5\nS2 OUT VCC COM N01 Ron=12.5 Roff=1G Vt=-2 Vh=-1\nS3 COM OUT N01 COM Ron=10 Roff=1G Vt=2 Vh=-1\nC1 THRES COM 5p Rpar=.3G\nC2 TRIG COM 5p\nR4 VCC TRIG 30Meg\nC3 RESET COM 5p Rpar=150K\nR5 VCC RESET 37.5K SHORTED\n.ends NE555»
+      «shorted pins: false»
+      «rect (-800,-800) (800,800) 0 0 0 0xff0000 0x4000000 -1 0 -1»
+      «text (0,400) 1 15 0 0x1000000 -1 -1 "X15"»
+      «text (0,-400) 1 15 0 0x1000000 -1 -1 "NE555"»
+      «pin (-800,600) (20,0) 1 7 0 0x0 -1 "COM"»
+      «pin (-800,200) (20,0) 1 7 0 0x0 -1 "TRIG"»
+      «pin (-800,-200) (20,0) 1 7 0 0x0 -1 "OUT"»
+      «pin (-800,-600) (20,0) 1 7 0 0x0 -1 "RESET"»
+      «pin (800,-600) (-20,0) 1 11 0 0x0 -1 "CONT"»
+      «pin (800,-200) (-20,0) 1 11 0 0x0 -1 "THRES"»
+      «pin (800,200) (-20,0) 1 11 0 0x0 -1 "DISCH"»
+      «pin (800,600) (-20,0) 1 11 0 0x0 -1 "VCC"»
+    »
+  »
+  «component (35500,-9700) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R56"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "470K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (35500,-10300) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C11"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "22µ"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (34000,-11000) 0 0
+    «symbol C
+      «type: C»
+      «description: Capacitor»
+      «shorted pins: false»
+      «line (0,200) (0,40) 0 0 0x1000000 -1 -1»
+      «line (0,-40) (0,-200) 0 0 0x1000000 -1 -1»
+      «rect (-130,-40) (130,-30) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «rect (-130,30) (130,40) 0 0 0 0x1000000 0x3000000 -1 0 -1»
+      «text (100,150) 1 7 0 0x1000000 -1 -1 "C12"»
+      «text (100,-150) 1 7 0 0x1000000 -1 -1 "10n"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "+"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "-"»
+    »
+  »
+  «component (32900,-8600) 2 0
+    «symbol D
+      «type: D»
+      «description: Silicon Diode»
+      «library file: Diode.txt»
+      «shorted pins: false»
+      «line (100,80) (-100,80) 0 0 0x1000000 -1 -1»
+      «line (0,200) (0,80) 0 0 0x1000000 -1 -1»
+      «line (0,-200) (0,-70) 0 0 0x1000000 -1 -1»
+      «triangle (0,80) (100,-70) (-100,-70) 0 0 0x1000000 0x2000000 -1 -1»
+      «text (100,0) 1 110 0 0x1000000 -1 -1 "D1"»
+      «text (-100,0) 1 109 0 0x1000000 -1 -1 "D"»
+      «pin (0,-200) (0,0) 1 0 0 0x0 -1 "A"»
+      «pin (0,200) (0,0) 1 0 0 0x0 -1 "K"»
+    »
+  »
+  «component (30800,-8300) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R58"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «component (31600,-12300) 0 0
+    «symbol INV
+      «type: ¥»
+      «description: Inverter»
+      «shorted pins: false»
+      «line (300,0) (280,0) 0 0 0x1000000 -1 -1»
+      «line (-100,-150) (200,0) 0 0 0x1000000 -1 -1»
+      «line (200,0) (-100,150) 0 0 0x1000000 -1 -1»
+      «line (-100,150) (-100,-150) 0 0 0x1000000 -1 -1»
+      «ellipse (200,40) (280,-40) 0 0 0 0x1000000 0x1000000 -1 -1»
+      «text (100,100) 1 7 0 0x1000000 -1 -1 "¥5"»
+      «text (20,0) 1 0 2 0x1000000 -1 -1 "OR"»
+      «pin (0,100) (0,0) 1 0 0 0x1000000 -1 "Vdd"»
+      «pin (0,-100) (0,0) 1 0 0 0x1000000 -1 "Vss"»
+      «pin (100,0) (0,0) 1 0 0 0x1000000 -1 "Q" "¥"»
+      «pin (300,0) (0,0) 1 0 0 0x1000000 -1 "¬Q"»
+      «pin (-100,0) (0,0) 1 0 0 0x1000000 -1 "b0"»
+    »
+  »
+  «component (28600,-10400) 0 0
+    «symbol R1
+      «type: R»
+      «description: Resistor(UK Style Symbol)»
+      «shorted pins: false»
+      «line (0,-200) (0,-150) 0 0 0x1000000 -1 -1»
+      «line (0,150) (0,200) 0 0 0x1000000 -1 -1»
+      «rect (50,-150) (-50,150) 0 0 0 0x1000000 0x2000000 -1 0 -1»
+      «text (50,100) 1 7 0 0x1000000 -1 -1 "R14"»
+      «text (50,-100) 1 7 0 0x1000000 -1 -1 "10K"»
+      «pin (0,-200) (0,0) 1 64 0 0x0 -1 "+"»
+      «pin (0,200) (0,0) 1 64 0 0x0 -1 "-"»
+    »
+  »
+  «net (11600,1900) 1 13 0 "GND"»
+  «net (13100,2700) 1 13 0 "GND"»
+  «net (12200,3800) 1 13 0 "GND"»
+  «net (12200,5000) 1 14 0 "vcc"»
+  «net (13100,3600) 1 14 0 "vcc"»
+  «net (14900,3800) 1 14 0 "vcc"»
+  «net (15400,2400) 1 13 0 "GND"»
+  «net (10500,2500) 1 13 0 "GND"»
+  «net (14100,3100) 1 14 0 "Press_Sens_Front_Out"»
+  «net (19000,3100) 1 14 0 "Press_Front_Out"»
+  «net (10900,3600) 1 14 0 "Sens_Press_Front"»
+  «net (16400,3500) 1 14 0 "vcc"»
+  «net (16400,2800) 1 13 0 "GND"»
+  «net (29800,-5900) 1 13 0 "GND"»
+  «net (29800,-5400) 1 14 0 "vcc"»
+  «net (11600,-1900) 1 13 0 "GND"»
+  «net (13100,-1100) 1 13 0 "GND"»
+  «net (12200,0) 1 13 0 "GND"»
+  «net (12200,1200) 1 14 0 "vcc"»
+  «net (13100,-200) 1 14 0 "vcc"»
+  «net (14900,0) 1 14 0 "vcc"»
+  «net (15400,-1400) 1 13 0 "GND"»
+  «net (10500,-1300) 1 13 0 "GND"»
+  «net (14100,-700) 1 14 0 "Press_Sens_Rear_Out"»
+  «net (19000,-700) 1 14 0 "Press_Rear_Out"»
+  «net (10900,-200) 1 14 0 "Sens_Press_Rear"»
+  «net (16400,-300) 1 14 0 "vcc"»
+  «net (16400,-1000) 1 13 0 "GND"»
+  «net (11600,-5300) 1 13 0 "GND"»
+  «net (13100,-4500) 1 13 0 "GND"»
+  «net (12200,-3400) 1 13 0 "GND"»
+  «net (12200,-2200) 1 14 0 "vcc"»
+  «net (13100,-3600) 1 14 0 "vcc"»
+  «net (14900,-3400) 1 14 0 "vcc"»
+  «net (15400,-4800) 1 13 0 "GND"»
+  «net (10500,-4700) 1 13 0 "GND"»
+  «net (14100,-4100) 1 14 0 "Sens_Curr_Out"»
+  «net (18500,-4100) 1 14 0 "Curr_Out"»
+  «net (10900,-3600) 1 14 0 "Sens_Curr_In"»
+  «net (16400,-3700) 1 14 0 "vcc"»
+  «net (16400,-4400) 1 13 0 "GND"»
+  «net (21800,-3400) 1 13 0 "GND"»
+  «net (20400,700) 1 13 0 "GND"»
+  «net (20400,1900) 1 14 0 "vcc"»
+  «net (21800,-2200) 1 14 0 "vcc"»
+  «net (24100,-3400) 1 13 0 "GND"»
+  «net (21300,-600) 1 7 0 "AND_OUT"»
+  «net (10600,-14700) 1 13 0 "GND"»
+  «net (11700,-14800) 1 13 0 "GND"»
+  «net (13200,-14500) 1 13 0 "GND"»
+  «net (12300,-13400) 1 13 0 "GND"»
+  «net (12300,-11800) 1 14 0 "vcc"»
+  «net (13200,-13600) 1 14 0 "vcc"»
+  «net (17200,-14100) 1 14 0 "OVC_PRESS_REAR"»
+  «net (14600,-13400) 1 14 0 "vcc"»
+  «net (14200,-14100) 1 14 0 "opout2"»
+  «net (14800,-14800) 1 13 0 "GND"»
+  «net (10600,-18700) 1 13 0 "GND"»
+  «net (11700,-18800) 1 13 0 "GND"»
+  «net (13200,-18500) 1 13 0 "GND"»
+  «net (12300,-17400) 1 13 0 "GND"»
+  «net (12300,-15700) 1 14 0 "vcc"»
+  «net (13200,-17600) 1 14 0 "vcc"»
+  «net (14600,-17400) 1 14 0 "vcc"»
+  «net (14200,-18100) 1 14 0 "opout3"»
+  «net (14800,-18800) 1 13 0 "GND"»
+  «net (18700,-16900) 1 13 0 "GND"»
+  «net (18700,-15900) 1 14 0 "vcc"»
+  «net (17300,-18100) 1 14 0 "OVC_PowerSens"»
+  «net (10600,-11300) 1 13 0 "GND"»
+  «net (11700,-11400) 1 13 0 "GND"»
+  «net (13200,-11100) 1 13 0 "GND"»
+  «net (12300,-10000) 1 13 0 "GND"»
+  «net (12300,-8400) 1 14 0 "vcc"»
+  «net (13200,-10200) 1 14 0 "vcc"»
+  «net (14600,-10000) 1 14 0 "vcc"»
+  «net (14200,-10700) 1 14 0 "opout4"»
+  «net (14800,-11400) 1 13 0 "GND"»
+  «net (15400,-13700) 1 14 0 "vcc"»
+  «net (15400,-14400) 1 13 0 "GND"»
+  «net (15400,-10300) 1 14 0 "vcc"»
+  «net (15400,-11000) 1 13 0 "GND"»
+  «net (15400,-17700) 1 14 0 "vcc"»
+  «net (15400,-18400) 1 13 0 "GND"»
+  «net (17600,-10700) 1 14 0 "OVC_PRESS_FRONT"»
+  «net (39800,-11400) 1 13 0 "GND"»
+  «net (39800,-9900) 1 14 0 "vcc"»
+  «net (40300,-10500) 1 7 0 "Out"»
+  «net (27200,-9800) 1 13 0 "GND"»
+  «net (27200,-8600) 1 14 0 "vcc"»
+  «net (26400,-9000) 1 14 0 "SENSOR_OUT"»
+  «net (22400,-16800) 1 13 0 "GND"»
+  «net (26300,-9400) 1 14 0 "OVC_OUT"»
+  «net (35500,-10500) 1 13 0 "GND"»
+  «net (31800,-9600) 1 13 0 "GND"»
+  «net (34100,-9500) 1 7 0 "vcc"»
+  «net (35500,-9200) 1 7 0 "vcc"»
+  «net (34000,-11200) 1 13 0 "GND"»
+  «net (32500,-12300) 1 14 0 "Vout"»
+  «net (28600,-10000) 1 14 0 "vcc"»
+  «net (31600,-12500) 1 13 0 "GND"»
+  «net (31600,-12000) 1 14 0 "vcc"»
+  «net (28500,-9200) 1 14 0 "Vin"»
+  «junction (39800,-10500)»
+  «junction (35500,-10000)»
+  «junction (34600,-10000)»
+  «junction (34200,-10000)»
+  «junction (30800,-8600)»
+  «junction (29300,-9200)»
+  «junction (24100,-2900)»
+  «junction (22400,-16300)»
+  «junction (15400,3100)»
+  «junction (15400,-700)»
+  «junction (15400,-4100)»
+  «junction (14900,3100)»
+  «junction (14900,-700)»
+  «junction (14900,-4100)»
+  «junction (14800,-10700)»
+  «junction (14800,-14100)»
+  «junction (14800,-18100)»
+  «junction (14600,-10700)»
+  «junction (14600,-14100)»
+  «junction (14600,-18100)»
+  «junction (13800,-10700)»
+  «junction (13800,-14100)»
+  «junction (13800,-18100)»
+  «junction (12900,-10900)»
+  «junction (12900,-14300)»
+  «junction (12900,-18300)»
+  «junction (12300,-9500)»
+  «junction (12300,-12900)»
+  «junction (12300,-16900)»
+  «junction (12200,4300)»
+  «junction (12200,500)»
+  «junction (12200,-2900)»
+  «junction (11700,-10900)»
+  «junction (11700,-14300)»
+  «junction (11700,-18300)»
+  «junction (11600,2900)»
+  «junction (11600,-900)»
+  «junction (11600,-4300)»
+  «wire (12200,4800) (12200,5000) "vcc"»
+  «wire (10900,3600) (11600,3600) "Sens_Press_Front"»
+  «wire (11600,3600) (11600,3400) "Sens_Press_Front"»
+  «wire (11600,2900) (11600,2800) "N01"»
+  «wire (11600,3000) (11600,2900) "N01"»
+  «wire (13100,2800) (13100,2700) "GND"»
+  «wire (12200,4300) (12200,4200) "N02"»
+  «wire (13100,3400) (13100,3600) "vcc"»
+  «wire (12200,4300) (12500,4300) "N02"»
+  «wire (12200,4400) (12200,4300) "N02"»
+  «wire (12500,4300) (12500,3300) "N02"»
+  «wire (12500,3300) (12900,3300) "N02"»
+  «wire (14900,3600) (14900,3800) "vcc"»
+  «wire (14900,3200) (14900,3100) "Press_Sens_Front_Out"»
+  «wire (15400,3100) (14900,3100) "Press_Sens_Front_Out"»
+  «wire (15400,2900) (15400,3100) "Press_Sens_Front_Out"»
+  «wire (15400,2400) (15400,2500) "GND"»
+  «wire (14100,3100) (14900,3100) "Press_Sens_Front_Out"»
+  «wire (11600,2400) (11600,2300) "N03"»
+  «wire (11600,2900) (12900,2900) "N01"»
+  «wire (13500,3100) (14100,3100) "Press_Sens_Front_Out"»
+  «wire (10500,3600) (10900,3600) "Sens_Press_Front"»
+  «wire (16400,2800) (16400,2900) "GND"»
+  «wire (16400,3300) (16400,3500) "vcc"»
+  «wire (15400,3100) (16200,3100) "Press_Sens_Front_Out"»
+  «wire (29800,-5500) (29800,-5400) "vcc"»
+  «wire (12200,1000) (12200,1200) "vcc"»
+  «wire (10900,-200) (11600,-200) "Sens_Press_Rear"»
+  «wire (11600,-200) (11600,-400) "Sens_Press_Rear"»
+  «wire (11600,-900) (11600,-1000) "N04"»
+  «wire (11600,-800) (11600,-900) "N04"»
+  «wire (13100,-1000) (13100,-1100) "GND"»
+  «wire (12200,500) (12200,400) "N05"»
+  «wire (13100,-400) (13100,-200) "vcc"»
+  «wire (12200,500) (12500,500) "N05"»
+  «wire (12200,600) (12200,500) "N05"»
+  «wire (12500,500) (12500,-500) "N05"»
+  «wire (12500,-500) (12900,-500) "N05"»
+  «wire (14900,-200) (14900,0) "vcc"»
+  «wire (14900,-600) (14900,-700) "Press_Sens_Rear_Out"»
+  «wire (15400,-700) (14900,-700) "Press_Sens_Rear_Out"»
+  «wire (15400,-900) (15400,-700) "Press_Sens_Rear_Out"»
+  «wire (15400,-1400) (15400,-1300) "GND"»
+  «wire (14100,-700) (14900,-700) "Press_Sens_Rear_Out"»
+  «wire (11600,-1400) (11600,-1500) "N06"»
+  «wire (11600,-900) (12900,-900) "N04"»
+  «wire (13500,-700) (14100,-700) "Press_Sens_Rear_Out"»
+  «wire (10500,-200) (10900,-200) "Sens_Press_Rear"»
+  «wire (16400,-1000) (16400,-900) "GND"»
+  «wire (15400,-700) (16200,-700) "Press_Sens_Rear_Out"»
+  «wire (12200,-2400) (12200,-2200) "vcc"»
+  «wire (10900,-3600) (11600,-3600) "Sens_Curr_In"»
+  «wire (11600,-3600) (11600,-3800) "Sens_Curr_In"»
+  «wire (11600,-4300) (11600,-4400) "N07"»
+  «wire (11600,-4200) (11600,-4300) "N07"»
+  «wire (13100,-4400) (13100,-4500) "GND"»
+  «wire (12200,-2900) (12200,-3000) "N08"»
+  «wire (13100,-3800) (13100,-3600) "vcc"»
+  «wire (12200,-2900) (12500,-2900) "N08"»
+  «wire (12200,-2800) (12200,-2900) "N08"»
+  «wire (12500,-2900) (12500,-3900) "N08"»
+  «wire (12500,-3900) (12900,-3900) "N08"»
+  «wire (14900,-3600) (14900,-3400) "vcc"»
+  «wire (14900,-4000) (14900,-4100) "Sens_Curr_Out"»
+  «wire (15400,-4100) (14900,-4100) "Sens_Curr_Out"»
+  «wire (15400,-4300) (15400,-4100) "Sens_Curr_Out"»
+  «wire (15400,-4800) (15400,-4700) "GND"»
+  «wire (14100,-4100) (14900,-4100) "Sens_Curr_Out"»
+  «wire (11600,-4800) (11600,-4900) "N09"»
+  «wire (11600,-4300) (12900,-4300) "N07"»
+  «wire (13500,-4100) (14100,-4100) "Sens_Curr_Out"»
+  «wire (10500,-3600) (10900,-3600) "Sens_Curr_In"»
+  «wire (16400,-4400) (16400,-4300) "GND"»
+  «wire (16400,-3900) (16400,-3700) "vcc"»
+  «wire (15400,-4100) (16200,-4100) "Sens_Curr_Out"»
+  «wire (20400,1000) (20400,700) "GND"»
+  «wire (20400,1600) (20400,1900) "vcc"»
+  «wire (20900,1300) (21300,1300) "AND_OUT"»
+  «wire (21300,-600) (21300,-2700) "AND_OUT"»
+  «wire (21300,-2700) (21700,-2700) "AND_OUT"»
+  «wire (21700,-3100) (19800,-3100) "Curr_Out"»
+  «wire (19800,-3100) (19800,-4100) "Curr_Out"»
+  «wire (19800,-4100) (18500,-4100) "Curr_Out"»
+  «wire (21800,-3200) (21800,-3400) "GND"»
+  «wire (21800,-2600) (21800,-2200) "vcc"»
+  «wire (20300,1100) (19800,1100) "Press_Rear_Out"»
+  «wire (19800,1100) (19800,-700) "Press_Rear_Out"»
+  «wire (19800,-700) (19000,-700) "Press_Rear_Out"»
+  «wire (20300,1500) (19800,1500) "Press_Front_Out"»
+  «wire (19800,1500) (19800,3100) "Press_Front_Out"»
+  «wire (19800,3100) (19000,3100) "Press_Front_Out"»
+  «wire (22300,-2900) (22500,-2900) "N10"»
+  «wire (16900,-4100) (18500,-4100) "Curr_Out"»
+  «wire (19000,-700) (16900,-700) "Press_Rear_Out"»
+  «wire (16900,3100) (19000,3100) "Press_Front_Out"»
+  «wire (24100,-2900) (24100,-3000) "SENSOR_OUT"»
+  «wire (21300,1300) (21300,-600) "AND_OUT"»
+  «wire (22900,-2900) (23000,-2900) "N11"»
+  «wire (24100,-2900) (23400,-2900) "SENSOR_OUT"»
+  «wire (12300,-12000) (12300,-11800) "vcc"»
+  «wire (10600,-13600) (11700,-13600) "N12"»
+  «wire (11700,-13600) (11700,-13800) "N12"»
+  «wire (11700,-14300) (11700,-14400) "N13"»
+  «wire (11700,-14200) (11700,-14300) "N13"»
+  «wire (13200,-14400) (13200,-14500) "GND"»
+  «wire (12300,-12900) (12300,-13000) "N14"»
+  «wire (13200,-13800) (13200,-13600) "vcc"»
+  «wire (12300,-12900) (12600,-12900) "N14"»
+  «wire (12300,-12800) (12300,-12900) "N14"»
+  «wire (12600,-12900) (12600,-13900) "N14"»
+  «wire (12600,-13900) (13000,-13900) "N14"»
+  «wire (12900,-14300) (13000,-14300) "N15"»
+  «wire (12900,-14300) (12900,-14800) "N15"»
+  «wire (12800,-14300) (12900,-14300) "N15"»
+  «wire (12900,-14800) (13100,-14800) "N15"»
+  «wire (13500,-14800) (13800,-14800) "opout2"»
+  «wire (13800,-14800) (13800,-14100) "opout2"»
+  «wire (13600,-14100) (13800,-14100) "opout2"»
+  «wire (14600,-13600) (14600,-13400) "vcc"»
+  «wire (14600,-14000) (14600,-14100) "opout2"»
+  «wire (14800,-14100) (14600,-14100) "opout2"»
+  «wire (13800,-14100) (14200,-14100) "opout2"»
+  «wire (14800,-14300) (14800,-14100) "opout2"»
+  «wire (14800,-14800) (14800,-14700) "GND"»
+  «wire (14200,-14100) (14600,-14100) "opout2"»
+  «wire (11700,-14300) (12400,-14300) "N13"»
+  «wire (12300,-16000) (12300,-15700) "vcc"»
+  «wire (10600,-17600) (11700,-17600) "N16"»
+  «wire (11700,-17600) (11700,-17800) "N16"»
+  «wire (11700,-18300) (11700,-18400) "N17"»
+  «wire (11700,-18200) (11700,-18300) "N17"»
+  «wire (13200,-18400) (13200,-18500) "GND"»
+  «wire (12300,-16900) (12300,-17000) "N18"»
+  «wire (13200,-17800) (13200,-17600) "vcc"»
+  «wire (12300,-16900) (12600,-16900) "N18"»
+  «wire (12300,-16800) (12300,-16900) "N18"»
+  «wire (12600,-16900) (12600,-17900) "N18"»
+  «wire (12600,-17900) (13000,-17900) "N18"»
+  «wire (12900,-18300) (13000,-18300) "N19"»
+  «wire (12900,-18300) (12900,-18800) "N19"»
+  «wire (12800,-18300) (12900,-18300) "N19"»
+  «wire (12900,-18800) (13100,-18800) "N19"»
+  «wire (13500,-18800) (13800,-18800) "opout3"»
+  «wire (13800,-18800) (13800,-18100) "opout3"»
+  «wire (13600,-18100) (13800,-18100) "opout3"»
+  «wire (14600,-17600) (14600,-17400) "vcc"»
+  «wire (14600,-18000) (14600,-18100) "opout3"»
+  «wire (14800,-18100) (14600,-18100) "opout3"»
+  «wire (13800,-18100) (14200,-18100) "opout3"»
+  «wire (17300,-18100) (18300,-18100) "OVC_PowerSens"»
+  «wire (14800,-18300) (14800,-18100) "opout3"»
+  «wire (14800,-18800) (14800,-18700) "GND"»
+  «wire (14200,-18100) (14600,-18100) "opout3"»
+  «wire (11700,-18300) (12400,-18300) "N17"»
+  «wire (18300,-18100) (18300,-16600) "OVC_PowerSens"»
+  «wire (12300,-8500) (12300,-8400) "vcc"»
+  «wire (10600,-10200) (11700,-10200) "N20"»
+  «wire (11700,-10200) (11700,-10400) "N20"»
+  «wire (11700,-10900) (11700,-11000) "N21"»
+  «wire (11700,-10800) (11700,-10900) "N21"»
+  «wire (13200,-11000) (13200,-11100) "GND"»
+  «wire (12300,-9500) (12300,-9600) "N22"»
+  «wire (13200,-10400) (13200,-10200) "vcc"»
+  «wire (12300,-9500) (12600,-9500) "N22"»
+  «wire (12300,-9400) (12300,-9500) "N22"»
+  «wire (12600,-9500) (12600,-10500) "N22"»
+  «wire (12600,-10500) (13000,-10500) "N22"»
+  «wire (12900,-10900) (13000,-10900) "N23"»
+  «wire (12900,-10900) (12900,-11400) "N23"»
+  «wire (12800,-10900) (12900,-10900) "N23"»
+  «wire (12900,-11400) (13100,-11400) "N23"»
+  «wire (13500,-11400) (13800,-11400) "opout4"»
+  «wire (13800,-11400) (13800,-10700) "opout4"»
+  «wire (13600,-10700) (13800,-10700) "opout4"»
+  «wire (14600,-10200) (14600,-10000) "vcc"»
+  «wire (14600,-10600) (14600,-10700) "opout4"»
+  «wire (14800,-10700) (14600,-10700) "opout4"»
+  «wire (13800,-10700) (14200,-10700) "opout4"»
+  «wire (14800,-10900) (14800,-10700) "opout4"»
+  «wire (14800,-11400) (14800,-11300) "GND"»
+  «wire (14200,-10700) (14600,-10700) "opout4"»
+  «wire (11700,-10900) (12400,-10900) "N21"»
+  «wire (15400,-14400) (15400,-14300) "GND"»
+  «wire (15400,-13900) (15400,-13700) "vcc"»
+  «wire (15200,-14100) (14800,-14100) "opout2"»
+  «wire (15400,-11000) (15400,-10900) "GND"»
+  «wire (15400,-10500) (15400,-10300) "vcc"»
+  «wire (14800,-10700) (15200,-10700) "opout4"»
+  «wire (15400,-18400) (15400,-18300) "GND"»
+  «wire (15400,-17900) (15400,-17700) "vcc"»
+  «wire (14800,-18100) (15200,-18100) "opout3"»
+  «wire (17200,-14100) (17900,-14100) "OVC_PRESS_REAR"»
+  «wire (17900,-14100) (17900,-16400) "OVC_PRESS_REAR"»
+  «wire (17600,-10700) (18300,-10700) "OVC_PRESS_FRONT"»
+  «wire (18300,-10700) (18300,-16200) "OVC_PRESS_FRONT"»
+  «wire (39800,-10500) (39800,-10600) "Out"»
+  «wire (39800,-10000) (39800,-9900) "vcc"»
+  «wire (39800,-10500) (40300,-10500) "Out"»
+  «wire (39800,-10400) (39800,-10500) "Out"»
+  «wire (39800,-11000) (39800,-11400) "GND"»
+  «wire (25200,-16300) (25200,-9400) "OVC_OUT"»
+  «wire (27200,-9500) (27200,-9800) "GND"»
+  «wire (27200,-8900) (27200,-8600) "vcc"»
+  «wire (26300,-9400) (25200,-9400) "OVC_OUT"»
+  «wire (26400,-9000) (25200,-9000) "SENSOR_OUT"»
+  «wire (12300,-9000) (12300,-8900) "N24"»
+  «wire (27100,-9000) (26400,-9000) "SENSOR_OUT"»
+  «wire (10500,3600) (10500,2900) "Sens_Press_Front"»
+  «wire (10500,-200) (10500,-900) "Sens_Press_Rear"»
+  «wire (10500,-3600) (10500,-4300) "Sens_Curr_In"»
+  «wire (10600,-10200) (10600,-10900) "N20"»
+  «wire (10600,-13600) (10600,-14300) "N12"»
+  «wire (10600,-17600) (10600,-18300) "N16"»
+  «wire (15900,-10700) (17600,-10700) "OVC_PRESS_FRONT"»
+  «wire (15900,-14100) (17200,-14100) "OVC_PRESS_REAR"»
+  «wire (15900,-18100) (17300,-18100) "OVC_PowerSens"»
+  «wire (16400,-300) (16400,-500) "vcc"»
+  «wire (18700,-16700) (18700,-16900) "GND"»
+  «wire (18700,-16100) (18700,-15900) "vcc"»
+  «wire (18600,-16200) (18300,-16200) "OVC_PRESS_FRONT"»
+  «wire (18600,-16400) (17900,-16400) "OVC_PRESS_REAR"»
+  «wire (18600,-16600) (18300,-16600) "OVC_PowerSens"»
+  «wire (24100,-2900) (25200,-2900) "SENSOR_OUT"»
+  «wire (25200,-2900) (25200,-9000) "SENSOR_OUT"»
+  «wire (22400,-16300) (22400,-16400) "OVC_OUT"»
+  «wire (21200,-16300) (21300,-16300) "N25"»
+  «wire (22400,-16300) (21700,-16300) "OVC_OUT"»
+  «wire (22400,-16300) (25200,-16300) "OVC_OUT"»
+  «wire (19200,-16300) (20800,-16300) "N26"»
+  «wire (27100,-9400) (26300,-9400) "OVC_OUT"»
+  «wire (32200,-9500) (31800,-9500) "GND"»
+  «wire (31800,-9500) (31800,-9600) "GND"»
+  «wire (32200,-10300) (31100,-10300) "N27"»
+  «wire (31100,-10300) (31100,-12300) "N27"»
+  «wire (35500,-10000) (35500,-10100) "N28"»
+  «wire (35500,-9500) (35500,-9200) "vcc"»
+  «wire (34000,-10800) (34000,-10700) "N29"»
+  «wire (34000,-10700) (33800,-10700) "N29"»
+  «wire (33800,-10300) (34200,-10300) "N28"»
+  «wire (34200,-10000) (34200,-9900) "N28"»
+  «wire (34200,-9900) (33800,-9900) "N28"»
+  «wire (34600,-10000) (35500,-10000) "N28"»
+  «wire (35500,-9900) (35500,-10000) "N28"»
+  «wire (34200,-10300) (34200,-10000) "N28"»
+  «wire (31500,-12300) (31100,-12300) "N27"»
+  «wire (33800,-9500) (34100,-9500) "vcc"»
+  «wire (29300,-9900) (29300,-9200) "Vin"»
+  «wire (34600,-10000) (34600,-8600) "N28"»
+  «wire (34200,-10000) (34600,-10000) "N28"»
+  «wire (34600,-8600) (33100,-8600) "N28"»
+  «wire (30800,-8600) (29300,-8600) "Vin"»
+  «wire (29300,-9900) (32200,-9900) "Vin"»
+  «wire (30800,-8500) (30800,-8600) "Vin"»
+  «wire (32700,-8600) (30800,-8600) "Vin"»
+  «wire (30800,-8000) (35500,-8000) "vcc"»
+  «wire (35500,-8000) (35500,-9200) "vcc"»
+  «wire (32200,-10700) (28600,-10700) "N30"»
+  «wire (28600,-10200) (28600,-10000) "vcc"»
+  «wire (32500,-12300) (31900,-12300) "Vout"»
+  «wire (31600,-12200) (31600,-12000) "vcc"»
+  «wire (31600,-12400) (31600,-12500) "GND"»
+  «wire (28500,-9200) (27700,-9200) "Vin"»
+  «wire (29300,-8600) (29300,-9200) "Vin"»
+  «wire (28600,-10700) (28600,-10600) "N30"»
+  «wire (32500,-12300) (37000,-12300) "Vout"»
+  «wire (37000,-12300) (37000,-10800) "Vout"»
+  «wire (37000,-10800) (39500,-10800) "Vout"»
+  «wire (29300,-9200) (28500,-9200) "Vin"»
+  «wire (30800,-8000) (30800,-8100) "vcc"»
+  «rect (6850,-7650) (24750,-19400) 0 7 4 0x4000000 0x1000000 -1 0 -1»
+  «rect (6800,5750) (24750,-6300) 0 7 4 0x4000000 0x1000000 -1 0 -1»
+  «rect (22300,-2250) (24550,-3800) 0 0 2 0x4000000 0x1000000 -1 0 -1»
+  «rect (37700,-9300) (41800,-11850) 0 0 2 0x4000000 0x1000000 -1 0 -1»
+  «rect (34550,-4050) (41350,-5150) 0 0 2 0x4000000 0x1000000 -1 0 -1»
+  «rect (34550,-5250) (41350,-6350) 0 0 2 0x4000000 0x1000000 -1 0 -1»
+  «rect (34550,-6450) (41350,-7550) 0 0 2 0x4000000 0x1000000 -1 0 -1»
+  «rect (20750,-15600) (23000,-17150) 0 0 2 0x4000000 0x1000000 -1 0 -1»
+  «rect (29450,-4450) (30500,-6550) 0 0 2 0x4000000 0x1000000 -1 0 -1»
+  «text (34550,-3400) 1 7 0 0x1000000 -1 -1 "ï»¿.tran 30 "»
+  «text (34750,-5000) 1 7 0 0x1000000 -1 -1 "ï»¿.plot V(Press_Front_Out), V(Press_Rear_Out),V(Curr_Out), V(AND_OUT)"»
+  «text (34700,-7350) 1 7 0 0x1000000 -1 -1 "ï»¿.plot V(SENSOR_OUT), V(OVC_OUT)"»
+  «text (34700,-7150) 1 7 1 0x1000000 -1 -1 "ï»¿.plot V(DelayCap), V(vcc)"»
+  «text (34700,-6000) 1 7 1 0x1000000 -1 -1 "ï»¿.plot -V(opout3), -V(opout1), -V(opout2)"»
+  «text (34700,-6200) 1 7 0 0x1000000 -1 -1 "ï»¿.plot V(OVC_OUT), V(OVC_PowerSens), V(OVC_PRESS_REAR), V(OVC_PRESS_FRONT)"»
+  «text (12200,-7250) 5 7 1 0x1000000 -1 -1 "ï»¿Short Circuit Protection"»
+  «text (10550,-17200) 1 7 1 0x1000000 -1 -1 "ï»¿POWER SENSOR"»
+  «text (14000,6250) 5 7 1 0x1000000 -1 -1 "ï»¿Sensor Logic"»
+  «text (23100,-2150) 1 7 1 0x1000000 -1 -1 "ï»¿500ms Delay"»
+  «text (21550,-15500) 1 7 1 0x1000000 -1 -1 "ï»¿20ms Delay"»
+  «text (37000,-8750) 5 7 1 0x1000000 -1 -1 "ï»¿Relay LS Switch"»
+  «text (41400,-4550) 1 7 1 0x1000000 -1 -1 "ï»¿SENSOR SIGNALS"»
+  «text (41400,-5750) 1 7 1 0x1000000 -1 -1 "ï»¿OVC SIGNALS"»
+  «text (41450,-7000) 1 7 1 0x1000000 -1 -1 "ï»¿OVERALL OUTPUT"»
+  «text (27300,-3900) 5 7 1 0x1000000 -1 -1 "ï»¿Voltage Supply"»
+  «text (34700,-6950) 1 7 0 0x1000000 -1 -1 "ï»¿.plot -I(R19), V(Vin)"»
+  «text (34700,-6750) 1 7 0 0x1000000 -1 -1 "ï»¿.plot V(Vout), V(vcc)"»
+»
+

@@ -3186,7 +3186,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "063aa045-9519-4e9b-9c78-86bd5d4d1725")
-		(property "Reference" "#G3"
+		(property "Reference" "#G1"
 			(at 384.81 235.3941 0)
 			(effects
 				(font
@@ -3234,53 +3234,8 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(reference "#G3")
+					(reference "#G1")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 340.36 313.69)
-		(size 35.56 5.08)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "5fb05893-0da3-4f58-a52b-cb6d6f4cb80b")
-		(property "Sheetname" "Power - Sequencing"
-			(at 340.36 312.6609 0)
-			(effects
-				(font
-					(face "Times New Roman")
-					(size 1.905 1.905)
-					(bold yes)
-					(color 0 0 0 1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Power - Sequencing.kicad_sch"
-			(at 341.63 314.96 0)
-			(effects
-				(font
-					(face "Arial")
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "BSPD-BrakeSystemPlausibilityDevice"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "15")
 				)
 			)
 		)
@@ -3325,7 +3280,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "14")
+					(page "7")
 				)
 			)
 		)
@@ -3416,7 +3371,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "3")
+					(page "4")
 				)
 			)
 		)
@@ -3461,7 +3416,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "4")
+					(page "5")
 				)
 			)
 		)
