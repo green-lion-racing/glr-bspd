@@ -6171,7 +6171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9910a015-7d51-4ae0-95d1-23edff87417f")
-		(property "Reference" "#G5"
+		(property "Reference" "#G3"
 			(at 384.81 235.3941 0)
 			(effects
 				(font
@@ -6219,7 +6219,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/82da9dbf-ba38-4d08-ba35-a220fa2963b1/a04eddc0-7ca5-463c-919d-db5c81446b0c"
-					(reference "#G5")
+					(reference "#G3")
 					(unit 1)
 				)
 			)
@@ -6235,7 +6235,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd7d1c42-35c9-4565-92f1-fae1b5afb8eb")
-		(property "Reference" "U5"
+		(property "Reference" "U1"
 			(at 1939.29 -8321.3539 0)
 			(effects
 				(font
@@ -6333,7 +6333,7 @@
 		(instances
 			(project ""
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/82da9dbf-ba38-4d08-ba35-a220fa2963b1/a04eddc0-7ca5-463c-919d-db5c81446b0c"
-					(reference "U5")
+					(reference "U1")
 					(unit 1)
 				)
 			)
