@@ -1474,7 +1474,7 @@
 	)
 	(text_box "[${#}] ${TITLE}"
 		(exclude_from_sim no)
-		(at 142.24 12.7 0)
+		(at 139.7 20.32 0)
 		(size 167.64 12.7)
 		(margins 5.9999 5.9999 5.9999 5.9999)
 		(stroke

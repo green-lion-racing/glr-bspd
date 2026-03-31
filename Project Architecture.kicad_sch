@@ -11,645 +11,6 @@
 		(company "${COMPANY}")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_01x03_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03_Pin"
-				(at 0 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_01x03_Pin_1_1"
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:Conn_01x04_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x04_Pin"
-				(at 0 -7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x04, script generated"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_01x04_Pin_1_1"
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:Screw_Terminal_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Screw_Terminal_01x02"
-				(at 0 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "screw terminal"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "TerminalBlock*:*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Screw_Terminal_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 0.508) (xy 0.508 -0.3302)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint_Small"
 			(pin_numbers
 				(hide yes)
@@ -1569,143 +930,6 @@
 				)
 				(pin passive line
 					(at 0 -2.54 90)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:Fuse_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "F"
-				(at 0 -1.524 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Fuse_Small"
-				(at 0 1.524 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Fuse, small symbol"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "fuse"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "*Fuse*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Fuse_Small_0_1"
-				(rectangle
-					(start -1.27 0.508)
-					(end 1.27 -0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Fuse_Small_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
 					(length 1.27)
 					(name "~"
 						(effects
@@ -3807,6 +3031,873 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SamacSys_Parts:643280100304"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -5.334 5.842 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "643280100304"
+				(at -5.334 3.302 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SamacSys_Parts:643280100304"
+				(at 16.51 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/643280100304.pdf"
+				(at 16.51 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "WR-CIRC M12 - Screw - Coding A - Panel PCB Panel PCB Metal Right Angled with Panel Nut M12 Thread Gold Plating Female connector, polarity 4"
+				(at -7.62 8.382 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "16"
+				(at 16.51 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Wurth Elektronik"
+				(at 16.51 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "643280100304"
+				(at 16.51 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "710-643280100304"
+				(at 16.51 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/643280100304?qs=Jm2GQyTW%2Fbj1uyW0bRLbpg%3D%3D"
+				(at 16.51 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 16.51 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 16.51 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "643280100304_0_1"
+				(circle
+					(center -9.906 -1.524)
+					(radius 0.7184)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -9.906 -6.096)
+					(radius 0.7184)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -5.334 -1.524)
+					(radius 0.7184)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -5.334 -6.096)
+					(radius 0.7184)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -7.62 0) (xy -9.398 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -4.318 -2.54) (xy -4.826 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -5.08) (xy -4.318 -5.08) (xy -4.826 -5.588)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -7.62) (xy -7.62 -7.62) (xy -9.398 -6.604)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "643280100304_1_1"
+				(circle
+					(center -7.62 -3.81)
+					(radius 5.08)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -10.16) (xy -5.08 -10.16) (xy -6.096 -8.636)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 180)
+					(length 2.54)
+					(name "Shield"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SamacSys_Parts:643280100308"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -6.096 11.684 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "643280100308"
+				(at -6.096 9.144 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SamacSys_Parts:643280100308"
+				(at 19.05 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/643280100308.pdf"
+				(at 19.05 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "WR-CIRC M12 - Screw - Coding A - Panel PCB Panel PCB Metal Right Angled with Panel Nut M12 Thread Gold Plating Female connector, polarity 8"
+				(at 20.32 -17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "15"
+				(at 19.05 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Wurth Elektronik"
+				(at 19.05 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "643280100308"
+				(at 19.05 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" ""
+				(at 19.05 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" ""
+				(at 19.05 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 19.05 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 19.05 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "643280100308_1_1"
+				(circle
+					(center -4.318 0)
+					(radius 0.568)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.175 -2.667)
+					(radius 0.6476)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 3.429)
+					(radius 0.568)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0.127)
+					(radius 7.1932)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.568)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.81)
+					(radius 0.6476)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.286 3.429)
+					(radius 0.568)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.921 -2.667)
+					(radius 0.568)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 4.064 0)
+					(radius 0.568)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "7"
+					(at -4.318 0 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "6"
+					(at -3.556 -2.794 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+						(justify left)
+					)
+				)
+				(text "1"
+					(at -2.54 3.302 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "8"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "5"
+					(at 0 -3.81 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "2"
+					(at 2.286 3.302 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "4"
+					(at 2.54 -2.794 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+						(justify left)
+					)
+				)
+				(text "3"
+					(at 4.064 0 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 8.89 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 6.35 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 3.81 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 1.27 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -1.27 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -3.81 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -6.35 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -8.89 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -11.43 180)
+					(length 2.54)
+					(name "Shield"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6526,8 +6617,8 @@
 		(uuid 1ecbd766-9f9e-4f39-8227-0ae2c73bc149)
 	)
 	(rectangle
-		(start 25.4 127)
-		(end 68.58 147.32)
+		(start 15.24 127)
+		(end 68.58 173.99)
 		(stroke
 			(width 0.5)
 			(type dash)
@@ -6628,8 +6719,8 @@
 		(uuid 9f21ce6e-5891-4e33-9e42-7cced6dd409c)
 	)
 	(rectangle
-		(start 25.4 152.4)
-		(end 68.58 172.72)
+		(start 92.71 226.06)
+		(end 163.83 281.94)
 		(stroke
 			(width 0.5)
 			(type dash)
@@ -6638,7 +6729,7 @@
 		(fill
 			(type none)
 		)
-		(uuid b911491e-bdbe-49c9-b51c-a05d9d0917ff)
+		(uuid b387c871-586f-4a63-888c-c0d311e2754b)
 	)
 	(rectangle
 		(start 82.55 38.1)
@@ -6654,8 +6745,8 @@
 		(uuid d1a07177-95a3-4251-9859-8259fdd56358)
 	)
 	(rectangle
-		(start 25.4 179.07)
-		(end 68.58 205.74)
+		(start 15.24 179.07)
+		(end 68.58 203.2)
 		(stroke
 			(width 0.5)
 			(type dash)
@@ -6665,18 +6756,6 @@
 			(type none)
 		)
 		(uuid d22df423-0d9d-4761-ac3e-b4ec0719d3d2)
-	)
-	(text "Connector steht noch nicht fest"
-		(exclude_from_sim no)
-		(at 40.132 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "39b8b44f-3be8-4719-bb1d-0ffdc2630db0")
 	)
 	(text "Simulated Delay of 360ms"
 		(exclude_from_sim no)
@@ -6688,9 +6767,9 @@
 		)
 		(uuid "3cf356de-9e4c-4587-a861-f771e5459bbd")
 	)
-	(text "PRESSURE SENSOR REAR CONNECTOR"
+	(text "PRESSURE SENSOR REAR"
 		(exclude_from_sim no)
-		(at 46.99 151.892 0)
+		(at 56.134 164.592 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6727,6 +6806,32 @@
 		)
 		(uuid "764e057b-b561-42bc-ac5e-e43c5a300141")
 	)
+	(text "PRESSURE SENSOR CONNECTOR"
+		(exclude_from_sim no)
+		(at 46.228 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 170 170 170 1)
+			)
+		)
+		(uuid "859bb811-fc88-4a06-aac5-27e9289a5f2d")
+	)
+	(text "Mounting Holes"
+		(exclude_from_sim no)
+		(at 126.238 224.79 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.8)
+				(bold yes)
+				(color 170 170 170 1)
+			)
+		)
+		(uuid "8baf3555-1389-435b-acbb-8549dc4e9152")
+	)
 	(text "For UVLO:\nR3 = 480k (V_{ON}-1,21V)/1,21V"
 		(exclude_from_sim no)
 		(at 187.452 64.77 0)
@@ -6756,18 +6861,6 @@
 			)
 		)
 		(uuid "aa731892-4807-47c2-8599-8d166fec468a")
-	)
-	(text "No final descision on Connector"
-		(exclude_from_sim no)
-		(at 40.386 137.414 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "b27a758f-2727-43fb-a5c2-c82ac5bc3840")
 	)
 	(text "Test Points"
 		(exclude_from_sim no)
@@ -6821,9 +6914,9 @@
 		)
 		(uuid "c402b39d-4176-465a-8832-ee3d3ba7126b")
 	)
-	(text "PRESSURE SENSOR FRONT CONNECTOR"
+	(text "PRESSURE SENSOR FRONT"
 		(exclude_from_sim no)
-		(at 46.736 126.238 0)
+		(at 55.626 136.652 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6870,7 +6963,7 @@
 		)
 		(uuid "e0809e93-01dc-47a2-b12a-8a2d0f66e984")
 	)
-	(text "Connector und Sicherung steht noch nicht fest"
+	(text "Connector steht noch nicht fest"
 		(exclude_from_sim no)
 		(at 37.592 46.482 0)
 		(effects
@@ -6894,18 +6987,6 @@
 			)
 		)
 		(uuid "ebb132ce-88f7-4199-a6f9-46e6222c707c")
-	)
-	(text "Connector steht noch nicht fest"
-		(exclude_from_sim no)
-		(at 39.878 189.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "ee026423-dc3e-4a0b-ad40-0b9cf343f748")
 	)
 	(text "CURRENT SENSOR CONNECTOR"
 		(exclude_from_sim no)
@@ -6962,6 +7043,12 @@
 		(uuid "12db4891-28aa-48b9-aab7-3cf0ef5ef1e2")
 	)
 	(junction
+		(at 389.89 219.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1424630d-e4c7-46a5-9af1-ec8ebc86f0af")
+	)
+	(junction
 		(at 176.53 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6998,10 +7085,22 @@
 		(uuid "2bce64e5-ea2f-409f-bf11-69afcca9bf1a")
 	)
 	(junction
+		(at 57.15 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a27d314-5974-4ae1-ac0d-b338c8446d0b")
+	)
+	(junction
 		(at 372.11 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b0c0fae-8f52-45ba-888a-58627e0afdb7")
+	)
+	(junction
+		(at 52.07 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e014434-c740-49b9-a9a8-513caaa2d952")
 	)
 	(junction
 		(at 247.65 146.05)
@@ -7016,10 +7115,22 @@
 		(uuid "4190120b-29ee-4fc5-9ec1-53c190b39149")
 	)
 	(junction
+		(at 52.07 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "52366266-5f34-4734-a466-41720a8e3762")
+	)
+	(junction
 		(at 261.62 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53c8ebd2-da48-4f7a-b900-507f03be21f3")
+	)
+	(junction
+		(at 388.62 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "567059a8-bc17-4aa2-931e-f737d842066b")
 	)
 	(junction
 		(at 220.98 62.23)
@@ -7106,10 +7217,34 @@
 		(uuid "ad518628-20c5-4bfb-97fa-0a25a78c5345")
 	)
 	(junction
+		(at 39.37 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b18e9c5d-bfc3-491e-899a-e69b3ce5cf29")
+	)
+	(junction
+		(at 39.37 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b5773b33-df23-49e9-89a4-99be39aa1eb3")
+	)
+	(junction
+		(at 49.53 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bda1d570-1bb8-48a8-bd39-628d6b195048")
+	)
+	(junction
 		(at 337.82 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be02f9a5-0a2d-4a87-b067-01cebed50f23")
+	)
+	(junction
+		(at 30.48 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf48c959-d81d-4427-9fa4-2c37c6f9a985")
 	)
 	(junction
 		(at 135.89 50.8)
@@ -7154,6 +7289,12 @@
 		(uuid "dcfea392-36ea-4a54-8142-50aa39f2030a")
 	)
 	(junction
+		(at 190.5 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5ec7672-8804-4cd4-a10f-bf75b62434a9")
+	)
+	(junction
 		(at 46.99 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7183,6 +7324,36 @@
 		(color 0 0 0 0)
 		(uuid "f3177fbb-cce8-4b42-9fb5-d8ab5b82efbc")
 	)
+	(junction
+		(at 382.27 219.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8f5125e-7be4-41b8-bf44-980e7c657b46")
+	)
+	(no_connect
+		(at 43.18 154.94)
+		(uuid "b59d360e-3f6e-4e99-a2f1-c5c7c246a94d")
+	)
+	(wire
+		(pts
+			(xy 41.91 189.23) (xy 74.93 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "009fefe7-e251-45db-8343-9fb4b4de7bc0")
+	)
+	(wire
+		(pts
+			(xy 80.01 240.03) (xy 74.93 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "015069ef-0c8b-4106-94a6-7ce4a0be6dbe")
+	)
 	(wire
 		(pts
 			(xy 36.83 264.16) (xy 41.91 264.16)
@@ -7205,6 +7376,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 152.4) (xy 52.07 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01e05bb3-df4c-44b9-90b4-f027802259fc")
+	)
+	(wire
+		(pts
 			(xy 218.44 146.05) (xy 214.63 146.05)
 		)
 		(stroke
@@ -7215,13 +7396,23 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 238.76) (xy 74.93 238.76)
+			(xy 80.01 252.73) (xy 74.93 252.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "02757a75-8588-4f7d-babe-8465ae247cb4")
+	)
+	(wire
+		(pts
+			(xy 43.18 144.78) (xy 57.15 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0396a8b6-7efa-4224-a2dc-c6b35cc7511a")
 	)
 	(wire
 		(pts
@@ -7232,6 +7423,16 @@
 			(type default)
 		)
 		(uuid "03a4b6f5-c0ff-4bbf-8713-d7c1f65ca89e")
+	)
+	(wire
+		(pts
+			(xy 52.07 142.24) (xy 52.07 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "041f64e5-40f6-4aac-9370-f7a3ce9ebc5d")
 	)
 	(wire
 		(pts
@@ -7262,6 +7463,26 @@
 			(type default)
 		)
 		(uuid "05e4ac82-809e-4f17-818f-f293169ac885")
+	)
+	(wire
+		(pts
+			(xy 39.37 63.5) (xy 39.37 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06d4a10e-b8e4-44b6-acef-115188378ceb")
+	)
+	(wire
+		(pts
+			(xy 29.21 55.88) (xy 30.48 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07115784-df27-4e6a-a6ab-dc3b34530820")
 	)
 	(wire
 		(pts
@@ -7302,6 +7523,26 @@
 			(type default)
 		)
 		(uuid "09f5a603-b38d-4445-bb9b-a90b5238da0d")
+	)
+	(wire
+		(pts
+			(xy 190.5 123.19) (xy 194.31 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d9644bb-28bc-4797-baa4-9530a0bcfd48")
+	)
+	(wire
+		(pts
+			(xy 391.16 222.25) (xy 389.89 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dd8ce93-30b3-477e-a7b2-1a75d082fd56")
 	)
 	(wire
 		(pts
@@ -7375,16 +7616,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 189.23) (xy 74.93 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "110f18b4-9526-4678-9e19-b33f51c4d36f")
-	)
-	(wire
-		(pts
 			(xy 255.27 146.05) (xy 247.65 146.05)
 		)
 		(stroke
@@ -7392,16 +7623,6 @@
 			(type default)
 		)
 		(uuid "1397896f-bffc-4f48-b784-d11e03f8bfa2")
-	)
-	(wire
-		(pts
-			(xy 31.75 58.42) (xy 30.48 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15b5862b-b1a0-4a67-bcf2-da1b8777347b")
 	)
 	(wire
 		(pts
@@ -7415,13 +7636,13 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 165.1) (xy 64.77 167.64)
+			(xy 41.91 194.31) (xy 62.23 194.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1cc4652a-f6a4-45b0-af91-b4dd1c713108")
+		(uuid "1d42f69b-ed1e-4fee-9845-d5a7ecca4654")
 	)
 	(wire
 		(pts
@@ -7485,13 +7706,23 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 55.88) (xy 36.83 55.88)
+			(xy 30.48 55.88) (xy 46.99 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "268e8c1f-9abb-4c50-98aa-9be1f15582d9")
+		(uuid "23f5eb8e-eed2-41f7-9f1d-f7209d862c26")
+	)
+	(wire
+		(pts
+			(xy 147.32 177.8) (xy 161.29 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25480105-f972-431f-877f-f9ddeece45f9")
 	)
 	(wire
 		(pts
@@ -7555,6 +7786,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 162.56) (xy 74.93 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c3f17f3-eebf-4c49-a9c8-5abe00ef6e5e")
+	)
+	(wire
+		(pts
 			(xy 365.76 149.86) (xy 365.76 151.13)
 		)
 		(stroke
@@ -7575,13 +7816,33 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 162.56) (xy 74.93 162.56)
+			(xy 46.99 139.7) (xy 46.99 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2d7a75a9-b15f-4787-9200-df9ca08befa0")
+		(uuid "2e1b1771-665a-413e-a617-674ff1f70aa9")
+	)
+	(wire
+		(pts
+			(xy 41.91 191.77) (xy 66.04 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ed2fb6b-1e1a-4db4-8e08-7fe88f7234b4")
+	)
+	(wire
+		(pts
+			(xy 43.18 139.7) (xy 46.99 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2eec6db4-9efc-4cf2-90fb-e05448e2274a")
 	)
 	(wire
 		(pts
@@ -7675,13 +7936,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 191.77) (xy 60.96 191.77)
+			(xy 43.18 142.24) (xy 52.07 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3c1079d6-a533-4122-904e-72c570ef77e7")
+		(uuid "3b7e497f-6cb4-475f-9c5c-836a8eb4bdb2")
 	)
 	(wire
 		(pts
@@ -7805,6 +8066,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 212.09) (xy 382.27 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4983b624-1d81-4937-a548-67050a334505")
+	)
+	(wire
+		(pts
 			(xy 254 76.2) (xy 254 85.09)
 		)
 		(stroke
@@ -7855,16 +8126,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 172.72) (xy 161.29 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51b8d23b-a13c-4d5a-bfe8-d111ddf41bf1")
-	)
-	(wire
-		(pts
 			(xy 135.89 78.74) (xy 135.89 86.36)
 		)
 		(stroke
@@ -7885,7 +8146,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 69.85) (xy 31.75 58.42)
+			(xy 39.37 69.85) (xy 39.37 63.5)
 		)
 		(stroke
 			(width 0)
@@ -7905,6 +8166,16 @@
 	)
 	(wire
 		(pts
+			(xy 388.62 217.17) (xy 388.62 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5653a9c3-ded5-49e0-afe3-fa899cd84099")
+	)
+	(wire
+		(pts
 			(xy 372.11 64.77) (xy 387.35 64.77)
 		)
 		(stroke
@@ -7912,6 +8183,16 @@
 			(type default)
 		)
 		(uuid "57263064-2d46-4a2b-a36c-2ab4f26bb362")
+	)
+	(wire
+		(pts
+			(xy 29.21 63.5) (xy 39.37 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a27ecf9-9840-466a-9ad2-77d1b71b88b8")
 	)
 	(wire
 		(pts
@@ -7975,7 +8256,7 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 217.17) (xy 386.08 219.71)
+			(xy 382.27 219.71) (xy 382.27 222.25)
 		)
 		(stroke
 			(width 0)
@@ -7995,6 +8276,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 147.32) (xy 49.53 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60333314-6b16-4ebe-82d1-f2d367c5d1ed")
+	)
+	(wire
+		(pts
 			(xy 255.27 134.62) (xy 255.27 128.27)
 		)
 		(stroke
@@ -8002,6 +8293,16 @@
 			(type default)
 		)
 		(uuid "6166fa63-8d2d-40c8-ade4-22f88926578b")
+	)
+	(wire
+		(pts
+			(xy 74.93 240.03) (xy 74.93 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61693dde-e78e-4885-be92-b3f9cffe82e0")
 	)
 	(wire
 		(pts
@@ -8025,13 +8326,13 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 139.7) (xy 64.77 142.24)
+			(xy 52.07 154.94) (xy 57.15 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6924c3e8-6a97-40ac-93bc-44aa9115cf84")
+		(uuid "6676a463-0bf3-4e98-9f50-affbd48989d1")
 	)
 	(wire
 		(pts
@@ -8185,26 +8486,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 139.7) (xy 64.77 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7848f470-6682-4189-836f-664df5fb18cd")
-	)
-	(wire
-		(pts
-			(xy 64.77 157.48) (xy 64.77 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78ed6390-4c42-4ab3-9f13-afbc352c4d66")
-	)
-	(wire
-		(pts
 			(xy 287.02 163.83) (xy 293.37 163.83)
 		)
 		(stroke
@@ -8225,6 +8506,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 149.86) (xy 57.15 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c0c90aa-7bb7-46e9-9918-fc87984cfef7")
+	)
+	(wire
+		(pts
 			(xy 107.95 73.66) (xy 118.11 73.66)
 		)
 		(stroke
@@ -8232,16 +8523,6 @@
 			(type default)
 		)
 		(uuid "7c3d20d6-a54f-4220-9d33-5bb77807ce7f")
-	)
-	(wire
-		(pts
-			(xy 64.77 160.02) (xy 60.96 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ca89fc6-2dec-4249-90a6-9cd22aa8cfdc")
 	)
 	(wire
 		(pts
@@ -8285,6 +8566,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 147.32) (xy 49.53 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "825cb881-cdac-4e9b-9cee-792d32f65fc0")
+	)
+	(wire
+		(pts
 			(xy 309.88 175.26) (xy 309.88 173.99)
 		)
 		(stroke
@@ -8305,13 +8596,13 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 55.88) (xy 46.99 55.88)
+			(xy 389.89 222.25) (xy 389.89 219.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "85228cfe-072b-486c-8299-98c56255c982")
+		(uuid "8578e9bf-be16-406d-adaa-b2459e49b4da")
 	)
 	(wire
 		(pts
@@ -8405,6 +8696,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 157.48) (xy 52.07 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e2d8dd8-0a4f-46b7-a067-d823acd27c6b")
+	)
+	(wire
+		(pts
 			(xy 365.76 163.83) (xy 365.76 165.1)
 		)
 		(stroke
@@ -8415,13 +8716,23 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 217.17) (xy 386.08 217.17)
+			(xy 382.27 219.71) (xy 389.89 219.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "91739f39-3c28-4892-bbc5-d76bccd16d22")
+	)
+	(wire
+		(pts
+			(xy 30.48 58.42) (xy 30.48 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92793068-28e5-4204-a1ba-cc3c3211e028")
 	)
 	(wire
 		(pts
@@ -8445,6 +8756,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 186.69) (xy 64.77 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "937fd9a3-2939-4f76-9533-7bdf421ffc5b")
+	)
+	(wire
+		(pts
 			(xy 147.32 151.13) (xy 161.29 151.13)
 		)
 		(stroke
@@ -8465,7 +8786,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 134.62) (xy 190.5 137.16)
+			(xy 190.5 121.92) (xy 190.5 123.19)
 		)
 		(stroke
 			(width 0)
@@ -8575,16 +8896,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 137.16) (xy 74.93 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1f9dea6-a0a4-4f31-a9ca-f7f96c685339")
-	)
-	(wire
-		(pts
 			(xy 125.73 82.55) (xy 125.73 86.36)
 		)
 		(stroke
@@ -8595,13 +8906,13 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 165.1) (xy 64.77 165.1)
+			(xy 29.21 60.96) (xy 39.37 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3fc3d07-9934-465a-906a-1f0b90aea8e7")
+		(uuid "a2e87871-d309-4cae-9a8b-cc9f764cc3b9")
 	)
 	(wire
 		(pts
@@ -8625,6 +8936,36 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 154.94) (xy 57.15 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a567c578-8bb3-475d-8ba0-139fb52a9594")
+	)
+	(wire
+		(pts
+			(xy 382.27 212.09) (xy 382.27 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a73beff4-b34c-4c1b-b738-505311300d8e")
+	)
+	(wire
+		(pts
+			(xy 43.18 137.16) (xy 74.93 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a773ea08-0111-4ac5-aa8d-df9c236f62a3")
+	)
+	(wire
+		(pts
 			(xy 36.83 254) (xy 41.91 254)
 		)
 		(stroke
@@ -8632,6 +8973,26 @@
 			(type default)
 		)
 		(uuid "a79c8c5c-38d8-4186-9983-be0dc993da78")
+	)
+	(wire
+		(pts
+			(xy 391.16 217.17) (xy 388.62 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7f9de65-f975-43b5-9fda-1339519b7049")
+	)
+	(wire
+		(pts
+			(xy 39.37 53.34) (xy 29.21 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a97c38ef-a13f-46e8-92e3-e885c10593ea")
 	)
 	(wire
 		(pts
@@ -8655,7 +9016,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 238.76) (xy 74.93 240.03)
+			(xy 74.93 252.73) (xy 74.93 254)
 		)
 		(stroke
 			(width 0)
@@ -8675,6 +9036,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 246.38) (xy 74.93 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4191c94-1807-474e-b861-a8913e3e735a")
+	)
+	(wire
+		(pts
 			(xy 242.57 83.82) (xy 242.57 85.09)
 		)
 		(stroke
@@ -8682,6 +9053,16 @@
 			(type default)
 		)
 		(uuid "b63d8e2c-9e51-4714-8658-1624568c58d4")
+	)
+	(wire
+		(pts
+			(xy 49.53 149.86) (xy 57.15 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b72f54a9-01f3-413c-a71a-e4c06b92749c")
 	)
 	(wire
 		(pts
@@ -8715,6 +9096,16 @@
 	)
 	(wire
 		(pts
+			(xy 389.89 219.71) (xy 391.16 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b93f0e7b-60f4-4551-b3f9-143737d5a9aa")
+	)
+	(wire
+		(pts
 			(xy 115.57 50.8) (xy 135.89 50.8)
 		)
 		(stroke
@@ -8732,6 +9123,26 @@
 			(type default)
 		)
 		(uuid "b9b81ea5-e3a3-4235-8a66-4cc92356d5e8")
+	)
+	(wire
+		(pts
+			(xy 57.15 142.24) (xy 57.15 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9cf0b98-8f1c-481e-8a1b-ae6ef0900f21")
+	)
+	(wire
+		(pts
+			(xy 80.01 246.38) (xy 74.93 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba6b1d46-2230-461c-b71b-ad4d36c3bf8b")
 	)
 	(wire
 		(pts
@@ -8845,6 +9256,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 55.88) (xy 87.63 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7f19d99-6140-48bf-b54f-e015ccd833c2")
+	)
+	(wire
+		(pts
 			(xy 322.58 137.16) (xy 322.58 143.51)
 		)
 		(stroke
@@ -8862,6 +9283,16 @@
 			(type default)
 		)
 		(uuid "c97c1932-6018-4768-a008-1595cb4d83f6")
+	)
+	(wire
+		(pts
+			(xy 52.07 157.48) (xy 52.07 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbc6ab2c-1145-4e6d-ac8a-8f275717e7be")
 	)
 	(wire
 		(pts
@@ -8892,16 +9323,6 @@
 			(type default)
 		)
 		(uuid "d0303797-c422-42d9-a045-6c0e7648714d")
-	)
-	(wire
-		(pts
-			(xy 46.99 55.88) (xy 87.63 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d28c680f-dee1-47dc-93cf-72eeabe28783")
 	)
 	(wire
 		(pts
@@ -9005,7 +9426,27 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 177.8) (xy 161.29 177.8)
+			(xy 194.31 128.27) (xy 194.31 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df05e667-d3b5-4717-854b-6071ce4c5c6d")
+	)
+	(wire
+		(pts
+			(xy 29.21 58.42) (xy 30.48 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df2b29c1-80bf-4655-bc36-5a0e3e0aaa6a")
+	)
+	(wire
+		(pts
+			(xy 147.32 172.72) (xy 161.29 172.72)
 		)
 		(stroke
 			(width 0)
@@ -9035,6 +9476,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 123.19) (xy 190.5 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2144e4f-44bd-4917-a482-4e379aabf1ff")
+	)
+	(wire
+		(pts
 			(xy 36.83 259.08) (xy 41.91 259.08)
 		)
 		(stroke
@@ -9042,6 +9493,16 @@
 			(type default)
 		)
 		(uuid "e2977505-71b3-4e37-b2cd-4bc61cb967fb")
+	)
+	(wire
+		(pts
+			(xy 388.62 214.63) (xy 391.16 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e31ee402-ce68-4448-adfb-2c20500a1361")
 	)
 	(wire
 		(pts
@@ -9075,13 +9536,13 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 194.31) (xy 62.23 194.31)
+			(xy 309.88 228.6) (xy 320.04 228.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e6d41338-66f4-412a-b57d-4874b7544cf6")
+		(uuid "e863fd2f-cd31-4c8f-8142-3a91cf9b6c91")
 	)
 	(wire
 		(pts
@@ -9095,6 +9556,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 149.86) (xy 49.53 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecb15944-cac4-4163-8bbd-d868c7f58f36")
+	)
+	(wire
+		(pts
 			(xy 74.93 233.68) (xy 80.01 233.68)
 		)
 		(stroke
@@ -9105,13 +9576,13 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 132.08) (xy 64.77 134.62)
+			(xy 39.37 53.34) (xy 39.37 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f322f7d4-49ea-4062-bc2a-b2be1297e7b4")
+		(uuid "f0dd619b-9731-4a1c-9974-7594392265b0")
 	)
 	(wire
 		(pts
@@ -9175,26 +9646,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 134.62) (xy 60.96 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6890fa9-9908-4e6b-a66a-0252788a3c0f")
-	)
-	(wire
-		(pts
-			(xy 60.96 186.69) (xy 64.77 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6c5067d-c4c8-492f-92f6-275de2b65b76")
-	)
-	(wire
-		(pts
 			(xy 365.76 64.77) (xy 372.11 64.77)
 		)
 		(stroke
@@ -9222,6 +9673,16 @@
 			(type default)
 		)
 		(uuid "fba6955f-5181-4360-8f92-2b39bfb5eb1d")
+	)
+	(wire
+		(pts
+			(xy 52.07 152.4) (xy 52.07 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc6fd9ca-80fe-41a2-957f-a8e81284cd7f")
 	)
 	(wire
 		(pts
@@ -9304,7 +9765,7 @@
 		(uuid "68c86b81-64ae-4142-a5d6-b39d4d726768")
 	)
 	(label "OVC_PRESS_FRONT"
-		(at 148.59 172.72 0)
+		(at 148.59 177.8 0)
 		(effects
 			(font
 				(size 0.75 0.75)
@@ -9325,7 +9786,7 @@
 		(uuid "b0bd3dc2-ae05-40ec-be7b-edbb4b60ef54")
 	)
 	(label "OVC_PRESS_REAR"
-		(at 148.59 177.8 0)
+		(at 148.59 172.72 0)
 		(effects
 			(font
 				(size 0.75 0.75)
@@ -9633,6 +10094,70 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 119.38 251.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "023e877e-3e3a-4c2a-8dc7-b4e6c611b2f5")
+		(property "Reference" "H6"
+			(at 121.92 250.1899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 121.92 252.7299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 119.38 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 119.38 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 119.38 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Timer:NE555D")
 		(at 322.58 168.91 0)
 		(unit 1)
@@ -9712,7 +10237,7 @@
 			(uuid "e2d3f3af-ad9a-4240-8887-d91c866a5809")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U6")
 					(unit 1)
@@ -9995,7 +10520,7 @@
 			(uuid "06168715-b904-41e1-8c0d-e401522ce7ef")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U5")
 					(unit 1)
@@ -10004,16 +10529,16 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 64.77 167.64 0)
+		(lib_id "power:GND")
+		(at 194.31 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0b3d8a8b-b6c1-4acf-9315-224520823aa3")
-		(property "Reference" "#PWR032"
-			(at 64.77 173.99 0)
+		(uuid "0a2bc1a9-8d7b-4886-a4ed-24c890a52eda")
+		(property "Reference" "#PWR090"
+			(at 194.31 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10021,8 +10546,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
-			(at 64.77 171.45 0)
+		(property "Value" "GND"
+			(at 194.31 132.842 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10030,7 +10555,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 167.64 0)
+			(at 194.31 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10039,7 +10564,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 167.64 0)
+			(at 194.31 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10047,8 +10572,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 64.77 167.64 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 194.31 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10057,12 +10582,78 @@
 			)
 		)
 		(pin "1"
-			(uuid "81c7dd7a-811d-47ab-90c0-264244a07de2")
+			(uuid "14661408-d1f7-4a38-abc5-55fab47b188f")
 		)
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "#PWR032")
+					(reference "#PWR090")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 320.04 228.6 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0b595890-2b46-4e2e-81c9-3f64bd5f600a")
+		(property "Reference" "#PWR020"
+			(at 320.04 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 320.04 231.902 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 320.04 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 320.04 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b069b947-701b-40b9-9b29-d17174e6342e")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -10156,7 +10747,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 64.77 157.48 0)
+		(at 57.15 142.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10164,7 +10755,7 @@
 		(dnp no)
 		(uuid "0db3ee18-5d65-4158-b515-49df390a6fbe")
 		(property "Reference" "#PWR029"
-			(at 64.77 161.29 0)
+			(at 57.15 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10173,7 +10764,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 64.77 154.178 0)
+			(at 57.15 138.938 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10181,7 +10772,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 157.48 0)
+			(at 57.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10190,7 +10781,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 157.48 0)
+			(at 57.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10199,7 +10790,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 64.77 157.48 0)
+			(at 57.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10381,7 +10972,7 @@
 			(uuid "bd744208-3e8c-48bd-9bee-7719600ad9a8")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "#PWR06")
 					(unit 1)
@@ -10478,7 +11069,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 190.5 134.62 0)
+		(at 190.5 121.92 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10486,7 +11077,7 @@
 		(dnp no)
 		(uuid "12510d15-66c2-4979-a8be-66a86d9d51d9")
 		(property "Reference" "#PWR021"
-			(at 190.5 138.43 0)
+			(at 190.5 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10495,7 +11086,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 190.5 131.318 0)
+			(at 190.5 118.618 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10503,7 +11094,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 134.62 0)
+			(at 190.5 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10512,7 +11103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 134.62 0)
+			(at 190.5 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10521,7 +11112,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 190.5 134.62 0)
+			(at 190.5 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10536,107 +11127,6 @@
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Pin")
-		(at 55.88 189.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "14e71609-3b43-4097-8faf-56c9548733ff")
-		(property "Reference" "J4"
-			(at 56.515 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x04_Pin"
-			(at 56.515 184.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Hirose:Hirose_DF13-04P-1.25DSA_1x04_P1.25mm_Vertical"
-			(at 55.88 189.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 189.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 55.88 189.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" ""
-			(at 55.88 189.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" ""
-			(at 55.88 189.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Name" ""
-			(at 55.88 189.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "2aeb8815-b707-444e-a4dc-e16e84af3e28")
-		)
-		(pin "1"
-			(uuid "f03d4955-8861-43ef-8626-208309aee955")
-		)
-		(pin "3"
-			(uuid "13e81852-d204-45fe-8f32-844b3603ea7c")
-		)
-		(pin "4"
-			(uuid "cbb39b46-1ceb-4144-a359-b48c5b3050df")
-		)
-		(instances
-			(project "BSPD-BrakeSystemPlausibilityDevice"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -10993,7 +11483,7 @@
 			(uuid "ce3a01a8-880e-41fb-86ff-09c03ecedb5e")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U3")
 					(unit 4)
@@ -11167,7 +11657,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "238326c3-8cab-4bd4-b5f0-49f13e0539fb")
 		(property "Reference" "TP5"
@@ -11375,9 +11865,102 @@
 			)
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "#G5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 80.01 240.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp no)
+		(uuid "2c638680-7ea7-415f-9a25-056683c5f2c4")
+		(property "Reference" "TP10"
+			(at 81.28 239.268 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+15V"
+			(at 81.28 240.792 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x01_P1.27mm_Vertical"
+			(at 85.09 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 85.09 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 80.01 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" ""
+			(at 80.01 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Rating" ""
+			(at 80.01 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Name" ""
+			(at 80.01 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3fddae82-f9c5-420c-ae74-03de632bff9d")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -11996,12 +12579,161 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:643280100304")
+		(at 41.91 186.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37f9d4ac-2a53-460f-bdd7-762bfe9fd81d")
+		(property "Reference" "J4"
+			(at 34.29 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "643280100304"
+			(at 34.29 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SamacSys_Parts:643280100304"
+			(at 58.42 281.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/643280100304.pdf"
+			(at 58.42 381.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "WR-CIRC M12 - Screw - Coding A - Panel PCB Panel PCB Metal Right Angled with Panel Nut M12 Thread Gold Plating Female connector, polarity 4"
+			(at 34.29 178.308 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "16"
+			(at 58.42 581.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Wurth Elektronik"
+			(at 58.42 681.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "643280100304"
+			(at 58.42 781.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "710-643280100304"
+			(at 58.42 881.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/643280100304?qs=Jm2GQyTW%2Fbj1uyW0bRLbpg%3D%3D"
+			(at 58.42 981.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 58.42 1081.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 58.42 1181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "7d8b4bf2-c19b-4b93-8f26-a3b99dd12e52")
+		)
+		(pin "3"
+			(uuid "a7ee509d-4a08-420b-ab30-f95b323d6cbe")
+		)
+		(pin "4"
+			(uuid "b765c5c7-35a7-4470-a2d4-4319fee85e48")
+		)
+		(pin "1"
+			(uuid "31addb6d-625c-464f-8cbe-e785a419c265")
+		)
+		(pin "2"
+			(uuid "bbddfa8a-76da-402f-8dc2-a50e1a798e81")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint_Small")
 		(at 41.91 264.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "3dbd1652-42f9-4a73-b0b9-39addc56110c")
 		(property "Reference" "TP7"
@@ -12184,7 +12916,7 @@
 			(uuid "bbbbdcc7-d5b1-4e51-b205-f45b1f89ecdc")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "C1")
 					(unit 1)
@@ -12259,7 +12991,7 @@
 			(uuid "1aad5ff5-c383-4352-8669-28eb4d49919b")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "Q1")
 					(unit 1)
@@ -12504,7 +13236,7 @@
 			(uuid "c0e6e18f-f1ab-48b6-a6c7-864b8748b1f2")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "L1")
 					(unit 1)
@@ -12609,9 +13341,196 @@
 			(uuid "f14d6e14-eab0-46d4-8f5f-ad8f508cef2a")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:643280100308")
+		(at 33.02 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5267b53b-237d-412e-a6a0-0d34b5d0bf9a")
+		(property "Reference" "J2"
+			(at 33.02 135.382 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "643280100308"
+			(at 33.02 137.922 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SamacSys_Parts:643280100308"
+			(at 52.07 240.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/643280100308.pdf"
+			(at 52.07 340.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "WR-CIRC M12 - Screw - Coding A - Panel PCB Panel PCB Metal Right Angled with Panel Nut M12 Thread Gold Plating Female connector, polarity 8"
+			(at 53.34 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "15"
+			(at 52.07 540.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Wurth Elektronik"
+			(at 52.07 640.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "643280100308"
+			(at 52.07 740.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 52.07 840.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 52.07 940.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 52.07 1040.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 52.07 1140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" ""
+			(at 33.02 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Rating" ""
+			(at 33.02 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Name" ""
+			(at 33.02 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "045564a1-1d5e-46fc-8a1d-27cb4f773497")
+		)
+		(pin "4"
+			(uuid "ebe83663-7458-47fc-aabe-a840fb31aee7")
+		)
+		(pin "6"
+			(uuid "a6c5a335-e1ae-4476-a694-b34eac09efe9")
+		)
+		(pin "1"
+			(uuid "aaf26269-c0eb-4919-8e4f-f2992a1f8f37")
+		)
+		(pin "5"
+			(uuid "5114e900-47da-4ddc-814f-f49c21fd0ebf")
+		)
+		(pin "3"
+			(uuid "9e1ca2a1-a4ef-4779-8b0f-8a24520c620f")
+		)
+		(pin "9"
+			(uuid "fdc09e14-1c89-41e7-9e69-e4dd5c78a7a4")
+		)
+		(pin "8"
+			(uuid "f279ad1a-9a26-4997-9eee-60019bb6ff53")
+		)
+		(pin "2"
+			(uuid "91a94bbd-ad49-40cd-8960-82af7bb8c59a")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -12685,9 +13604,73 @@
 			(uuid "2e0bf995-ee63-42be-8f3e-b5764476bb77")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 119.38 241.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5496168a-ffc5-46f2-a3c7-a73de23c2e5d")
+		(property "Reference" "H7"
+			(at 121.92 240.0299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 121.92 242.5699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 119.38 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 119.38 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 119.38 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "H7")
 					(unit 1)
 				)
 			)
@@ -12771,7 +13754,7 @@
 			(uuid "074db3fc-e980-4fa1-b88a-b47e9272487a")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "C11")
 					(unit 1)
@@ -12859,74 +13842,9 @@
 			(uuid "a04f7cfc-1dff-4872-8ea9-9f0954b2bf1d")
 		)
 		(instances
-			(project ""
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+24V")
-		(at 64.77 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5a9d0c85-006a-4485-9f93-eeebb5ab7afb")
-		(property "Reference" "#PWR020"
-			(at 64.77 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+24V"
-			(at 64.77 128.778 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 64.77 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "370230ce-b96d-4d37-8596-aafa5b299d33")
-		)
-		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "#PWR020")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -13038,7 +13956,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 31.75 69.85 0)
+		(at 39.37 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13046,7 +13964,7 @@
 		(dnp no)
 		(uuid "5bb27a6d-8944-4684-9867-f68d1b21fed0")
 		(property "Reference" "#PWR09"
-			(at 31.75 76.2 0)
+			(at 39.37 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13055,7 +13973,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 31.75 73.152 0)
+			(at 39.37 73.152 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13063,7 +13981,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 69.85 0)
+			(at 39.37 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13072,7 +13990,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 69.85 0)
+			(at 39.37 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13081,7 +13999,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 69.85 0)
+			(at 39.37 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13329,7 +14247,7 @@
 			(uuid "a679b1f6-8d84-4111-9078-7599cbba1645")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "D4")
 					(unit 1)
@@ -13488,7 +14406,7 @@
 			(uuid "2f3e9103-dc33-4c6d-a5d2-71b4b971ec16")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "IC1")
 					(unit 1)
@@ -13920,164 +14838,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 393.7 217.17 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "69959327-1b77-462b-8477-749e0c7236d8")
-		(property "Reference" "J5"
-			(at 393.7 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x02"
-			(at 393.7 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
-			(at 393.7 217.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 393.7 217.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 393.7 217.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" ""
-			(at 393.7 217.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" ""
-			(at 393.7 217.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "5d5de448-7c64-4454-9707-2fa7166d1c0e")
-		)
-		(pin "1"
-			(uuid "43f0332f-e74e-487f-a5e9-6bed8abbea5f")
-		)
-		(instances
-			(project "BSPD-BrakeSystemPlausibilityDevice"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 55.88 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "69bc15d3-1c58-4cae-a90e-b3327eb8f404")
-		(property "Reference" "J2"
-			(at 56.515 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 56.515 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Hirose:Hirose_DF13-03P-1.25DSA_1x03_P1.25mm_Vertical"
-			(at 55.88 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 55.88 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "c5134337-f62b-4f13-b0f0-71d9ad36bc33")
-		)
-		(pin "1"
-			(uuid "af104bd9-2f58-41c7-972e-b16bb643efd0")
-		)
-		(pin "3"
-			(uuid "e205f949-8483-4ea2-9d76-3c0cd91235dd")
-		)
-		(instances
-			(project "BSPD-BrakeSystemPlausibilityDevice"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "SamacSys_Parts:74VHC08FT")
 		(at 240.03 137.16 0)
 		(unit 5)
@@ -14175,7 +14935,7 @@
 			(uuid "ce3a01a8-880e-41fb-86ff-09c03ecedb5f")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U3")
 					(unit 5)
@@ -14285,7 +15045,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "6af80bf7-a5da-4c0e-b596-a22e303f5f00")
 		(property "Reference" "TP1"
@@ -14477,7 +15237,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 64.77 142.24 0)
+		(at 57.15 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14485,7 +15245,7 @@
 		(dnp no)
 		(uuid "6e9959f6-65df-4c84-b027-f3aa87f202b1")
 		(property "Reference" "#PWR022"
-			(at 64.77 148.59 0)
+			(at 57.15 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14494,7 +15254,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 64.77 146.05 0)
+			(at 57.15 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14502,7 +15262,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 142.24 0)
+			(at 57.15 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14511,7 +15271,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 142.24 0)
+			(at 57.15 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14520,7 +15280,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 64.77 142.24 0)
+			(at 57.15 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14600,6 +15360,70 @@
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 119.38 261.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76c7baf1-59ec-48fe-bee1-1f83c0d365aa")
+		(property "Reference" "H5"
+			(at 121.92 260.3499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 121.92 262.8899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 119.38 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 119.38 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 119.38 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "H5")
 					(unit 1)
 				)
 			)
@@ -14925,7 +15749,7 @@
 			(uuid "24183bff-851c-4bca-bcad-3d63b2197106")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "FB1")
 					(unit 1)
@@ -14935,15 +15759,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 240.03 0)
+		(at 74.93 254 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "837f7fe1-f39e-4e7f-abe4-701043f6acc4")
 		(property "Reference" "#PWR045"
-			(at 74.93 246.38 0)
+			(at 74.93 260.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14952,7 +15776,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 243.332 0)
+			(at 74.93 257.302 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14960,7 +15784,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 240.03 0)
+			(at 74.93 254 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14969,7 +15793,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 240.03 0)
+			(at 74.93 254 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14978,7 +15802,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 240.03 0)
+			(at 74.93 254 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15004,7 +15828,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "8bc11beb-5257-4429-89e2-dd2e4c7141cd")
 		(property "Reference" "#PWR044"
@@ -15223,7 +16047,7 @@
 			(uuid "ce3a01a8-880e-41fb-86ff-09c03ecedb60")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U3")
 					(unit 3)
@@ -15392,92 +16216,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 25.4 58.42 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "94a903e3-11a2-4495-9f67-4b9adc4468b3")
-		(property "Reference" "J1"
-			(at 25.4 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x02"
-			(at 25.4 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
-			(at 25.4 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 25.4 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 25.4 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" ""
-			(at 25.4 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" ""
-			(at 25.4 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4557667b-7b12-4905-8a66-1f2f8b0892fa")
-		)
-		(pin "1"
-			(uuid "4d72599f-d906-49c8-9e98-4e9aeb4229ac")
-		)
-		(instances
-			(project ""
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 187.96 58.42 0)
 		(unit 1)
@@ -15575,9 +16313,74 @@
 			(uuid "8217f03d-d1c8-42ce-87cc-b3fcf0a04bcf")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+15V")
+		(at 74.93 238.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp no)
+		(uuid "95541624-2c9f-4fba-b4a5-57e83104a204")
+		(property "Reference" "#PWR089"
+			(at 74.93 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+15V"
+			(at 74.93 235.204 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+15V\""
+			(at 74.93 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "910b3f3c-67e5-4147-918a-53d424186e66")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -15649,8 +16452,72 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 119.38 231.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b4efe8a-b49a-4165-a54f-6d3692a4a558")
+		(property "Reference" "H8"
+			(at 121.92 229.8699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 121.92 232.4099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 119.38 231.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 119.38 231.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 119.38 231.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "H8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 386.08 219.71 0)
+		(at 382.27 222.25 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15659,7 +16526,7 @@
 		(dnp no)
 		(uuid "9b7ae32d-ad5b-43da-89cf-efe3678ec72e")
 		(property "Reference" "#PWR042"
-			(at 386.08 226.06 0)
+			(at 382.27 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15668,7 +16535,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 386.08 223.012 0)
+			(at 382.27 225.552 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15676,7 +16543,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 386.08 219.71 0)
+			(at 382.27 222.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15685,7 +16552,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 386.08 219.71 0)
+			(at 382.27 222.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15694,7 +16561,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 386.08 219.71 0)
+			(at 382.27 222.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15774,6 +16641,71 @@
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 309.88 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1a1b81a-bdc7-4129-8472-a5a0eea5bf2a")
+		(property "Reference" "#PWR032"
+			(at 309.88 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 309.88 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 309.88 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 309.88 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ce076ecd-0fba-4adf-9b87-8ed04fc8d06e")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -16069,7 +17001,7 @@
 			(uuid "ce3a01a8-880e-41fb-86ff-09c03ecedb61")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U3")
 					(unit 2)
@@ -16394,7 +17326,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "af6bf7ff-cb41-4d44-b9f4-79006ba66de7")
 		(property "Reference" "TP3"
@@ -16538,9 +17470,95 @@
 			(uuid "37d98907-1d9f-41c5-9885-3085d3bdcce1")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 194.31 125.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b7c6a9da-7642-4738-bee8-78ccfcc2b327")
+		(property "Reference" "C32"
+			(at 194.31 122.174 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 194.31 118.364 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 195.2752 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 194.31 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" "10 VDC"
+			(at 194.31 110.49 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" ""
+			(at 194.31 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2eaab763-74b9-4e08-a1b9-9fedd935371f")
+		)
+		(pin "2"
+			(uuid "b5db442c-98e3-4808-a331-394acb33d9d9")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -16617,7 +17635,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "bc2c9574-ea3f-4073-a8eb-ea7cd0547370")
 		(property "Reference" "TP9"
@@ -16710,7 +17728,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "bdf363de-2556-495a-a10d-69d7285f2744")
 		(property "Reference" "TP6"
@@ -16799,15 +17817,15 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 80.01 238.76 0)
+		(at 80.01 252.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "c0140ae9-dc47-40ca-8c53-6039d7311971")
 		(property "Reference" "TP2"
-			(at 81.28 237.998 0)
+			(at 81.28 251.968 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16816,7 +17834,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 81.28 239.522 0)
+			(at 81.28 253.492 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16825,7 +17843,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x01_P1.27mm_Vertical"
-			(at 85.09 238.76 0)
+			(at 85.09 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16834,7 +17852,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 85.09 238.76 0)
+			(at 85.09 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16843,7 +17861,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 80.01 238.76 0)
+			(at 80.01 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16852,7 +17870,7 @@
 			)
 		)
 		(property "Voltage Rating" ""
-			(at 80.01 238.76 0)
+			(at 80.01 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16861,7 +17879,7 @@
 			)
 		)
 		(property "Power Rating" ""
-			(at 80.01 238.76 0)
+			(at 80.01 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16870,7 +17888,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 80.01 238.76 0)
+			(at 80.01 252.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16885,77 +17903,6 @@
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 55.88 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "c0e84a52-c55d-4bc9-a38b-6348632f3777")
-		(property "Reference" "J3"
-			(at 56.515 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 56.515 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Hirose:Hirose_DF13-03P-1.25DSA_1x03_P1.25mm_Vertical"
-			(at 55.88 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 55.88 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "70b816ad-376c-4801-abba-a28b77e73457")
-		)
-		(pin "1"
-			(uuid "faa5fd52-75ad-4b1c-864e-3415c86f1b3d")
-		)
-		(pin "3"
-			(uuid "88594ebc-38d0-48ff-80ab-d670f50b7fdb")
-		)
-		(instances
-			(project "BSPD-BrakeSystemPlausibilityDevice"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -17257,7 +18204,7 @@
 			(uuid "33efa962-d85b-4587-bf97-1d9749add296")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "D3")
 					(unit 1)
@@ -17716,7 +18663,7 @@
 			(uuid "442dae9f-25e9-404a-ae72-e2d21c11b94a")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "#PWR037")
 					(unit 1)
@@ -17905,7 +18852,7 @@
 			(uuid "fb209757-c201-4af2-8c34-ef1b4f74f983")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "C2")
 					(unit 1)
@@ -17919,7 +18866,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "dd146f15-f24d-40a9-86d9-e4749183dacf")
 		(property "Reference" "TP8"
@@ -18065,7 +19012,7 @@
 			(uuid "599faf7f-e240-4b81-9d41-524672bd53d0")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "R4")
 					(unit 1)
@@ -18139,6 +19086,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 80.01 246.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp no)
+		(uuid "e36ad8a1-744d-4f04-984b-3297533d1826")
+		(property "Reference" "TP11"
+			(at 81.28 245.618 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "-15V"
+			(at 81.28 247.142 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x01_P1.27mm_Vertical"
+			(at 85.09 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 85.09 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 80.01 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" ""
+			(at 80.01 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Rating" ""
+			(at 80.01 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Name" ""
+			(at 80.01 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "864574ac-5696-42b7-af8e-7fccc2283cdb")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 349.25 193.04 0)
 		(unit 1)
@@ -18204,33 +19244,53 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Fuse_Small")
-		(at 39.37 55.88 0)
+		(lib_id "SamacSys_Parts:643280100304")
+		(at 391.16 212.09 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e3d41737-847d-4315-937f-846d2b5fb051")
-		(property "Reference" "F1"
-			(at 39.37 50.8 0)
+		(uuid "e48bb321-7897-4586-a74f-7311adb10853")
+		(property "Reference" "J5"
+			(at 398.78 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "Fuse_Small"
-			(at 39.37 53.34 0)
+		(property "Value" "643280100304"
+			(at 398.78 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_Schurter_UMZ250"
-			(at 39.37 55.88 0)
+		(property "Footprint" "SamacSys_Parts:643280100304"
+			(at 374.65 307.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/643280100304.pdf"
+			(at 374.65 407.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "WR-CIRC M12 - Screw - Coding A - Panel PCB Panel PCB Metal Right Angled with Panel Nut M12 Thread Gold Plating Female connector, polarity 4"
+			(at 398.78 203.708 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18238,34 +19298,95 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 39.37 55.88 0)
+		(property "Height" "16"
+			(at 374.65 607.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 				(hide yes)
 			)
 		)
-		(property "Description" "Fuse, small symbol"
-			(at 39.37 55.88 0)
+		(property "Manufacturer_Name" "Wurth Elektronik"
+			(at 374.65 707.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 				(hide yes)
 			)
+		)
+		(property "Manufacturer_Part_Number" "643280100304"
+			(at 374.65 807.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "710-643280100304"
+			(at 374.65 907.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/643280100304?qs=Jm2GQyTW%2Fbj1uyW0bRLbpg%3D%3D"
+			(at 374.65 1007.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 374.65 1107.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 374.65 1207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "54802d9e-554f-472b-a8c2-4bbfdd5d84c1")
+		)
+		(pin "3"
+			(uuid "6a05140e-e068-4b21-ba5e-20f4780a5685")
+		)
+		(pin "4"
+			(uuid "f42c9dc7-f0b1-4f5e-a173-f96fba41d067")
 		)
 		(pin "1"
-			(uuid "c29230ef-3411-4ea1-8c7f-bab30d0120eb")
+			(uuid "fddc82f6-7fc9-49b0-8d31-902af9bf90f6")
 		)
 		(pin "2"
-			(uuid "f4dba864-c765-480e-88f5-02b406aa89f2")
+			(uuid "19fc0e55-4148-4b99-9a89-5746e95e576f")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "F1")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -18366,9 +19487,223 @@
 			(uuid "ce3a01a8-880e-41fb-86ff-09c03ecedb62")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:643280100304")
+		(at 29.21 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e667b054-3703-4baf-9533-3d3dd20e4c3c")
+		(property "Reference" "J1"
+			(at 21.59 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "643280100304"
+			(at 21.59 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SamacSys_Parts:643280100304"
+			(at 45.72 148.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/643280100304.pdf"
+			(at 45.72 248.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "WR-CIRC M12 - Screw - Coding A - Panel PCB Panel PCB Metal Right Angled with Panel Nut M12 Thread Gold Plating Female connector, polarity 4"
+			(at 21.59 44.958 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "16"
+			(at 45.72 448.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Wurth Elektronik"
+			(at 45.72 548.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "643280100304"
+			(at 45.72 648.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "710-643280100304"
+			(at 45.72 748.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/643280100304?qs=Jm2GQyTW%2Fbj1uyW0bRLbpg%3D%3D"
+			(at 45.72 848.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 45.72 948.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 45.72 1048.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "73b2a199-5692-4778-9142-3d8f7c836c6d")
+		)
+		(pin "3"
+			(uuid "d188bb33-3649-42a3-b91c-8816ab83c040")
+		)
+		(pin "4"
+			(uuid "04972e51-5970-4114-9433-6cd98300851f")
+		)
+		(pin "1"
+			(uuid "d283512d-ec4d-4f94-8fd2-19af8c4ab0e6")
+		)
+		(pin "2"
+			(uuid "882b04fe-6dbd-4ec8-867f-6f17b9bb1b0a")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:-15V")
+		(at 74.93 247.65 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp no)
+		(uuid "e6c6c7c2-3393-46c5-9dda-bd6b0a1a8d7c")
+		(property "Reference" "#PWR088"
+			(at 74.93 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-15V"
+			(at 74.93 251.206 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-15V\""
+			(at 74.93 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e5e3e040-203e-4e66-b93f-b19aec5bed4a")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -18443,7 +19778,7 @@
 			(uuid "c6e68557-8545-4fc2-8a07-502e73a34819")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "U2")
 					(unit 1)
@@ -18612,7 +19947,7 @@
 			(uuid "24c7775c-5353-447c-b5dd-27d7f50360d0")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "#PWR041")
 					(unit 1)
@@ -18960,7 +20295,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "fb48ce30-a69c-4328-bb81-ac2b06f5bd41")
 		(property "Reference" "TP4"
@@ -19172,6 +20507,33 @@
 				(hide yes)
 			)
 		)
+		(property "Voltage Rating" ""
+			(at 87.63 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Rating" ""
+			(at 87.63 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Name" ""
+			(at 87.63 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "5"
 			(uuid "2d6d99fb-1c68-4f4b-87c6-bdf9037b97a5")
 		)
@@ -19188,7 +20550,7 @@
 			(uuid "457ce4d8-6705-4be7-8185-9048e71bc760")
 		)
 		(instances
-			(project ""
+			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
 					(reference "K1")
 					(unit 1)
@@ -19338,7 +20700,7 @@
 			)
 		)
 		(pin "SENSOR_PRESSURE_FRONT_OVERCURRENT" output
-			(at 147.32 172.72 0)
+			(at 147.32 177.8 0)
 			(uuid "cce394c9-ee40-4ab5-a194-0de5663b7728")
 			(effects
 				(font
@@ -19348,7 +20710,7 @@
 			)
 		)
 		(pin "SENSOR_PRESSURE_REAR_OVERCURRENT" output
-			(at 147.32 177.8 0)
+			(at 147.32 172.72 0)
 			(uuid "2d988788-657d-48bd-bffb-13fa898c6ef6")
 			(effects
 				(font
@@ -19390,7 +20752,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(page "6")
+					(page "5")
 				)
 			)
 		)
