@@ -2,7 +2,7 @@
   <img alt="Logo" width="33%" src="Logos/dummy_logo.svg">
 </p>
 
-<h1 align="center">Board Name</h1>
+<h1 align="center">Green Lion Racing BSPD</h1>
 
 <p align="center" width="100%">
   <a href="https://github.com/Ma-Breuer/Green-Lion-Racing-BSPD/actions/workflows/ci.yaml">
@@ -28,7 +28,7 @@
 
 | Parameter | Value | 
 | --- | --- |
-| Dimensions | 121.5 × 80.0 mm |
+| Dimensions | 60.0 × 90.0 mm |
 
 ***
 
