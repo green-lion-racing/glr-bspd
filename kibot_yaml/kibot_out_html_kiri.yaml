@@ -16,6 +16,8 @@ outputs:
     max_commits: 3
     revision: 'HEAD'
     zones: 'global'
+    diff_reference: ''
+    git_command: 'true'
 
 definitions:
   NAME: html_kiri
