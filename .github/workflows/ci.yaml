@@ -187,6 +187,9 @@ jobs:
           config: ${{ env.kibot_config }}
           additional_args: --log kibot_run_readme.log md_readme
 
+      - name: Trust Workspace
+        run: git config --global --add safe.directory /github/workspace
+        
       # Generate outputs
       - name: Generate outputs (KiCad 8)
         if: ${{ env.kicad_version == '8' }}
