@@ -1119,8 +1119,8 @@
         },
         {
           "group_by": false,
-          "label": "L (\u00b5H)",
-          "name": "L (\u00b5H)",
+          "label": "L (µH)",
+          "name": "L (µH)",
           "show": false
         },
         {
@@ -1185,8 +1185,8 @@
         },
         {
           "group_by": false,
-          "label": "RDC max. (m\u03a9)",
-          "name": "RDC max. (m\u03a9)",
+          "label": "RDC max. (mΩ)",
+          "name": "RDC max. (mΩ)",
           "show": false
         },
         {
@@ -1331,28 +1331,28 @@
     ]
   ],
   "text_variables": {
-    "ASSEMBLY_NOTES": "",
-    "BOARD_NAME": "BSPD",
-    "COMPANY": "Green Lion Racing",
+    "ASSEMBLY_NOTES": "ASSEMBLY NOTES",
+    "BOARD_NAME": "Green Lion Racing BSPD",
+    "COMPANY": "GLR",
     "DESIGNER": "Marius Breuer",
-    "FABRICATION_NOTES": "",
-    "GIT_HASH_PCB": "6c887d2",
-    "GIT_HASH_SCH": "4df8eb8",
+    "FABRICATION_NOTES": "FABRICATION NOTES",
+    "GIT_HASH_PCB": "",
+    "GIT_HASH_SCH": "",
     "GIT_URL": "https://github.com/Ma-Breuer/Green-Lion-Racing-BSPD",
-    "PROJECT_NAME": "Green-Lion-Racing-BSPD",
+    "PROJECT_NAME": "BSPD",
     "RELEASE_BODY_1.0.0": "",
     "RELEASE_BODY_1.0.1": "",
     "RELEASE_BODY_1.0.2": "",
     "RELEASE_BODY_1.1.0": "",
-    "RELEASE_BODY_UNRELEASED": "Version Unreleased not found.",
-    "RELEASE_DATE": "02-Apr-2026",
-    "RELEASE_DATE_NUM": "2026-04-02",
+    "RELEASE_BODY_UNRELEASED": "",
+    "RELEASE_DATE": "19-03-2026",
+    "RELEASE_DATE_NUM": "2026-03-19",
     "RELEASE_TITLE_1.0.0": "",
     "RELEASE_TITLE_1.0.1": "",
     "RELEASE_TITLE_1.0.2": "",
     "RELEASE_TITLE_1.1.0": "",
-    "RELEASE_TITLE_UNRELEASED": "Version Unreleased not found.",
-    "REVISION": "+ (Unreleased)",
+    "RELEASE_TITLE_UNRELEASED": "",
+    "REVISION": "",
     "SHEET_NAME_1": "Cover Page",
     "SHEET_NAME_10": "......................................",
     "SHEET_NAME_11": "......................................",
@@ -1375,7 +1375,7 @@
     "SHEET_NAME_27": "......................................",
     "SHEET_NAME_28": "......................................",
     "SHEET_NAME_29": "......................................",
-    "SHEET_NAME_3": "FS_Germany_Rules_BSPD",
+    "SHEET_NAME_3": "Formula Student Rules",
     "SHEET_NAME_30": "......................................",
     "SHEET_NAME_31": "......................................",
     "SHEET_NAME_32": "......................................",
@@ -1393,6 +1393,6 @@
     "SHEET_NAME_7": "......................................",
     "SHEET_NAME_8": "......................................",
     "SHEET_NAME_9": "......................................",
-    "VARIANT": "DRAFT"
+    "VARIANT": "Preliminary"
   }
 }
