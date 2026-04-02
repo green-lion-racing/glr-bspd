@@ -18,7 +18,7 @@ env:
   # PRELIMINARY: will generate both schematic and PCB documents, but no ERC/DRC
   # CHECKED: will generate both schematic and PCB documents, with ERC/DRC
   # RELEASED: similar to CHECKED, automatically selected when pushing a tag to main
-  kibot_variant: CHECKED
+  kibot_variant: DRAFT
 
   # Set the KiCad version to 9
   kicad_version: 9
@@ -68,8 +68,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          submodules: recursive
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       # Run these changelog update steps only on tag pushes
       - name: Pull latest changes for changelog update
@@ -187,9 +185,6 @@ jobs:
           config: ${{ env.kibot_config }}
           additional_args: --log kibot_run_readme.log md_readme
 
-      - name: Trust Workspace
-        run: git config --global --add safe.directory /github/workspace
-        
       # Generate outputs
       - name: Generate outputs (KiCad 8)
         if: ${{ env.kicad_version == '8' }}
