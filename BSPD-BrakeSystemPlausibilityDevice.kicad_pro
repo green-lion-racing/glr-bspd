@@ -280,7 +280,48 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "multiple_net_names|1651000|1358900|494b3ccf-ead8-4696-bd3c-b723cf7d2c30|b4bac266-e56b-4591-8322-5c03cdfeb6f3|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8",
+        ""
+      ],
+      [
+        "multiple_net_names|1651000|1816100|ad118ad6-feb3-4783-a18e-e0f0d20ed8b1|90a3be10-5265-4b37-a97a-5fbf2ea1b86a|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8",
+        ""
+      ],
+      [
+        "multiple_net_names|1651000|533400|1ae864a4-a339-4e81-a558-6af7fc6890ec|2508230b-546c-4606-829d-f749016e0f6c|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8",
+        ""
+      ],
+      [
+        "multiple_net_names|1651000|990600|b66f0649-360b-4aa6-82ff-8fdc8375b68b|e107b6ac-2eed-439f-ae35-c86ab0aa479f|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8",
+        ""
+      ],
+      [
+        "multiple_net_names|3683000|1054100|6ac52949-c1fd-4500-8983-45bd3262daf4|69d22c1b-1215-426d-92b7-289b40682be2|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8",
+        ""
+      ],
+      [
+        "multiple_net_names|3683000|596900|470d52d2-2616-43f1-8de3-0ebd64bed81f|67208676-c79f-46c1-b3f5-2311a98c7db4|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8",
+        ""
+      ],
+      [
+        "multiple_net_names|711200|558800|0ca43fec-3bfd-4b46-81c8-ecd999e13c46|b0bd3dc2-ae05-40ec-be7b-edbb4b60ef54|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e",
+        "For readability"
+      ],
+      [
+        "power_pin_not_driven|1358900|482600|74b9d5ae-fc92-45e6-a872-a76a878107df|00000000-0000-0000-0000-000000000000|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e|",
+        "Depends on the Pin set of the connector. Still a power net"
+      ],
+      [
+        "power_pin_not_driven|3035300|596900|bd744208-3e8c-48bd-9bee-7719600ad9a8|00000000-0000-0000-0000-000000000000|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e|",
+        "Depends on the Pin set of the connector. Still a power net"
+      ],
+      [
+        "power_pin_not_driven|469900|533400|bb745c14-fd16-4af8-b57b-52a7c1967bcb|00000000-0000-0000-0000-000000000000|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e|",
+        "Depends on the Pin set of the connector. Still a power net"
+      ]
+    ],
     "meta": {
       "version": 0
     },
