@@ -113,34 +113,32 @@ jobs:
           last_tag=$(git describe --tags --abbrev=0 || echo "")
           if [[ "${{ github.ref_type }}" == "tag" ]]; then
             version_arg="-E REVISION='${last_tag}'"
-            echo "Overriding kibot_variant to 'RELEASED' for tag"
             echo "kibot_variant=RELEASED" >> $GITHUB_ENV
           else
             version_arg="-E REVISION='${last_tag}+ (Unreleased)'"
             echo "kibot_variant=${{ env.kibot_variant }}" >> $GITHUB_ENV
           fi
 
-          # Decide which group to use depending on kicad_version
           if [[ "${{ env.kicad_version }}" == "9" ]]; then
             group_name="all_group_k9"
           else
             group_name="all_group"
           fi
 
-          # Determine additional_args based on the variant
+          # 1. FIX: Use the -e flag to stop the W044 warning and ERROR:3
+          # 2. FIX: Use -g "diff_reference=''" to stop the KiRI/Submodule crash
+          SCH_FILE="BSPD-BrakeSystemPlausibilityDevice.kicad_sch"
+          KIRI_FIX="-g diff_reference=''"
+
           case "$kibot_variant" in
             "DRAFT")
-              additional_args="--skip-pre draw_fancy_stackup,erc,drc ${version_arg} --log ${{ env.kibot_log }} draft_group"
+              additional_args="-e ${SCH_FILE} ${KIRI_FIX} --skip-pre draw_fancy_stackup,erc,drc ${version_arg} --log ${{ env.kibot_log }} draft_group"
               ;;
             "PRELIMINARY")
-              additional_args="--skip-pre erc,drc ${version_arg} --log ${{ env.kibot_log }} ${group_name}"
+              additional_args="-e ${SCH_FILE} ${KIRI_FIX} --skip-pre erc,drc ${version_arg} --log ${{ env.kibot_log }} ${group_name}"
               ;;
             "CHECKED"|"RELEASED")
-              additional_args="${version_arg} --log ${{ env.kibot_log }} ${group_name}"
-              ;;
-            *)
-              echo "Unknown variant: $kibot_variant"
-              exit 1
+              additional_args="-e ${SCH_FILE} ${KIRI_FIX} ${version_arg} --log ${{ env.kibot_log }} ${group_name}"
               ;;
           esac
 
