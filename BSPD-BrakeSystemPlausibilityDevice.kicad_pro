@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 3.2,
-          "height": 3.2,
-          "width": 3.2
+          "drill": 0.65,
+          "height": 1.0,
+          "width": 1.0
         },
         "silk_line_width": 0.15,
         "silk_text_italic": false,
@@ -58,7 +58,24 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|156035000|71305000|2e81d700-6871-436a-bc4d-3677e7460332|d68abe8d-6444-4b0d-9417-afd6f3b30897",
+          ""
+        ],
+        [
+          "courtyards_overlap|162995000|71305000|2e81d700-6871-436a-bc4d-3677e7460332|859457a4-b8a3-4548-8a48-629b473cee06",
+          ""
+        ],
+        [
+          "courtyards_overlap|166995000|71305000|2e81d700-6871-436a-bc4d-3677e7460332|ee8edc04-fad1-4779-a78f-264d8af6a6bb",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|154329960|43198893|47ff7f78-197c-468a-a704-df18e409721f|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -1005,7 +1022,7 @@
       "plot": "Manufacturing/Fabrication/Gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "STEP_Blender/KDT_Hierarchical_KiBot.step",
+      "step": "../../../Users/Ma/Downloads/KDT_Hierarchical_KiBot.step",
       "svg": "",
       "vrml": ""
     },

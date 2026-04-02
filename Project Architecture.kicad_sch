@@ -19535,7 +19535,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_TRACO_TBA1-xxxxE_Dual_THT"
+		(property "Footprint" "SamacSys_Parts:TBA12411E"
 			(at 355.6 73.66 0)
 			(effects
 				(font
@@ -19554,6 +19554,33 @@
 			)
 		)
 		(property "Description" "1W DC/DC converter unregulated, 21.6-26.4V input, ±15V output voltage, 33mA each output, 1.5kVDC isolation, SIP-7"
+			(at 355.6 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" ""
+			(at 355.6 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Rating" ""
+			(at 355.6 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Name" ""
 			(at 355.6 64.77 0)
 			(effects
 				(font
