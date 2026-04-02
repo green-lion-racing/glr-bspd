@@ -58,16 +58,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "silk_edge_clearance|135000000|114900000|db575a99-9ca5-40d5-930b-5c54efcbe088|7bfd37d7-99c7-4702-a3e4-3cb8978fccd4",
-          ""
-        ],
-        [
-          "silk_edge_clearance|135000000|98100000|db575a99-9ca5-40d5-930b-5c54efcbe088|a3c7abac-a486-4104-b4fc-87b0c7161cd4",
-          "SilkScreen in Symbol"
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },

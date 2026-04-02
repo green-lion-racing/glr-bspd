@@ -1,0 +1,1 @@
+[('U2', 'C:\\Meine Programme\\KiCad 9.0\\share\\kicad\\3dmodels\\Converter_DCDC.3dshapes\\Converter_DCDC_TRACO_TBA1-xxxxE_Dual_THT.step')]

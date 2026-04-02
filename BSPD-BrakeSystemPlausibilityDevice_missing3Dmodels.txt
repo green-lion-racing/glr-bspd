@@ -1,0 +1,10 @@
+### Missing 3D models - created on 2026-04-01 13:08
+### Printed by checking_3D_models plugin
+Board file: C:\Engineering\Formula Student\Green-Lion-Racing-BSPD\BSPD-BrakeSystemPlausibilityDevice.kicad_pcb
+3D missing models written to:
+C:\Engineering\Formula Student\Green-Lion-Racing-BSPD\BSPD-BrakeSystemPlausibilityDevice_missing3Dmodels.txt
+-------
+('U2', 'C:\\Meine Programme\\KiCad 9.0\\share\\kicad\\3dmodels\\Converter_DCDC.3dshapes\\Converter_DCDC_TRACO_TBA1-xxxxE_Dual_THT.step')
+-------
+NUM of 3D missing models:1
+checked extensions ['.stp', '.step', '.stpZ']
