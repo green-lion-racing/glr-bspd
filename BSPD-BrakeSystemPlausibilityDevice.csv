@@ -1,22 +1,59 @@
-"Source:","C:\Engineering\Formula Student\Green-Lion-Racing-BSPD\BSPD-BrakeSystemPlausibilityDevice.kicad_sch"
-"Date:","2026-01-14T14:32:27+0100"
-"Tool:","Eeschema 9.0.6"
-"Generator:","C:\Meine Programme\KiCad 9.0\bin\scripting\plugins/bom_csv_grouped_by_value.py"
-"Component Count:","16"
-
-"Collated Components:"
-
-"Item","Qty","Reference(s)","Value","LibPart","Footprint","Datasheet","DNP","Config","Critical Parameter","Datasheet","Description","Footprint","Height","IRP,40K (A)","ISAT (A)","L (µH)","Manufacturer","Manufacturer Part Number","Manufacturer URL","Manufacturer_Name","Manufacturer_Part_Number","Match Code","Mounting Technology","Mouser Part Number","Mouser Price/Stock","Part Number","Published Date","RDC max. (mΩ)","Size","Version","Voltage Rating","fres (MHz)"
-"1","1","C1","100n","Device:C","Capacitor_SMD:C_0603_1608Metric","~","","","","~","Unpolarized capacitor","Capacitor_SMD:C_0603_1608Metric","","","","","","","","","","","","","","","","","","","",""
-"2","2","C2, C3","100n","Device:C","Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder","~","","","","~","Unpolarized capacitor","Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder","","","","","","","","","","","","","","","","","","","50VDC",""
-"3","1","C4","C","Device:C","Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder","~","","","","~","Unpolarized capacitor","Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder","","","","","","","","","","","","","","","","","","","",""
-"4","1","IC1","AP64060WU-7","SamacSys_Parts:AP64060WU-7","SOT95P280X100-6N","https://www.diodes.com/assets/Datasheets/AP64060.pdf","","","","https://www.diodes.com/assets/Datasheets/AP64060.pdf","Switching Voltage Regulators DCDC Conv HV Buck TSOT26(STD) T&R 3K","SOT95P280X100-6N","1","","","","","","","Diodes Incorporated","AP64060WU-7","","","621-AP64060WU-7","https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP64060WU-7?qs=Li%252BoUPsLEntiZYjFw%252BCbiQ%3D%3D","","","","","","",""
-"5","1","K1","J1071CS5VDC.36","MBr_Library:J1071CS5VDC.36","J1071CS5VDC.36_CRS","J1071CS5VDC.36","","","","J1071CS5VDC.36","","J1071CS5VDC.36_CRS","","","","","","","","","","","","","","","","","","","",""
-"6","1","L1","6050R_744778610","Inductor_Wurth_WE-PD:6050R_744778610","Inductor_SMD_Wurth:L_Wurth_WE-PD-6050R","https://www.we-online.com/catalog/datasheet/744778610.pdf?ki","","","10.0 µH","https://www.we-online.com/catalog/datasheet/744778610.pdf?ki","SMT Power Inductor","Inductor_SMD_Wurth:L_Wurth_WE-PD-6050R","","2.45","1.8","10.0","Wurth Elektronik","","https://www.we-online.com","","","WE-PD","SMT","","","744778610","20250527","88.0","6050R","Robust","","35.0"
-"7","3","R1, R2, R4","10k","MBr_Library:R","Resistor_SMD:R_0603_1608Metric","~","","","","~","Resistor","Resistor_SMD:R_0603_1608Metric","","","","","","","","","","","","","","","","","","","",""
-"8","1","R3","R","MBr_Library:R","Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder","~","","","","~","Resistor","Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder","","","","","","","","","","","","","","","","","","","",""
-"9","1","R5","100k","MBr_Library:R","Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder","~","","","","~","Resistor","Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder","","","","","","","","","","","","","","","","","","","",""
-"10","1","R6","20k","MBr_Library:R","Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder","~","","","","~","Resistor","Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder","","","","","","","","","","","","","","","","","","","",""
-"11","1","R7","5k1","MBr_Library:R","Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder","~","","","","~","Resistor","Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder","","","","","","","","","","","","","","","","","","","",""
-"12","1","RV1","R_Potentiometer","Device:R_Potentiometer","","~","","","","~","Potentiometer","","","","","","","","","","","","","","","","","","","","",""
-"13","1","U1","LM393","Comparator:LM393","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","http://www.ti.com/lit/ds/symlink/lm393.pdf","","","","http://www.ti.com/lit/ds/symlink/lm393.pdf","Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","","","","","","","","","","","","","","","","","","","",""
+"ID";"Bezeichner";"Footprint";"Stückzahl";"Bezeichnung";"Anbieter und Referenz";
+1;"FB1";"L_0603_1608Metric_Pad1.05x0.95mm_HandSolder";1;"FerriteBead_Small";;;
+2;"R58,R41";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";2;"560R";;;
+3;"R54,R46,R17,R34,R10,R36,R18,R6,R12,R9";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";10;"10k";;;
+4;"R8";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"43k";;;
+5;"R48,R52,R27,R49,R20,R25,R21,R51";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";8;"25k";;;
+6;"R47,R35,R38,R56,R55,R22,R19,R4,R40,R37";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";10;"100R";;;
+7;"TP1";"PinHeader_1x01_P1.27mm_Vertical";1;"5V0";;;
+8;"R7";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"20k";;;
+9;"C30,C6,C15,C13,C29,C31,C1,C14,C16,C11";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";10;"100n";;;
+10;"C24,C28,C23";"C_1206_3216Metric_Pad1.33x1.80mm_HandSolder";3;"10u";;;
+11;"J1,J3,J4";"643280100304";3;"643280100304";;;
+12;"R28";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"200R";;;
+13;"D3";"D_0603_1608Metric";1;"D_Small";;;
+14;"C9,C10,C12";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";3;"10u";;;
+15;"C32,C25,C27,C22,C26,C21,C18";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";7;"10n";;;
+16;"R2";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";1;"10R";;;
+17;"C2,C7,C5,C4";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";4;"2u2";;;
+18;"R5";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"5k1";;;
+19;"R16";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"2k2";;;
+20;"U1";"TBA12411E";1;"TBA1-2423E";;;
+21;"C3";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";1;"100n";;;
+22;"R29";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"9k1";;;
+23;"J2";"643280100308";1;"643280100308";;;
+24;"IC1";"SOT95P280X100-6N";1;"AP64060WU-7";;;
+25;"U4";"SOT-23-5";1;"NC7SZ14M5X";;;
+26;"TP8";"PinHeader_1x01_P1.27mm_Vertical";1;"PRESS_REAR_OUT";;;
+27;"R44,R59";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";2;"2k4";;;
+28;"D4";"LED_0603_1608Metric";1;"LED_Small";;;
+29;"U7";"SOIC-14_3.9x8.7mm_P1.27mm";1;"SN74HC14DR";;;
+30;"R30";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"3k";;;
+31;"TP6";"PinHeader_1x01_P1.27mm_Vertical";1;"GND";;;
+32;"D5,D7,D8,D6,D9,D10";"D_SOD-323F";6;"BAT54JF";;;
+33;"C20,C19,C17";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";3;"10u";;;
+34;"R13,R24,R50,R14";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";4;"5k";;;
+35;"TP9";"PinHeader_1x01_P1.27mm_Vertical";1;"OVC_PRESS_FRONT";;;
+36;"Q1";"SOT-23";1;"DMN6075S";;;
+37;"R33,R31,R53";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";3;"23k9";;;
+38;"K1";"J1071CS5VDC36";1;"J1071CS5VDC.36";;;
+39;"TP3";"PinHeader_1x01_P1.27mm_Vertical";1;"SDC_STATUS";;;
+40;"R15";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"470k";;;
+41;"D2";"D_SMA";1;"3SMAJ5936B-TP";;;
+42;"R26";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"1k8";;;
+43;"TP5";"PinHeader_1x01_P1.27mm_Vertical";1;"CURR_SENS_OUT";;;
+44;"R57,R42,R39";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";3;"47k";;;
+45;"C8";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";1;"C";;;
+46;"R1,R11,R23";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";3;"0R";;;
+47;"U6,U8";"SOIC-14_3.9x8.7mm_P1.27mm";2;"LM339B";;;
+48;"L1";"L_Wurth_WE-PD-6050R";1;"6050R_744778610";;;
+49;"R45,R43";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";2;"1k5";;;
+50;"U3";"SOT-353_SC-70-5";1;"TC7SH32FU";;;
+51;"U5";"SOIC-8_3.9x4.9mm_P1.27mm";1;"NE555D";;;
+52;"D1";"D_SMA";1;"D_Small_Filled";;;
+53;"TP7";"PinHeader_1x01_P1.27mm_Vertical";1;"PRESS_FRONT_OUT";;;
+54;"R3";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"100k";;;
+55;"R32";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"680R";;;
+56;"TP11";"PinHeader_1x01_P1.27mm_Vertical";1;"OVC_CURR_SENS";;;
+57;"TP10";"PinHeader_1x01_P1.27mm_Vertical";1;"OVC_PRESS_REAR";;;
+58;"U2";"TSSOP-14_4.4x5mm_P0.65mm";1;"74VHC08FT";;;

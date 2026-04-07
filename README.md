@@ -1,5 +1,5 @@
 <p align="center" width="100%">
-  <img alt="Logo" width="33%" src="Logos/dummy_logo.svg">
+  <img alt="Logo" width="33%" src="Logos/GLR_withText-2048x363.png">
 </p>
 
 <h1 align="center">Green Lion Racing BSPD</h1>
