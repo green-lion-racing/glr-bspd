@@ -4,15 +4,6 @@
 
 <h1 align="center">Green Lion Racing BSPD</h1>
 
-<p align="center" width="100%">
-  <a href="https://github.com/Ma-Breuer/Green-Lion-Racing-BSPD/actions/workflows/ci.yaml">
-    <img alt="CI Badge" src="https://github.com/Ma-Breuer/Green-Lion-Racing-BSPD/actions/workflows/ci.yaml/badge.svg?branch=">
-  </a>
-</p>
-
-<p align="center" width="100%">
-    <img src="Images/dummy_image.png">
-</p>
 
 ***
 
@@ -23,6 +14,15 @@
 </p>
 
 ***
+
+## Overview
+
+BSPD for Formula Student. 
+This PCB is used to check for implausibility between the delivered motor power aswell as the brake inputs. The comparison is done with comparators and the automatic reset after the implausibility is done with an NE555 timer.
+
+No programmable logic is used.
+
+Designed in KiCAD 9.0
 
 ## SPECIFICATIONS
 
