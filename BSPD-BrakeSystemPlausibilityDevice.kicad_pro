@@ -1293,7 +1293,7 @@
       "workbook_filename": ""
     },
     "page_layout_descr_file": "kicad-embed://KDT_Template_PCB_GIT_A3.kicad_wks",
-    "plot_directory": "Schematic/",
+    "plot_directory": "C:/Users/colog/Desktop/",
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
@@ -1324,6 +1324,14 @@
     [
       "53b17aa2-344e-4a7e-8723-8fd4ff4e4dd8",
       "Sensors"
+    ],
+    [
+      "cd85f720-6691-44ea-ab03-ba9fd0a649b7",
+      "Simulation"
+    ],
+    [
+      "f738363e-357b-450e-9d9d-3a9e78793596",
+      "Simulation 2"
     ],
     [
       "6e125bd6-2f99-4e5d-b3ea-4899f4540739",
@@ -1389,9 +1397,9 @@
     "SHEET_NAME_4": "Project Architecture",
     "SHEET_NAME_40": "......................................",
     "SHEET_NAME_5": "Sensors",
-    "SHEET_NAME_6": "Revision History",
-    "SHEET_NAME_7": "......................................",
-    "SHEET_NAME_8": "......................................",
+    "SHEET_NAME_6": "Simulation",
+    "SHEET_NAME_7": "Simulation 2",
+    "SHEET_NAME_8": "Revision History",
     "SHEET_NAME_9": "......................................",
     "VARIANT": "Checked"
   }

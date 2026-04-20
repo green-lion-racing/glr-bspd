@@ -16235,7 +16235,7 @@
 		(instances
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "6")
+					(page "8")
 				)
 			)
 		)
@@ -16372,6 +16372,96 @@
 			(project "BSPD-BrakeSystemPlausibilityDevice"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 340.36 312.42)
+		(size 35.56 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cd85f720-6691-44ea-ab03-ba9fd0a649b7")
+		(property "Sheetname" "Simulation"
+			(at 340.36 312.166 0)
+			(effects
+				(font
+					(face "Times New Roman")
+					(size 1.905 1.905)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Simulation.kicad_sch"
+			(at 340.614 314.452 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 340.36 322.58)
+		(size 35.56 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f738363e-357b-450e-9d9d-3a9e78793596")
+		(property "Sheetname" "Simulation 2"
+			(at 340.36 321.8684 0)
+			(effects
+				(font
+					(face "Times New Roman")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "simulation2.kicad_sch"
+			(at 340.36 324.104 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
+					(page "7")
 				)
 			)
 		)

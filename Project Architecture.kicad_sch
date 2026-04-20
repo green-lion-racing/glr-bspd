@@ -6851,6 +6851,16 @@
 		)
 		(uuid "d5f75d2d-2701-4a0e-9c7e-512bec2c7b08")
 	)
+	(text "V_Threshold of NE555 is V_{th}=(2/3) * 5= 3,33V\nCapacitor C20 has voltage of apporx 0,6V (V_{forward} of Diode) when TR is low (fault is present)\nV_{C20}(t) = 0,6V+ 4,4V(1-^(-t/((R11+R15)*C20))\nV_{C20}(t=10.05s) = 0,6V+ 4,4V(1-^(-10.05s/((470e3)*22e-6)) = 3,335V"
+		(exclude_from_sim no)
+		(at 359.156 137.668 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d8b95bf8-d0e6-4c64-881a-55cc9802983d")
+	)
 	(text "SDC-Out Connector"
 		(exclude_from_sim no)
 		(at 356.362 203.454 0)
@@ -8207,7 +8217,7 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 185.42) (xy 349.25 185.42)
+			(xy 375.92 185.42) (xy 368.3 185.42)
 		)
 		(stroke
 			(width 0)
@@ -8434,6 +8444,16 @@
 			(type default)
 		)
 		(uuid "7f8f80fc-2f5a-4b73-aa15-32926a915f06")
+	)
+	(wire
+		(pts
+			(xy 363.22 185.42) (xy 349.25 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ff06def-6f14-42ce-8f3e-475266cd57b0")
 	)
 	(wire
 		(pts
@@ -9727,7 +9747,7 @@
 	)
 	(global_label "TIMER_THRESHOLD"
 		(shape output)
-		(at 363.22 185.42 0)
+		(at 375.92 185.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9737,7 +9757,7 @@
 		)
 		(uuid "7ec3989b-3571-42a6-af4b-c0e003393ee4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 383.455 185.42 0)
+			(at 396.155 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12586,6 +12606,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 365.76 185.42 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3eb6216b-6a4b-48a0-b41d-c54712a7841a")
+		(property "Reference" "R60"
+			(at 365.76 186.944 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 365.76 183.388 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 365.76 183.642 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 365.76 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 365.76 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Config" ""
+			(at 365.76 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 365.76 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" ""
+			(at 365.76 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power Rating" ""
+			(at 365.76 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c508437-0b46-4a96-9beb-3551705378e5")
+		)
+		(pin "2"
+			(uuid "e06d7061-0d6e-4a0e-80b8-3b9c3dc1af2b")
+		)
+		(instances
+			(project "BSPD-BrakeSystemPlausibilityDevice"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "R60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 220.98 58.42 0)
 		(unit 1)
@@ -13633,7 +13756,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "22u"
 			(at 351.79 190.754 0)
 			(effects
 				(font
