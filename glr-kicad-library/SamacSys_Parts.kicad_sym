@@ -786,17 +786,6 @@
 				)
 			)
 			(circle
-				(center -8.89 0)
-				(radius 5.6796)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
 				(center -6.35 2.54)
 				(radius 0.762)
 				(stroke
@@ -810,6 +799,18 @@
 			(circle
 				(center -6.35 -2.54)
 				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -7.62) (xy -6.604 -7.62) (xy -7.874 -5.588)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -880,44 +881,15 @@
 			)
 		)
 		(symbol "643280100305_1_1"
-			(text "1"
-				(at -11.43 2.286 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+			(circle
+				(center -8.89 0)
+				(radius 5.6796)
+				(stroke
+					(width 0)
+					(type solid)
 				)
-			)
-			(text "4"
-				(at -11.43 -2.794 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "5"
-				(at -8.89 -0.254 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "2"
-				(at -6.35 2.286 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "3"
-				(at -6.35 -2.794 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+				(fill
+					(type background)
 				)
 			)
 			(pin passive line
@@ -1003,6 +975,24 @@
 					)
 				)
 				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -7.62 180)
+				(length 2.54)
+				(name "SHIELD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)

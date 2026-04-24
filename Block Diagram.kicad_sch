@@ -1953,17 +1953,6 @@
 		)
 		(uuid fbe8d373-e671-4c7b-b40e-2c070d97f19a)
 	)
-	(text "Bestelllink"
-		(exclude_from_sim no)
-		(at 77.47 187.706 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(href "https://de.rs-online.com/web/p/drucksensoren/0309749")
-		)
-		(uuid "25b41ba6-144c-4be0-ad47-f65955a4503c")
-	)
 	(text "Daher nicht beim normalen Bremsen\nsondern nur wenn gleichzeitig Gas\ngegeben wird"
 		(exclude_from_sim no)
 		(at 150.114 144.272 0)
@@ -1973,17 +1962,6 @@
 			)
 		)
 		(uuid "2726a043-1325-4f2c-8ece-3ac0328eb689")
-	)
-	(text "Muss ich selber noch raussuchen"
-		(exclude_from_sim no)
-		(at 78.232 193.802 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "2a1b4767-154a-4979-ae7a-6be76a5da310")
 	)
 	(text "Relais SDC:\nJ1071CS5VDC.36"
 		(exclude_from_sim no)
@@ -2093,7 +2071,7 @@
 		)
 		(uuid "a884cef7-9cb4-4cae-b604-a1a48485fe84")
 	)
-	(text "LEM HAS 100-S\n4V @ I_{PN}=100A\n"
+	(text "LEM HO 100-S-100\n4.5V @ I_{PN}=250A\n2.5V @ 0A\n"
 		(exclude_from_sim no)
 		(at 78.232 152.146 0)
 		(effects
@@ -2102,7 +2080,7 @@
 				(size 1.27 1.27)
 				(bold yes)
 			)
-			(href "https://www.lem.com/sites/default/files/products_datasheets/has_50_600-s_v16.pdf")
+			(href "https://www.lem.com/sites/default/files/products_datasheets/ho-50__250-s_v7.pdf")
 		)
 		(uuid "a8945a47-1d6a-44ab-8a62-9d8626def423")
 	)
@@ -2121,7 +2099,7 @@
 		)
 		(uuid "ae1ec794-5c19-4ee0-8687-94d90eef1a7d")
 	)
-	(text "Pressure Sensor\n(40 bar, 0-10V, 12-28V Supply)"
+	(text "Pressure Sensor\n(0-140 bar, 0-5V, 28.57 mV/bar,5V Supply)"
 		(exclude_from_sim no)
 		(at 78.74 183.896 0)
 		(effects
@@ -2131,7 +2109,7 @@
 				(thickness 0.254)
 				(bold yes)
 			)
-			(href "https://docs.rs-online.com/bc5a/A700000012869256.pdf")
+			(href "https://www.bosch-motorsport.com/products/sensors/fluid-pressure/pressure-sensor-fluid-pss-140/")
 		)
 		(uuid "b0f9e058-8c1d-446f-9ff1-874e8222a50b")
 	)
@@ -2180,7 +2158,7 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(href "https://www.mouser.de/ProductDetail/LEM/HAS-100-S?qs=Vi0JKjFBtYluE11JLEHRjw%3D%3D")
+			(href "https://de.rs-online.com/web/p/stromwandler/0106775")
 		)
 		(uuid "fbbb3079-ce75-4f7e-8b48-4322ee4dd77b")
 	)

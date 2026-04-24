@@ -1022,7 +1022,7 @@
       "plot": "Manufacturing/Fabrication/Gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "../../../Users/Ma/Downloads/KDT_Hierarchical_KiBot.step",
+      "step": "../../../Users/Ma/Downloads/glr_bspd.step",
       "svg": "",
       "vrml": ""
     },
@@ -1293,7 +1293,7 @@
       "workbook_filename": ""
     },
     "page_layout_descr_file": "kicad-embed://KDT_Template_PCB_GIT_A3.kicad_wks",
-    "plot_directory": "C:/Users/colog/Desktop/",
+    "plot_directory": "../../../Users/Ma/Desktop/",
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
