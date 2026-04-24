@@ -60,18 +60,6 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|156035000|71305000|2e81d700-6871-436a-bc4d-3677e7460332|d68abe8d-6444-4b0d-9417-afd6f3b30897",
-          ""
-        ],
-        [
-          "courtyards_overlap|162995000|71305000|2e81d700-6871-436a-bc4d-3677e7460332|859457a4-b8a3-4548-8a48-629b473cee06",
-          ""
-        ],
-        [
-          "courtyards_overlap|166995000|71305000|2e81d700-6871-436a-bc4d-3677e7460332|ee8edc04-fad1-4779-a78f-264d8af6a6bb",
-          ""
-        ],
-        [
           "lib_footprint_mismatch|154329960|43198893|47ff7f78-197c-468a-a704-df18e409721f|00000000-0000-0000-0000-000000000000",
           ""
         ]
@@ -1293,7 +1281,7 @@
       "workbook_filename": ""
     },
     "page_layout_descr_file": "kicad-embed://KDT_Template_PCB_GIT_A3.kicad_wks",
-    "plot_directory": "../../../Users/Ma/Desktop/",
+    "plot_directory": "Schematic/",
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
@@ -1353,8 +1341,8 @@
     "RELEASE_BODY_1.0.2": "",
     "RELEASE_BODY_1.1.0": "",
     "RELEASE_BODY_UNRELEASED": "",
-    "RELEASE_DATE": "07-04-2026",
-    "RELEASE_DATE_NUM": "07-04-2026",
+    "RELEASE_DATE": "24-04-2026",
+    "RELEASE_DATE_NUM": "24-04-2026",
     "RELEASE_TITLE_1.0.0": "",
     "RELEASE_TITLE_1.0.1": "",
     "RELEASE_TITLE_1.0.2": "",
