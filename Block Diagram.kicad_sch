@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "d4440dba-022e-49b2-97f2-6fc1871c7304")
 	(paper "A3")
 	(title_block
@@ -18,49 +18,61 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#G"
 				(at 0 3.3659 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "LOGO"
 				(at 0 -3.3659 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "LOGO_0_0"
@@ -1470,7 +1482,7 @@
 			(type color)
 			(color 0 0 0 0)
 		)
-		(uuid 00065309-3ec8-42e7-a4a7-8a26b2f67d6d)
+		(uuid "00065309-3ec8-42e7-a4a7-8a26b2f67d6d")
 	)
 	(rectangle
 		(start 134.62 125.73)
@@ -1484,7 +1496,7 @@
 			(type color)
 			(color 255 185 41 0.5019607843)
 		)
-		(uuid 004e47db-8fd9-4c73-9435-bdcaa3b563af)
+		(uuid "004e47db-8fd9-4c73-9435-bdcaa3b563af")
 	)
 	(rectangle
 		(start 73.406 86.741)
@@ -1498,7 +1510,7 @@
 			(type color)
 			(color 200 50 50 1)
 		)
-		(uuid 0296ee8f-75e7-4eff-9cb3-d48fbfb29e23)
+		(uuid "0296ee8f-75e7-4eff-9cb3-d48fbfb29e23")
 	)
 	(rectangle
 		(start 17.526 128.524)
@@ -1512,7 +1524,7 @@
 			(type color)
 			(color 0 249 255 0.5019607843)
 		)
-		(uuid 0d5b9b37-1798-4286-88e5-3c60b5e3039c)
+		(uuid "0d5b9b37-1798-4286-88e5-3c60b5e3039c")
 	)
 	(rectangle
 		(start 62.23 127)
@@ -1524,7 +1536,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 194f20ba-803c-4bd9-b888-db3cc875f48f)
+		(uuid "194f20ba-803c-4bd9-b888-db3cc875f48f")
 	)
 	(rectangle
 		(start 63.246 128.524)
@@ -1538,7 +1550,7 @@
 			(type color)
 			(color 176 0 255 0.5019607843)
 		)
-		(uuid 1b226a1c-db98-4b36-8524-873aaf0ddc89)
+		(uuid "1b226a1c-db98-4b36-8524-873aaf0ddc89")
 	)
 	(rectangle
 		(start 63.246 161.544)
@@ -1552,7 +1564,7 @@
 			(type color)
 			(color 176 0 255 0.5019607843)
 		)
-		(uuid 26a30d18-22a8-4b49-a5f6-c0d23678fa6a)
+		(uuid "26a30d18-22a8-4b49-a5f6-c0d23678fa6a")
 	)
 	(rectangle
 		(start 88.392 94.742)
@@ -1566,7 +1578,7 @@
 			(type color)
 			(color 0 0 0 1)
 		)
-		(uuid 2909ccba-d0be-4a0d-b842-d587073a0bf8)
+		(uuid "2909ccba-d0be-4a0d-b842-d587073a0bf8")
 	)
 	(rectangle
 		(start 194.31 140.97)
@@ -1580,7 +1592,7 @@
 			(type color)
 			(color 255 200 0 0.5019607843)
 		)
-		(uuid 2d9c81a3-f074-460b-bade-395e123831ff)
+		(uuid "2d9c81a3-f074-460b-bade-395e123831ff")
 	)
 	(circle
 		(center 109.22 228.6)
@@ -1593,7 +1605,7 @@
 			(type color)
 			(color 0 0 0 0)
 		)
-		(uuid 34d08de0-1ea5-4bb2-a571-d91237d28a1a)
+		(uuid "34d08de0-1ea5-4bb2-a571-d91237d28a1a")
 	)
 	(rectangle
 		(start 134.62 152.4)
@@ -1607,7 +1619,7 @@
 			(type color)
 			(color 255 185 41 0.5019607843)
 		)
-		(uuid 40eb99c6-3535-45a3-9849-fcfd6eece42d)
+		(uuid "40eb99c6-3535-45a3-9849-fcfd6eece42d")
 	)
 	(circle
 		(center 109.22 135.89)
@@ -1620,7 +1632,7 @@
 			(type color)
 			(color 0 0 0 0)
 		)
-		(uuid 4ddbceec-032b-4dec-8281-46afcd439db1)
+		(uuid "4ddbceec-032b-4dec-8281-46afcd439db1")
 	)
 	(circle
 		(center 99.06 170.18)
@@ -1633,7 +1645,7 @@
 			(type color)
 			(color 0 0 0 0)
 		)
-		(uuid 626acfb3-35a0-4d2f-b820-65413fed714c)
+		(uuid "626acfb3-35a0-4d2f-b820-65413fed714c")
 	)
 	(rectangle
 		(start 367.03 139.7)
@@ -1647,7 +1659,7 @@
 			(type color)
 			(color 255 200 0 0.5019607843)
 		)
-		(uuid 6ccbb460-af6b-4170-a41f-0d15e2b501c0)
+		(uuid "6ccbb460-af6b-4170-a41f-0d15e2b501c0")
 	)
 	(rectangle
 		(start 74.168 79.502)
@@ -1661,7 +1673,7 @@
 			(type color)
 			(color 255 200 0 0.5019607843)
 		)
-		(uuid 7478457f-7c15-4144-ad35-6d308d07212c)
+		(uuid "7478457f-7c15-4144-ad35-6d308d07212c")
 	)
 	(rectangle
 		(start 66.548 51.562)
@@ -1674,7 +1686,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 789e2d59-92f4-43a8-9f4a-bf8931d47d99)
+		(uuid "789e2d59-92f4-43a8-9f4a-bf8931d47d99")
 	)
 	(arc
 		(start 109.22 167.64)
@@ -1687,7 +1699,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 79d7b6cf-48ee-471f-b605-48d365321a0f)
+		(uuid "79d7b6cf-48ee-471f-b605-48d365321a0f")
 	)
 	(rectangle
 		(start 236.22 90.17)
@@ -1701,7 +1713,7 @@
 			(type color)
 			(color 176 0 255 0.5019607843)
 		)
-		(uuid 7c73e727-072c-411c-9354-0133b0224349)
+		(uuid "7c73e727-072c-411c-9354-0133b0224349")
 	)
 	(rectangle
 		(start 280.67 162.56)
@@ -1715,7 +1727,7 @@
 			(type color)
 			(color 45 255 0 0.5019607843)
 		)
-		(uuid 895fa67d-dbfa-42bc-9d25-9be2e706f789)
+		(uuid "895fa67d-dbfa-42bc-9d25-9be2e706f789")
 	)
 	(circle
 		(center 57.658 68.072)
@@ -1729,7 +1741,7 @@
 			(type color)
 			(color 198 71 194 1)
 		)
-		(uuid 8e3e8ab3-1654-4358-9fb3-50b97f62397b)
+		(uuid "8e3e8ab3-1654-4358-9fb3-50b97f62397b")
 	)
 	(rectangle
 		(start 165.1 87.63)
@@ -1743,7 +1755,7 @@
 			(type color)
 			(color 45 255 0 0.5019607843)
 		)
-		(uuid 96025903-19ff-482f-ae63-b28192fdcff4)
+		(uuid "96025903-19ff-482f-ae63-b28192fdcff4")
 	)
 	(rectangle
 		(start 17.78 281.94)
@@ -1757,7 +1769,7 @@
 			(type color)
 			(color 0 0 0 1)
 		)
-		(uuid 96358351-64fb-49b9-98d4-c975a586b1c3)
+		(uuid "96358351-64fb-49b9-98d4-c975a586b1c3")
 	)
 	(rectangle
 		(start 233.68 143.51)
@@ -1771,7 +1783,7 @@
 			(type color)
 			(color 176 0 255 0.5019607843)
 		)
-		(uuid 99ee3134-1064-493b-a728-eea755b2f7c3)
+		(uuid "99ee3134-1064-493b-a728-eea755b2f7c3")
 	)
 	(rectangle
 		(start 172.72 220.98)
@@ -1785,7 +1797,7 @@
 			(type color)
 			(color 255 0 0 0.5019607843)
 		)
-		(uuid abbe1832-2da8-42d4-bfaa-fbc84fbe741b)
+		(uuid "abbe1832-2da8-42d4-bfaa-fbc84fbe741b")
 	)
 	(rectangle
 		(start 104.775 67.691)
@@ -1799,7 +1811,7 @@
 			(type color)
 			(color 255 0 171 1)
 		)
-		(uuid acde00b4-22a1-41f9-a68d-62152725bb6b)
+		(uuid "acde00b4-22a1-41f9-a68d-62152725bb6b")
 	)
 	(rectangle
 		(start 15.24 44.45)
@@ -1812,7 +1824,7 @@
 		(fill
 			(type none)
 		)
-		(uuid b4998eef-2ecd-41b5-a276-33b218f1ae30)
+		(uuid "b4998eef-2ecd-41b5-a276-33b218f1ae30")
 	)
 	(rectangle
 		(start 172.72 198.12)
@@ -1826,7 +1838,7 @@
 			(type color)
 			(color 22 127 0 0.5019607843)
 		)
-		(uuid b5a24bbe-00d6-4bf9-b57b-98b84ec202e4)
+		(uuid "b5a24bbe-00d6-4bf9-b57b-98b84ec202e4")
 	)
 	(arc
 		(start 127 133.35)
@@ -1840,7 +1852,7 @@
 		(fill
 			(type none)
 		)
-		(uuid baf9abad-b973-44ce-ae78-b119bb0986cb)
+		(uuid "baf9abad-b973-44ce-ae78-b119bb0986cb")
 	)
 	(circle
 		(center 121.92 135.89)
@@ -1853,7 +1865,7 @@
 			(type color)
 			(color 0 0 0 0)
 		)
-		(uuid bf94c0b5-8cdb-4627-b88a-95aec010f677)
+		(uuid "bf94c0b5-8cdb-4627-b88a-95aec010f677")
 	)
 	(rectangle
 		(start 17.526 162.814)
@@ -1867,7 +1879,7 @@
 			(type color)
 			(color 0 249 255 0.5019607843)
 		)
-		(uuid c1dee968-ac6f-4fb7-924a-8c3c014e43a2)
+		(uuid "c1dee968-ac6f-4fb7-924a-8c3c014e43a2")
 	)
 	(rectangle
 		(start 17.78 271.78)
@@ -1881,7 +1893,7 @@
 			(type color)
 			(color 0 0 0 1)
 		)
-		(uuid ca4906af-4562-456f-b79d-f6f2c9056c36)
+		(uuid "ca4906af-4562-456f-b79d-f6f2c9056c36")
 	)
 	(rectangle
 		(start 280.67 143.51)
@@ -1895,7 +1907,7 @@
 			(type color)
 			(color 255 0 0 0.5019607843)
 		)
-		(uuid cd65e123-d3e3-40c0-b9b9-27cfc71355d3)
+		(uuid "cd65e123-d3e3-40c0-b9b9-27cfc71355d3")
 	)
 	(rectangle
 		(start 74.168 54.102)
@@ -1909,7 +1921,7 @@
 			(type color)
 			(color 255 200 0 0.5019607843)
 		)
-		(uuid f1ac6c0f-7bfd-4081-b9f2-d1607ca7b318)
+		(uuid "f1ac6c0f-7bfd-4081-b9f2-d1607ca7b318")
 	)
 	(rectangle
 		(start 127 219.71)
@@ -1923,7 +1935,7 @@
 			(type color)
 			(color 255 0 0 0.5019607843)
 		)
-		(uuid f36bd9b1-1263-4f10-87ae-ac8ea855807f)
+		(uuid "f36bd9b1-1263-4f10-87ae-ac8ea855807f")
 	)
 	(rectangle
 		(start 73.406 67.691)
@@ -1937,7 +1949,7 @@
 			(type color)
 			(color 200 50 50 1)
 		)
-		(uuid f6989d7c-6d4a-4fb2-92b3-9c0b4d68e6fb)
+		(uuid "f6989d7c-6d4a-4fb2-92b3-9c0b4d68e6fb")
 	)
 	(circle
 		(center 57.658 87.122)
@@ -1951,7 +1963,7 @@
 			(type color)
 			(color 198 71 194 1)
 		)
-		(uuid fbe8d373-e671-4c7b-b40e-2c070d97f19a)
+		(uuid "fbe8d373-e671-4c7b-b40e-2c070d97f19a")
 	)
 	(text "Daher nicht beim normalen Bremsen\nsondern nur wenn gleichzeitig Gas\ngegeben wird"
 		(exclude_from_sim no)
@@ -4474,55 +4486,67 @@
 		(lib_id "GLR_KiCad_Library:LOGO")
 		(at 382.27 236.22 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe285715-71fc-49c6-bb9f-76a3aaf6e631")
 		(property "Reference" "#G2"
 			(at 382.27 232.8541 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "LOGO"
 			(at 382.27 239.5859 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 382.27 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 382.27 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 382.27 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(instances
